@@ -1,0 +1,630 @@
+[
+  {
+    "checks": [
+      {
+        "evidence": {
+          "count": 80,
+          "errors": []
+        },
+        "layer": 1,
+        "name": "Footprint references and values",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "listed": 76,
+          "mechanical": [
+            "H1",
+            "H2",
+            "H3",
+            "H4"
+          ]
+        },
+        "layer": 1,
+        "name": "BOM matching",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "count": 12,
+          "errors": [
+            "R1 expected 5k1, found ('6k8', 'Resistor_SMD:R_0603_1608Metric')",
+            "R2 expected 5k1, found ('6k8', 'Resistor_SMD:R_0603_1608Metric')"
+          ]
+        },
+        "layer": 1,
+        "name": "Specified component values",
+        "status": "FAIL"
+      },
+      {
+        "evidence": {
+          "assignments": 72,
+          "errors": []
+        },
+        "layer": 2,
+        "name": "Declared pin assignments",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [
+            "footprint_filter",
+            "four_way_junction",
+            "simulation_model_issue",
+            "single_global_label"
+          ],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 1,
+        "name": "ERC",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [
+            "footprint_filters_mismatch",
+            "footprint_type_mismatch",
+            "missing_courtyard",
+            "track_not_centered_on_via",
+            "tuning_profile_track_geometries"
+          ],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 1,
+        "name": "DRC",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 2,
+        "name": "Copper",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 2,
+        "name": "Parity",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "nets": 11
+        },
+        "layer": 2,
+        "name": "Scan endpoint groups",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status PASS",
+          "errors": [],
+          "ids": [
+            "0x12345679"
+          ]
+        },
+        "layer": 2,
+        "name": "Virtual scan header and chain",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status PASS",
+          "clock_cycles": 2263,
+          "edges": 64,
+          "errors": [],
+          "expected": "0x04 twice",
+          "first": "0x04",
+          "scans": 203
+        },
+        "layer": 3,
+        "name": "SPI repeated read",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status PASS",
+          "errors": [],
+          "frames": [
+            {
+              "received": [
+                85,
+                170,
+                0,
+                255,
+                129,
+                126
+              ],
+              "sent": [
+                85,
+                170,
+                0,
+                255,
+                129,
+                126
+              ],
+              "sink": "J4.2",
+              "source": "U1.50"
+            },
+            {
+              "received": [
+                170,
+                85,
+                255,
+                0,
+                126,
+                129
+              ],
+              "sent": [
+                170,
+                85,
+                255,
+                0,
+                126,
+                129
+              ],
+              "sink": "U1.51",
+              "source": "J4.3"
+            }
+          ]
+        },
+        "layer": 3,
+        "name": "UART 8N1 both directions",
+        "status": "PASS"
+      }
+    ],
+    "fault": "",
+    "inputs": {
+      "Atlas.kicad_pcb": "0901d45be10d23643c549e83f792f1be33c8ca87fa534d4f92465c976a5f87a3",
+      "Atlas.kicad_pro": "a6d57f32ad0162707b9108c2353ed6b8613bc8585ffc706fcb1fd7583dbf2f89",
+      "Atlas.kicad_sch": "be512b0f9f3c856724c988fff61c5aedcde0ccb91f631661df3defe001f163e6",
+      "Atlas.pretty/RJ45_Cetus_J1B1211CCD_Horizontal.kicad_mod": "137be618ca13c8318b06a0c04d7c7b93f4089dae661d4702fd1b1e6decac1fe7",
+      "BOM.csv": "1611d552b8f4ad917d2bc61ed83b842d8fd2932485a7aeaffeaa3b7668c4d224",
+      "atlas.bsdl": "8ea128ea3080465069c15cd114f62c5880f277cc04e2e22c45c253e9cb8b1c92",
+      "atlas.json": "2c544a01c927084850bbabb85cf2f70a572e17559a714995bda3c6761ad59011",
+      "fp-lib-table": "a3403699248252db3557dc949fe9e2d9260e037a0accccb4e78d0b3c8dfb633d",
+      "plan.json": "b13707331e212b613992f4520a5626cbd166056db4f72f038bc6bbbe84f6e5da",
+      "sym-lib-table": "ec8a30d6d061778b77bd07ad77ca9b7fd7907fb22b2fae968bce6dad560c69c7"
+    },
+    "limits": [
+      "Power sequencing and logic voltage margins",
+      "Physical JTAG cells and real firmware",
+      "Ethernet and USB data transfer",
+      "Signal integrity and regulatory compliance"
+    ],
+    "name": "Atlas \u2022 Wrong part value",
+    "status": "FAIL"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "count": 80,
+          "errors": []
+        },
+        "layer": 1,
+        "name": "Footprint references and values",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "listed": 76,
+          "mechanical": [
+            "H1",
+            "H2",
+            "H3",
+            "H4"
+          ]
+        },
+        "layer": 1,
+        "name": "BOM matching",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "count": 12,
+          "errors": []
+        },
+        "layer": 1,
+        "name": "Specified component values",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "assignments": 72,
+          "errors": []
+        },
+        "layer": 2,
+        "name": "Declared pin assignments",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [
+            "footprint_filter",
+            "four_way_junction",
+            "simulation_model_issue",
+            "single_global_label"
+          ],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 1,
+        "name": "ERC",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [
+            "footprint_filters_mismatch",
+            "footprint_type_mismatch",
+            "missing_courtyard",
+            "track_not_centered_on_via",
+            "tuning_profile_track_geometries"
+          ],
+          "version": "10.0.8",
+          "warnings": [
+            "track_dangling \u2022 Track has unconnected end",
+            "track_dangling \u2022 Track has unconnected end"
+          ]
+        },
+        "layer": 1,
+        "name": "DRC",
+        "status": "UNVERIFIED"
+      },
+      {
+        "evidence": {
+          "errors": [
+            "unconnected_items \u2022 Missing connection between items Track [MISO] on F.Cu, length 3.5000 mm, Track [MISO] on F.Cu, length 3.3000 mm"
+          ],
+          "ignored": [],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 2,
+        "name": "Copper",
+        "status": "FAIL"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 2,
+        "name": "Parity",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "nets": 11
+        },
+        "layer": 2,
+        "name": "Scan endpoint groups",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status FAIL",
+          "errors": [],
+          "ids": [
+            "0x12345679"
+          ]
+        },
+        "layer": 2,
+        "name": "Virtual scan header and chain",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status FAIL",
+          "clock_cycles": 2263,
+          "edges": 64,
+          "errors": [],
+          "expected": "0x04 twice",
+          "first": "0x04",
+          "scans": 203
+        },
+        "layer": 3,
+        "name": "SPI repeated read",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status FAIL",
+          "errors": [],
+          "frames": [
+            {
+              "received": [
+                85,
+                170,
+                0,
+                255,
+                129,
+                126
+              ],
+              "sent": [
+                85,
+                170,
+                0,
+                255,
+                129,
+                126
+              ],
+              "sink": "J4.2",
+              "source": "U1.50"
+            },
+            {
+              "received": [
+                170,
+                85,
+                255,
+                0,
+                126,
+                129
+              ],
+              "sent": [
+                170,
+                85,
+                255,
+                0,
+                126,
+                129
+              ],
+              "sink": "U1.51",
+              "source": "J4.3"
+            }
+          ]
+        },
+        "layer": 3,
+        "name": "UART 8N1 both directions",
+        "status": "PASS"
+      }
+    ],
+    "fault": "",
+    "inputs": {
+      "Atlas.kicad_pcb": "599c61ddd12560bb8c0071744e0c4276fe7c32891b0ddb637041c1f9015471b8",
+      "Atlas.kicad_pro": "a6d57f32ad0162707b9108c2353ed6b8613bc8585ffc706fcb1fd7583dbf2f89",
+      "Atlas.kicad_sch": "b8ed95c6c258f8c504339158d6be95ecc0cb28ad63718bf35ea1e48173e167fc",
+      "Atlas.pretty/RJ45_Cetus_J1B1211CCD_Horizontal.kicad_mod": "137be618ca13c8318b06a0c04d7c7b93f4089dae661d4702fd1b1e6decac1fe7",
+      "BOM.csv": "ed950f5b824d8ffbd82664cc32228842e66b13656f8c1f356ccabf07c048121e",
+      "atlas.bsdl": "8ea128ea3080465069c15cd114f62c5880f277cc04e2e22c45c253e9cb8b1c92",
+      "atlas.json": "2c544a01c927084850bbabb85cf2f70a572e17559a714995bda3c6761ad59011",
+      "fp-lib-table": "a3403699248252db3557dc949fe9e2d9260e037a0accccb4e78d0b3c8dfb633d",
+      "plan.json": "b13707331e212b613992f4520a5626cbd166056db4f72f038bc6bbbe84f6e5da",
+      "sym-lib-table": "ec8a30d6d061778b77bd07ad77ca9b7fd7907fb22b2fae968bce6dad560c69c7"
+    },
+    "limits": [
+      "Power sequencing and logic voltage margins",
+      "Physical JTAG cells and real firmware",
+      "Ethernet and USB data transfer",
+      "Signal integrity and regulatory compliance"
+    ],
+    "name": "Atlas \u2022 Missing MISO copper",
+    "status": "FAIL"
+  },
+  {
+    "checks": [
+      {
+        "evidence": {
+          "count": 80,
+          "errors": []
+        },
+        "layer": 1,
+        "name": "Footprint references and values",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "listed": 76,
+          "mechanical": [
+            "H1",
+            "H2",
+            "H3",
+            "H4"
+          ]
+        },
+        "layer": 1,
+        "name": "BOM matching",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "count": 12,
+          "errors": []
+        },
+        "layer": 1,
+        "name": "Specified component values",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "assignments": 72,
+          "errors": []
+        },
+        "layer": 2,
+        "name": "Declared pin assignments",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [
+            "footprint_filter",
+            "four_way_junction",
+            "simulation_model_issue",
+            "single_global_label"
+          ],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 1,
+        "name": "ERC",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [
+            "footprint_filters_mismatch",
+            "footprint_type_mismatch",
+            "missing_courtyard",
+            "track_not_centered_on_via",
+            "tuning_profile_track_geometries"
+          ],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 1,
+        "name": "DRC",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 2,
+        "name": "Copper",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "ignored": [],
+          "version": "10.0.8",
+          "warnings": []
+        },
+        "layer": 2,
+        "name": "Parity",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "errors": [],
+          "nets": 11
+        },
+        "layer": 2,
+        "name": "Scan endpoint groups",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status PASS",
+          "errors": [],
+          "ids": [
+            "0x12345679"
+          ]
+        },
+        "layer": 2,
+        "name": "Virtual scan header and chain",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status PASS",
+          "clock_cycles": 2263,
+          "edges": 64,
+          "errors": [],
+          "expected": "0x04 twice",
+          "first": "0x04",
+          "scans": 203
+        },
+        "layer": 3,
+        "name": "SPI repeated read",
+        "status": "PASS"
+      },
+      {
+        "evidence": {
+          "basis": "Logical pins only. KiCad copper status PASS",
+          "errors": [
+            "U1.50 \u2192 J4.2 data mismatch",
+            "J4.3 \u2192 U1.51 data mismatch"
+          ],
+          "frames": [
+            {
+              "received": [
+                8,
+                244
+              ],
+              "sent": [
+                85,
+                170,
+                0,
+                255,
+                129,
+                126
+              ],
+              "sink": "J4.2",
+              "source": "U1.50"
+            },
+            {
+              "received": [
+                248,
+                232,
+                252
+              ],
+              "sent": [
+                170,
+                85,
+                255,
+                0,
+                126,
+                129
+              ],
+              "sink": "U1.51",
+              "source": "J4.3"
+            }
+          ]
+        },
+        "layer": 3,
+        "name": "UART 8N1 both directions",
+        "status": "FAIL"
+      }
+    ],
+    "fault": "",
+    "inputs": {
+      "Atlas.kicad_pcb": "9f1b4a3f2052f5c8d5cb76cf6b650f3c09041fc02cc08f36e891653fb64f2b3b",
+      "Atlas.kicad_pro": "a6d57f32ad0162707b9108c2353ed6b8613bc8585ffc706fcb1fd7583dbf2f89",
+      "Atlas.kicad_sch": "b8ed95c6c258f8c504339158d6be95ecc0cb28ad63718bf35ea1e48173e167fc",
+      "Atlas.pretty/RJ45_Cetus_J1B1211CCD_Horizontal.kicad_mod": "137be618ca13c8318b06a0c04d7c7b93f4089dae661d4702fd1b1e6decac1fe7",
+      "BOM.csv": "ed950f5b824d8ffbd82664cc32228842e66b13656f8c1f356ccabf07c048121e",
+      "atlas.bsdl": "8ea128ea3080465069c15cd114f62c5880f277cc04e2e22c45c253e9cb8b1c92",
+      "atlas.json": "2c544a01c927084850bbabb85cf2f70a572e17559a714995bda3c6761ad59011",
+      "fp-lib-table": "a3403699248252db3557dc949fe9e2d9260e037a0accccb4e78d0b3c8dfb633d",
+      "plan.json": "d31381cea676a4eed1bead4b74d7f6ff821bc2a7ee6559c558e0e49d881ff135",
+      "sym-lib-table": "ec8a30d6d061778b77bd07ad77ca9b7fd7907fb22b2fae968bce6dad560c69c7"
+    },
+    "limits": [
+      "Power sequencing and logic voltage margins",
+      "Physical JTAG cells and real firmware",
+      "Ethernet and USB data transfer",
+      "Signal integrity and regulatory compliance"
+    ],
+    "name": "Atlas \u2022 UART clock mismatch",
+    "status": "FAIL"
+  }
+]

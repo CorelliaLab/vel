@@ -1,0 +1,4426 @@
+{
+  "version": "1.0",
+  "meta": {
+    "id": "vel",
+    "name": "VEL",
+    "description": "Deterministic Python AST X-Ray of VEL",
+    "domain": "software",
+    "language": "python",
+    "extractor": "python-ast-v1",
+    "stats": {
+      "files": 14,
+      "nodes": 79,
+      "edges": 117,
+      "circuits": 6,
+      "loc": 945
+    }
+  },
+  "rootId": "ws:VEL",
+  "nodes": [
+    {
+      "id": "ws:VEL",
+      "name": "VEL",
+      "qualifiedName": "VEL",
+      "kind": "workspace",
+      "parentId": null,
+      "role": "root",
+      "childrenIds": [
+        "pkg:vel",
+        "pkg:vjtag",
+        "file:bench.py",
+        "file:demo.py",
+        "file:test_suite.py"
+      ],
+      "filePath": null,
+      "span": null,
+      "signature": null,
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": null,
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 945,
+        "complexity": 389,
+        "fanIn": 0,
+        "fanOut": 0,
+        "pagerank": 0.0,
+        "betweenness": 0.0,
+        "depth": -1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "file:bench.py",
+      "name": "bench.py",
+      "qualifiedName": "bench",
+      "kind": "file",
+      "parentId": "ws:VEL",
+      "role": "entrypoint",
+      "childrenIds": [
+        "state:bench.py::ROOT",
+        "fn:bench.py::find_cli",
+        "fn:bench.py::main"
+      ],
+      "filePath": "bench.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 54,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "Offline VEL command line.",
+      "decorators": [],
+      "tags": [
+        "main_module"
+      ],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 54,
+        "complexity": 19,
+        "fanIn": 1,
+        "fanOut": 3,
+        "pagerank": 0.2731,
+        "betweenness": 0.0323,
+        "depth": 0,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "state:bench.py::ROOT",
+      "name": "ROOT",
+      "qualifiedName": "bench.ROOT",
+      "kind": "state",
+      "parentId": "file:bench.py",
+      "role": "data",
+      "childrenIds": [],
+      "filePath": "bench.py",
+      "span": {
+        "startLine": 11,
+        "endLine": 11,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": "ROOT = Path(__file__).resolve().parent",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 1,
+        "complexity": 1,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.2202,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "fn:bench.py::find_cli",
+      "name": "find_cli",
+      "qualifiedName": "bench.find_cli",
+      "kind": "callable",
+      "parentId": "file:bench.py",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "bench.py",
+      "span": {
+        "startLine": 13,
+        "endLine": 19,
+        "startCol": 0,
+        "endCol": 81
+      },
+      "signature": "def find_cli()",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 7,
+        "complexity": 4,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.2002,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "fn:bench.py::main",
+      "name": "main",
+      "qualifiedName": "bench.main",
+      "kind": "callable",
+      "parentId": "file:bench.py",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "bench.py",
+      "span": {
+        "startLine": 22,
+        "endLine": 51,
+        "startCol": 0,
+        "endCol": 16
+      },
+      "signature": "def main()",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "named_entry",
+        "io_sink",
+        "main_entry"
+      ],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 30,
+        "complexity": 14,
+        "fanIn": 0,
+        "fanOut": 5,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "file:demo.py",
+      "name": "demo.py",
+      "qualifiedName": "demo",
+      "kind": "file",
+      "parentId": "ws:VEL",
+      "role": "entrypoint",
+      "childrenIds": [
+        "fn:demo.py::cases"
+      ],
+      "filePath": "demo.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 42,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "Show three separate failures. Never modify source boards.",
+      "decorators": [],
+      "tags": [
+        "main_module",
+        "io_sink"
+      ],
+      "communityId": "comm:6",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 42,
+        "complexity": 8,
+        "fanIn": 0,
+        "fanOut": 3,
+        "pagerank": 0.1917,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:demo.py::cases",
+      "name": "cases",
+      "qualifiedName": "demo.cases",
+      "kind": "callable",
+      "parentId": "file:demo.py",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "demo.py",
+      "span": {
+        "startLine": 12,
+        "endLine": 34,
+        "startCol": 0,
+        "endCol": 19
+      },
+      "signature": "def cases()",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "io_sink",
+        "main_entry"
+      ],
+      "communityId": "comm:6",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 23,
+        "complexity": 8,
+        "fanIn": 0,
+        "fanOut": 3,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "file:test_suite.py",
+      "name": "test_suite.py",
+      "qualifiedName": "test_suite",
+      "kind": "file",
+      "parentId": "ws:VEL",
+      "role": "entrypoint",
+      "childrenIds": [
+        "state:test_suite.py::ROOT",
+        "fn:test_suite.py::check",
+        "type:test_suite.py::Tests"
+      ],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 100,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "Run with python -m unittest -v. All damage is confined to temp copies.",
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 100,
+        "complexity": 7,
+        "fanIn": 0,
+        "fanOut": 3,
+        "pagerank": 0.1917,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "state:test_suite.py::ROOT",
+      "name": "ROOT",
+      "qualifiedName": "test_suite.ROOT",
+      "kind": "state",
+      "parentId": "file:test_suite.py",
+      "role": "data",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 8,
+        "endLine": 8,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": "ROOT = Path(__file__).parent",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 1,
+        "complexity": 1,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.2898,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::check",
+      "name": "check",
+      "qualifiedName": "test_suite.check",
+      "kind": "callable",
+      "parentId": "file:test_suite.py",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 9,
+        "endLine": 10,
+        "startCol": 0,
+        "endCol": 57
+      },
+      "signature": "def check(r, key)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 2,
+        "complexity": 2,
+        "fanIn": 11,
+        "fanOut": 0,
+        "pagerank": 0.8572,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "type:test_suite.py::Tests",
+      "name": "Tests",
+      "qualifiedName": "test_suite.Tests",
+      "kind": "type",
+      "parentId": "file:test_suite.py",
+      "role": "container",
+      "childrenIds": [
+        "fn:test_suite.py::Tests.setUp",
+        "fn:test_suite.py::Tests.test_repeatability",
+        "fn:test_suite.py::Tests.test_no_cli",
+        "fn:test_suite.py::Tests.test_bom",
+        "fn:test_suite.py::Tests.test_wrong_value_even_if_bom_agrees",
+        "fn:test_suite.py::Tests.test_swap",
+        "fn:test_suite.py::Tests.test_cs",
+        "fn:test_suite.py::Tests.test_uart_mismatch",
+        "fn:test_suite.py::Tests.test_uart_open",
+        "fn:test_suite.py::Tests.test_orbit",
+        "fn:test_suite.py::Tests.test_copper_break",
+        "fn:test_suite.py::Tests.test_generic",
+        "fn:test_suite.py::Tests.test_generic_without_schematic"
+      ],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 13,
+        "endLine": 100,
+        "startCol": 0,
+        "endCol": 66
+      },
+      "signature": "class Tests(unittest.TestCase)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 88,
+        "complexity": 4,
+        "fanIn": 0,
+        "fanOut": 0,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": -1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.setUp",
+      "name": "setUp",
+      "qualifiedName": "test_suite.Tests.setUp",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 14,
+        "endLine": 19,
+        "startCol": 4,
+        "endCol": 39
+      },
+      "signature": "def setUp(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 6,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 1,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_repeatability",
+      "name": "test_repeatability",
+      "qualifiedName": "test_suite.Tests.test_repeatability",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 21,
+        "endLine": 28,
+        "startCol": 4,
+        "endCol": 78
+      },
+      "signature": "def test_repeatability(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 8,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_no_cli",
+      "name": "test_no_cli",
+      "qualifiedName": "test_suite.Tests.test_no_cli",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 30,
+        "endLine": 31,
+        "startCol": 4,
+        "endCol": 103
+      },
+      "signature": "def test_no_cli(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 2,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_bom",
+      "name": "test_bom",
+      "qualifiedName": "test_suite.Tests.test_bom",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 33,
+        "endLine": 36,
+        "startCol": 4,
+        "endCol": 84
+      },
+      "signature": "def test_bom(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry",
+        "io_sink"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 4,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_wrong_value_even_if_bom_agrees",
+      "name": "test_wrong_value_even_if_bom_agrees",
+      "qualifiedName": "test_suite.Tests.test_wrong_value_even_if_bom_agrees",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 38,
+        "endLine": 44,
+        "startCol": 4,
+        "endCol": 80
+      },
+      "signature": "def test_wrong_value_even_if_bom_agrees(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry",
+        "io_sink"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 7,
+        "complexity": 2,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_swap",
+      "name": "test_swap",
+      "qualifiedName": "test_suite.Tests.test_swap",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 46,
+        "endLine": 53,
+        "startCol": 4,
+        "endCol": 57
+      },
+      "signature": "def test_swap(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry",
+        "io_sink"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 8,
+        "complexity": 3,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_cs",
+      "name": "test_cs",
+      "qualifiedName": "test_suite.Tests.test_cs",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 55,
+        "endLine": 59,
+        "startCol": 4,
+        "endCol": 44
+      },
+      "signature": "def test_cs(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 5,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_uart_mismatch",
+      "name": "test_uart_mismatch",
+      "qualifiedName": "test_suite.Tests.test_uart_mismatch",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 61,
+        "endLine": 68,
+        "startCol": 4,
+        "endCol": 78
+      },
+      "signature": "def test_uart_mismatch(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry",
+        "io_sink"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 8,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_uart_open",
+      "name": "test_uart_open",
+      "qualifiedName": "test_suite.Tests.test_uart_open",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 70,
+        "endLine": 72,
+        "startCol": 4,
+        "endCol": 64
+      },
+      "signature": "def test_uart_open(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 3,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_orbit",
+      "name": "test_orbit",
+      "qualifiedName": "test_suite.Tests.test_orbit",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 74,
+        "endLine": 77,
+        "startCol": 4,
+        "endCol": 80
+      },
+      "signature": "def test_orbit(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 4,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 3,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_copper_break",
+      "name": "test_copper_break",
+      "qualifiedName": "test_suite.Tests.test_copper_break",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 80,
+        "endLine": 89,
+        "startCol": 4,
+        "endCol": 44
+      },
+      "signature": "def test_copper_break(self)",
+      "docstring": null,
+      "decorators": [
+        "unittest.skipUnless(shutil.which('kicad-cli'), 'needs KiCad')"
+      ],
+      "tags": [
+        "route_handler",
+        "test_entry",
+        "io_sink"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 10,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 3,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_generic",
+      "name": "test_generic",
+      "qualifiedName": "test_suite.Tests.test_generic",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 91,
+        "endLine": 93,
+        "startCol": 4,
+        "endCol": 75
+      },
+      "signature": "def test_generic(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "test_entry"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 3,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:test_suite.py::Tests.test_generic_without_schematic",
+      "name": "test_generic_without_schematic",
+      "qualifiedName": "test_suite.Tests.test_generic_without_schematic",
+      "kind": "callable",
+      "parentId": "type:test_suite.py::Tests",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "test_suite.py",
+      "span": {
+        "startLine": 96,
+        "endLine": 100,
+        "startCol": 4,
+        "endCol": 66
+      },
+      "signature": "def test_generic_without_schematic(self)",
+      "docstring": null,
+      "decorators": [
+        "unittest.skipUnless(shutil.which('kicad-cli'), 'needs KiCad')"
+      ],
+      "tags": [
+        "route_handler",
+        "test_entry"
+      ],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 5,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 2,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "pkg:vel",
+      "name": "vel",
+      "qualifiedName": "vel",
+      "kind": "package",
+      "parentId": "ws:VEL",
+      "role": "entrypoint",
+      "childrenIds": [
+        "file:vel/__init__.py",
+        "file:vel/core.py",
+        "file:vel/kicad.py",
+        "file:vel/logic.py",
+        "file:vel/report.py"
+      ],
+      "filePath": null,
+      "span": null,
+      "signature": null,
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": null,
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 308,
+        "complexity": 162,
+        "fanIn": 0,
+        "fanOut": 1,
+        "pagerank": 0.5405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 14
+      }
+    },
+    {
+      "id": "file:vel/__init__.py",
+      "name": "__init__.py",
+      "qualifiedName": "vel",
+      "kind": "file",
+      "parentId": "pkg:vel",
+      "role": "container",
+      "childrenIds": [],
+      "filePath": "vel/__init__.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 1,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:4",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 0,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 0,
+        "pagerank": 0.1917,
+        "betweenness": 0.0,
+        "depth": -1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "file:vel/core.py",
+      "name": "core.py",
+      "qualifiedName": "vel.core",
+      "kind": "file",
+      "parentId": "pkg:vel",
+      "role": "hub",
+      "childrenIds": [
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/core.py::verify"
+      ],
+      "filePath": "vel/core.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 138,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:4",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 138,
+        "complexity": 72,
+        "fanIn": 3,
+        "fanOut": 5,
+        "pagerank": 0.4212,
+        "betweenness": 1.0,
+        "depth": 1,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vel/core.py::parts",
+      "name": "parts",
+      "qualifiedName": "vel.core.parts",
+      "kind": "callable",
+      "parentId": "file:vel/core.py",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vel/core.py",
+      "span": {
+        "startLine": 13,
+        "endLine": 27,
+        "startCol": 0,
+        "endCol": 28
+      },
+      "signature": "def parts(pcb)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:4",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 15,
+        "complexity": 11,
+        "fanIn": 1,
+        "fanOut": 2,
+        "pagerank": 0.1881,
+        "betweenness": 0.0307,
+        "depth": 2,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vel/core.py::inventory",
+      "name": "inventory",
+      "qualifiedName": "vel.core.inventory",
+      "kind": "callable",
+      "parentId": "file:vel/core.py",
+      "role": "sink",
+      "childrenIds": [],
+      "filePath": "vel/core.py",
+      "span": {
+        "startLine": 30,
+        "endLine": 44,
+        "startCol": 0,
+        "endCol": 26
+      },
+      "signature": "def inventory(path, refs, holes)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "io_sink"
+      ],
+      "communityId": "comm:4",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 15,
+        "complexity": 8,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.1881,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vel/core.py::verify",
+      "name": "verify",
+      "qualifiedName": "vel.core.verify",
+      "kind": "callable",
+      "parentId": "file:vel/core.py",
+      "role": "hub",
+      "childrenIds": [],
+      "filePath": "vel/core.py",
+      "span": {
+        "startLine": 47,
+        "endLine": 138,
+        "startCol": 0,
+        "endCol": 17
+      },
+      "signature": "def verify(folder, quick=False, cli=None, fault='', stress=False)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:4",
+      "sccId": null,
+      "isDominator": true,
+      "metrics": {
+        "loc": 92,
+        "complexity": 53,
+        "fanIn": 13,
+        "fanOut": 10,
+        "pagerank": 0.7278,
+        "betweenness": 1.0,
+        "depth": 1,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "file:vel/kicad.py",
+      "name": "kicad.py",
+      "qualifiedName": "vel.kicad",
+      "kind": "file",
+      "parentId": "pkg:vel",
+      "role": "utility",
+      "childrenIds": [
+        "fn:vel/kicad.py::inspect"
+      ],
+      "filePath": "vel/kicad.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 49,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "Run KiCad on disposable copies. Keep warnings, ignored rules and errors separate.",
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 49,
+        "complexity": 36,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.2203,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vel/kicad.py::inspect",
+      "name": "inspect",
+      "qualifiedName": "vel.kicad.inspect",
+      "kind": "callable",
+      "parentId": "file:vel/kicad.py",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vel/kicad.py",
+      "span": {
+        "startLine": 9,
+        "endLine": 49,
+        "startCol": 0,
+        "endCol": 21
+      },
+      "signature": "def inspect(base, kind, cli)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 41,
+        "complexity": 36,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.1881,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "file:vel/logic.py",
+      "name": "logic.py",
+      "qualifiedName": "vel.logic",
+      "kind": "file",
+      "parentId": "pkg:vel",
+      "role": "container",
+      "childrenIds": [
+        "fn:vel/logic.py::serial",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign"
+      ],
+      "filePath": "vel/logic.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 73,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "Board-independent pin stimulus and scan-level checks.",
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 73,
+        "complexity": 37,
+        "fanIn": 2,
+        "fanOut": 2,
+        "pagerank": 0.2947,
+        "betweenness": 0.129,
+        "depth": 1,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vel/logic.py::serial",
+      "name": "serial",
+      "qualifiedName": "vel.logic.serial",
+      "kind": "callable",
+      "parentId": "file:vel/logic.py",
+      "role": "orchestrator",
+      "childrenIds": [],
+      "filePath": "vel/logic.py",
+      "span": {
+        "startLine": 8,
+        "endLine": 48,
+        "startCol": 0,
+        "endCol": 24
+      },
+      "signature": "def serial(pins, target, fault='')",
+      "docstring": "Ideal UART, independently clocked 8N1 sender and receiver, idle high.",
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 41,
+        "complexity": 26,
+        "fanIn": 2,
+        "fanOut": 3,
+        "pagerank": 0.2478,
+        "betweenness": 0.0613,
+        "depth": 1,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vel/logic.py::two_frames",
+      "name": "two_frames",
+      "qualifiedName": "vel.logic.two_frames",
+      "kind": "callable",
+      "parentId": "file:vel/logic.py",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vel/logic.py",
+      "span": {
+        "startLine": 51,
+        "endLine": 59,
+        "startCol": 0,
+        "endCol": 56
+      },
+      "signature": "def two_frames(ref)",
+      "docstring": "Duplicate one Atlas transaction with no intervening IR change or reset.",
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 9,
+        "complexity": 3,
+        "fanIn": 2,
+        "fanOut": 1,
+        "pagerank": 0.2281,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vel/logic.py::campaign",
+      "name": "campaign",
+      "qualifiedName": "vel.logic.campaign",
+      "kind": "callable",
+      "parentId": "file:vel/logic.py",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vel/logic.py",
+      "span": {
+        "startLine": 62,
+        "endLine": 73,
+        "startCol": 0,
+        "endCol": 16
+      },
+      "signature": "def campaign(spec, ref)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 12,
+        "complexity": 8,
+        "fanIn": 1,
+        "fanOut": 2,
+        "pagerank": 0.1881,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "file:vel/report.py",
+      "name": "report.py",
+      "qualifiedName": "vel.report",
+      "kind": "file",
+      "parentId": "pkg:vel",
+      "role": "utility",
+      "childrenIds": [
+        "state:vel/report.py::STYLE",
+        "fn:vel/report.py::badge",
+        "fn:vel/report.py::detail",
+        "fn:vel/report.py::page"
+      ],
+      "filePath": "vel/report.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 48,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 48,
+        "complexity": 16,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.3098,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "state:vel/report.py::STYLE",
+      "name": "STYLE",
+      "qualifiedName": "vel.report.STYLE",
+      "kind": "state",
+      "parentId": "file:vel/report.py",
+      "role": "data",
+      "childrenIds": [],
+      "filePath": "vel/report.py",
+      "span": {
+        "startLine": 4,
+        "endLine": 17,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": "STYLE = \"\\n*{box-sizing:border-box}body{margin:0;background:#eef2f5;color:#152c39;font:16px/1.5 syst",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 14,
+        "complexity": 1,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.1678,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:vel/report.py::badge",
+      "name": "badge",
+      "qualifiedName": "vel.report.badge",
+      "kind": "callable",
+      "parentId": "file:vel/report.py",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vel/report.py",
+      "span": {
+        "startLine": 18,
+        "endLine": 19,
+        "startCol": 0,
+        "endCol": 36
+      },
+      "signature": "def badge(s)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 2,
+        "complexity": 1,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.3568,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "fn:vel/report.py::detail",
+      "name": "detail",
+      "qualifiedName": "vel.report.detail",
+      "kind": "callable",
+      "parentId": "file:vel/report.py",
+      "role": "sink",
+      "childrenIds": [],
+      "filePath": "vel/report.py",
+      "span": {
+        "startLine": 22,
+        "endLine": 25,
+        "startCol": 0,
+        "endCol": 103
+      },
+      "signature": "def detail(title, obj, state=None)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "io_sink"
+      ],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 4,
+        "complexity": 2,
+        "fanIn": 1,
+        "fanOut": 1,
+        "pagerank": 0.2223,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "fn:vel/report.py::page",
+      "name": "page",
+      "qualifiedName": "vel.report.page",
+      "kind": "callable",
+      "parentId": "file:vel/report.py",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "vel/report.py",
+      "span": {
+        "startLine": 28,
+        "endLine": 48,
+        "startCol": 0,
+        "endCol": 165
+      },
+      "signature": "def page(reports)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "main_entry"
+      ],
+      "communityId": "comm:3",
+      "sccId": null,
+      "isDominator": true,
+      "metrics": {
+        "loc": 21,
+        "complexity": 12,
+        "fanIn": 1,
+        "fanOut": 3,
+        "pagerank": 0.1604,
+        "betweenness": 0.0071,
+        "depth": 0,
+        "circuitCount": 2
+      }
+    },
+    {
+      "id": "pkg:vjtag",
+      "name": "vjtag",
+      "qualifiedName": "vjtag",
+      "kind": "package",
+      "parentId": "ws:VEL",
+      "role": "hub",
+      "childrenIds": [
+        "file:vjtag/__init__.py",
+        "file:vjtag/formats.py",
+        "file:vjtag/importer.py",
+        "file:vjtag/models.py",
+        "file:vjtag/runner.py",
+        "file:vjtag/tap.py"
+      ],
+      "filePath": null,
+      "span": null,
+      "signature": null,
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": null,
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 441,
+        "complexity": 193,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 1.0,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 19
+      }
+    },
+    {
+      "id": "file:vjtag/__init__.py",
+      "name": "__init__.py",
+      "qualifiedName": "vjtag",
+      "kind": "file",
+      "parentId": "pkg:vjtag",
+      "role": "container",
+      "childrenIds": [],
+      "filePath": "vjtag/__init__.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 1,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:5",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 0,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 0,
+        "pagerank": 0.1917,
+        "betweenness": 0.0,
+        "depth": -1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "file:vjtag/formats.py",
+      "name": "formats.py",
+      "qualifiedName": "vjtag.formats",
+      "kind": "file",
+      "parentId": "pkg:vjtag",
+      "role": "container",
+      "childrenIds": [
+        "fn:vjtag/formats.py::bsdl",
+        "fn:vjtag/formats.py::replay"
+      ],
+      "filePath": "vjtag/formats.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 58,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "Strict subsets used by the examples. No VHDL execution.",
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 58,
+        "complexity": 24,
+        "fanIn": 1,
+        "fanOut": 1,
+        "pagerank": 0.2311,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vjtag/formats.py::bsdl",
+      "name": "bsdl",
+      "qualifiedName": "vjtag.formats.bsdl",
+      "kind": "callable",
+      "parentId": "file:vjtag/formats.py",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vjtag/formats.py",
+      "span": {
+        "startLine": 5,
+        "endLine": 35,
+        "startCol": 0,
+        "endCol": 96
+      },
+      "signature": "def bsdl(source, ports)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 31,
+        "complexity": 14,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.2407,
+        "betweenness": 0.0,
+        "depth": 3,
+        "circuitCount": 3
+      }
+    },
+    {
+      "id": "fn:vjtag/formats.py::replay",
+      "name": "replay",
+      "qualifiedName": "vjtag.formats.replay",
+      "kind": "callable",
+      "parentId": "file:vjtag/formats.py",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/formats.py",
+      "span": {
+        "startLine": 38,
+        "endLine": 58,
+        "startCol": 0,
+        "endCol": 19
+      },
+      "signature": "def replay(chain, source)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 21,
+        "complexity": 10,
+        "fanIn": 1,
+        "fanOut": 1,
+        "pagerank": 0.184,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 3
+      }
+    },
+    {
+      "id": "file:vjtag/importer.py",
+      "name": "importer.py",
+      "qualifiedName": "vjtag.importer",
+      "kind": "file",
+      "parentId": "pkg:vjtag",
+      "role": "utility",
+      "childrenIds": [
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/importer.py::load"
+      ],
+      "filePath": "vjtag/importer.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 57,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "Logical pad connectivity only. Coordinates, traces and zones are ignored.",
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 57,
+        "complexity": 29,
+        "fanIn": 3,
+        "fanOut": 0,
+        "pagerank": 0.3746,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vjtag/importer.py::parse",
+      "name": "parse",
+      "qualifiedName": "vjtag.importer.parse",
+      "kind": "callable",
+      "parentId": "file:vjtag/importer.py",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vjtag/importer.py",
+      "span": {
+        "startLine": 8,
+        "endLine": 22,
+        "startCol": 0,
+        "endCol": 22
+      },
+      "signature": "def parse(source)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 15,
+        "complexity": 8,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.2196,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 3
+      }
+    },
+    {
+      "id": "fn:vjtag/importer.py::children",
+      "name": "children",
+      "qualifiedName": "vjtag.importer.children",
+      "kind": "callable",
+      "parentId": "file:vjtag/importer.py",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vjtag/importer.py",
+      "span": {
+        "startLine": 25,
+        "endLine": 26,
+        "startCol": 0,
+        "endCol": 74
+      },
+      "signature": "def children(group, key)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 2,
+        "complexity": 4,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.551,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 3
+      }
+    },
+    {
+      "id": "fn:vjtag/importer.py::load",
+      "name": "load",
+      "qualifiedName": "vjtag.importer.load",
+      "kind": "callable",
+      "parentId": "file:vjtag/importer.py",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/importer.py",
+      "span": {
+        "startLine": 29,
+        "endLine": 57,
+        "startCol": 0,
+        "endCol": 15
+      },
+      "signature": "def load(path)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:1",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 29,
+        "complexity": 17,
+        "fanIn": 4,
+        "fanOut": 2,
+        "pagerank": 0.3878,
+        "betweenness": 0.0448,
+        "depth": 1,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "file:vjtag/models.py",
+      "name": "models.py",
+      "qualifiedName": "vjtag.models",
+      "kind": "file",
+      "parentId": "pkg:vjtag",
+      "role": "hub",
+      "childrenIds": [
+        "type:vjtag/models.py::W5500",
+        "state:vjtag/models.py::PLUGINS",
+        "type:vjtag/models.py::Board"
+      ],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 70,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "Peripherals receive pin levels, never expected test results.",
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 70,
+        "complexity": 36,
+        "fanIn": 5,
+        "fanOut": 0,
+        "pagerank": 1.0,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 5
+      }
+    },
+    {
+      "id": "type:vjtag/models.py::W5500",
+      "name": "W5500",
+      "qualifiedName": "vjtag.models.W5500",
+      "kind": "type",
+      "parentId": "file:vjtag/models.py",
+      "role": "container",
+      "childrenIds": [
+        "fn:vjtag/models.py::W5500.__init__",
+        "fn:vjtag/models.py::W5500.update"
+      ],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 4,
+        "endLine": 28,
+        "startCol": 0,
+        "endCol": 21
+      },
+      "signature": "class W5500",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 25,
+        "complexity": 13,
+        "fanIn": 0,
+        "fanOut": 0,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": -1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/models.py::W5500.__init__",
+      "name": "__init__",
+      "qualifiedName": "vjtag.models.W5500.__init__",
+      "kind": "callable",
+      "parentId": "type:vjtag/models.py::W5500",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 5,
+        "endLine": 9,
+        "startCol": 4,
+        "endCol": 23
+      },
+      "signature": "def __init__(self, pins)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 5,
+        "complexity": 1,
+        "fanIn": 0,
+        "fanOut": 0,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": -1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/models.py::W5500.update",
+      "name": "update",
+      "qualifiedName": "vjtag.models.W5500.update",
+      "kind": "callable",
+      "parentId": "type:vjtag/models.py::W5500",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 11,
+        "endLine": 28,
+        "startCol": 4,
+        "endCol": 21
+      },
+      "signature": "def update(self, levels)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 18,
+        "complexity": 13,
+        "fanIn": 4,
+        "fanOut": 0,
+        "pagerank": 0.893,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 5
+      }
+    },
+    {
+      "id": "state:vjtag/models.py::PLUGINS",
+      "name": "PLUGINS",
+      "qualifiedName": "vjtag.models.PLUGINS",
+      "kind": "state",
+      "parentId": "file:vjtag/models.py",
+      "role": "data",
+      "childrenIds": [],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 31,
+        "endLine": 31,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": "PLUGINS = {'w5500': W5500}",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 1,
+        "complexity": 1,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.3417,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "type:vjtag/models.py::Board",
+      "name": "Board",
+      "qualifiedName": "vjtag.models.Board",
+      "kind": "type",
+      "parentId": "file:vjtag/models.py",
+      "role": "data",
+      "childrenIds": [
+        "fn:vjtag/models.py::Board.__init__",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vjtag/models.py::Board.settle"
+      ],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 34,
+        "endLine": 70,
+        "startCol": 0,
+        "endCol": 62
+      },
+      "signature": "class Board",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 37,
+        "complexity": 22,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.2367,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/models.py::Board.__init__",
+      "name": "__init__",
+      "qualifiedName": "vjtag.models.Board.__init__",
+      "kind": "callable",
+      "parentId": "type:vjtag/models.py::Board",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 35,
+        "endLine": 51,
+        "startCol": 4,
+        "endCol": 58
+      },
+      "signature": "def __init__(self, spec, fault='')",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 17,
+        "complexity": 16,
+        "fanIn": 2,
+        "fanOut": 1,
+        "pagerank": 0.2367,
+        "betweenness": 0.0472,
+        "depth": 1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/models.py::Board.resolve",
+      "name": "resolve",
+      "qualifiedName": "vjtag.models.Board.resolve",
+      "kind": "callable",
+      "parentId": "type:vjtag/models.py::Board",
+      "role": "sink",
+      "childrenIds": [],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 53,
+        "endLine": 63,
+        "startCol": 4,
+        "endCol": 82
+      },
+      "signature": "def resolve(self, drives)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "io_sink"
+      ],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 11,
+        "complexity": 5,
+        "fanIn": 4,
+        "fanOut": 1,
+        "pagerank": 0.4935,
+        "betweenness": 0.0224,
+        "depth": 1,
+        "circuitCount": 5
+      }
+    },
+    {
+      "id": "fn:vjtag/models.py::Board.settle",
+      "name": "settle",
+      "qualifiedName": "vjtag.models.Board.settle",
+      "kind": "callable",
+      "parentId": "type:vjtag/models.py::Board",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/models.py",
+      "span": {
+        "startLine": 65,
+        "endLine": 70,
+        "startCol": 4,
+        "endCol": 62
+      },
+      "signature": "def settle(self, drives)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "io_sink"
+      ],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": true,
+      "metrics": {
+        "loc": 6,
+        "complexity": 3,
+        "fanIn": 1,
+        "fanOut": 2,
+        "pagerank": 0.4239,
+        "betweenness": 0.0448,
+        "depth": 3,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "file:vjtag/runner.py",
+      "name": "runner.py",
+      "qualifiedName": "vjtag.runner",
+      "kind": "file",
+      "parentId": "pkg:vjtag",
+      "role": "entrypoint",
+      "childrenIds": [
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::link_test",
+        "fn:vjtag/runner.py::version_test",
+        "fn:vjtag/runner.py::run",
+        "fn:vjtag/runner.py::campaign"
+      ],
+      "filePath": "vjtag/runner.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 139,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:5",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 139,
+        "complexity": 53,
+        "fanIn": 2,
+        "fanOut": 4,
+        "pagerank": 0.4172,
+        "betweenness": 0.7097,
+        "depth": 0,
+        "circuitCount": 5
+      }
+    },
+    {
+      "id": "fn:vjtag/runner.py::read_spec",
+      "name": "read_spec",
+      "qualifiedName": "vjtag.runner.read_spec",
+      "kind": "callable",
+      "parentId": "file:vjtag/runner.py",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/runner.py",
+      "span": {
+        "startLine": 9,
+        "endLine": 21,
+        "startCol": 0,
+        "endCol": 15
+      },
+      "signature": "def read_spec(path, pcb=None)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:5",
+      "sccId": null,
+      "isDominator": true,
+      "metrics": {
+        "loc": 13,
+        "complexity": 6,
+        "fanIn": 1,
+        "fanOut": 2,
+        "pagerank": 0.2357,
+        "betweenness": 0.033,
+        "depth": 2,
+        "circuitCount": 4
+      }
+    },
+    {
+      "id": "fn:vjtag/runner.py::link_test",
+      "name": "link_test",
+      "qualifiedName": "vjtag.runner.link_test",
+      "kind": "callable",
+      "parentId": "file:vjtag/runner.py",
+      "role": "orchestrator",
+      "childrenIds": [],
+      "filePath": "vjtag/runner.py",
+      "span": {
+        "startLine": 24,
+        "endLine": 48,
+        "startCol": 0,
+        "endCol": 72
+      },
+      "signature": "def link_test(chain, paths, errors)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "io_sink"
+      ],
+      "communityId": "comm:5",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 25,
+        "complexity": 14,
+        "fanIn": 1,
+        "fanOut": 4,
+        "pagerank": 0.184,
+        "betweenness": 0.0212,
+        "depth": 1,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:vjtag/runner.py::version_test",
+      "name": "version_test",
+      "qualifiedName": "vjtag.runner.version_test",
+      "kind": "callable",
+      "parentId": "file:vjtag/runner.py",
+      "role": "orchestrator",
+      "childrenIds": [],
+      "filePath": "vjtag/runner.py",
+      "span": {
+        "startLine": 51,
+        "endLine": 81,
+        "startCol": 0,
+        "endCol": 58
+      },
+      "signature": "def version_test(chain, host, errors)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:5",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 31,
+        "complexity": 7,
+        "fanIn": 1,
+        "fanOut": 3,
+        "pagerank": 0.184,
+        "betweenness": 0.0212,
+        "depth": 1,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:vjtag/runner.py::run",
+      "name": "run",
+      "qualifiedName": "vjtag.runner.run",
+      "kind": "callable",
+      "parentId": "file:vjtag/runner.py",
+      "role": "entrypoint",
+      "childrenIds": [],
+      "filePath": "vjtag/runner.py",
+      "span": {
+        "startLine": 84,
+        "endLine": 123,
+        "startCol": 0,
+        "endCol": 44
+      },
+      "signature": "def run(spec, fault='', svf=None)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [
+        "named_entry",
+        "io_sink"
+      ],
+      "communityId": "comm:5",
+      "sccId": null,
+      "isDominator": true,
+      "metrics": {
+        "loc": 40,
+        "complexity": 18,
+        "fanIn": 4,
+        "fanOut": 10,
+        "pagerank": 0.7165,
+        "betweenness": 0.7417,
+        "depth": 0,
+        "circuitCount": 5
+      }
+    },
+    {
+      "id": "fn:vjtag/runner.py::campaign",
+      "name": "campaign",
+      "qualifiedName": "vjtag.runner.campaign",
+      "kind": "callable",
+      "parentId": "file:vjtag/runner.py",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/runner.py",
+      "span": {
+        "startLine": 126,
+        "endLine": 139,
+        "startCol": 0,
+        "endCol": 111
+      },
+      "signature": "def campaign(spec)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:5",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 14,
+        "complexity": 8,
+        "fanIn": 0,
+        "fanOut": 1,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": 0,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "file:vjtag/tap.py",
+      "name": "tap.py",
+      "qualifiedName": "vjtag.tap",
+      "kind": "file",
+      "parentId": "pkg:vjtag",
+      "role": "container",
+      "childrenIds": [
+        "state:vjtag/tap.py::NEXT",
+        "type:vjtag/tap.py::Tap",
+        "type:vjtag/tap.py::Chain"
+      ],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 1,
+        "endLine": 117,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": null,
+      "docstring": "One tick advances one TCK. Shift out bit zero first.",
+      "decorators": [],
+      "tags": [
+        "state_mutation"
+      ],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 117,
+        "complexity": 50,
+        "fanIn": 2,
+        "fanOut": 1,
+        "pagerank": 0.6146,
+        "betweenness": 0.0645,
+        "depth": 1,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "state:vjtag/tap.py::NEXT",
+      "name": "NEXT",
+      "qualifiedName": "vjtag.tap.NEXT",
+      "kind": "state",
+      "parentId": "file:vjtag/tap.py",
+      "role": "data",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 2,
+        "endLine": 5,
+        "startCol": 0,
+        "endCol": 0
+      },
+      "signature": "NEXT = {'RESET': ('IDLE', 'RESET'), 'IDLE': ('IDLE', 'SELECT_DR'), 'SELECT_DR': ('CAPTURE_DR', 'SELE",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 4,
+        "complexity": 1,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.4239,
+        "betweenness": 0.0,
+        "depth": 3,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "type:vjtag/tap.py::Tap",
+      "name": "Tap",
+      "qualifiedName": "vjtag.tap.Tap",
+      "kind": "type",
+      "parentId": "file:vjtag/tap.py",
+      "role": "container",
+      "childrenIds": [
+        "fn:vjtag/tap.py::Tap.__init__",
+        "fn:vjtag/tap.py::Tap.reset",
+        "fn:vjtag/tap.py::Tap.drives",
+        "fn:vjtag/tap.py::Tap.tick"
+      ],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 14,
+        "endLine": 58,
+        "startCol": 0,
+        "endCol": 16
+      },
+      "signature": "class Tap",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 45,
+        "complexity": 24,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.1927,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Tap.__init__",
+      "name": "__init__",
+      "qualifiedName": "vjtag.tap.Tap.__init__",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Tap",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 15,
+        "endLine": 26,
+        "startCol": 4,
+        "endCol": 20
+      },
+      "signature": "def __init__(self, model)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 12,
+        "complexity": 12,
+        "fanIn": 1,
+        "fanOut": 1,
+        "pagerank": 0.1927,
+        "betweenness": 0.0448,
+        "depth": 2,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Tap.reset",
+      "name": "reset",
+      "qualifiedName": "vjtag.tap.Tap.reset",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Tap",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 28,
+        "endLine": 30,
+        "startCol": 4,
+        "endCol": 35
+      },
+      "signature": "def reset(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 3,
+        "complexity": 1,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.3043,
+        "betweenness": 0.0,
+        "depth": 3,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Tap.drives",
+      "name": "drives",
+      "qualifiedName": "vjtag.tap.Tap.drives",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Tap",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 32,
+        "endLine": 36,
+        "startCol": 4,
+        "endCol": 52
+      },
+      "signature": "def drives(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 5,
+        "complexity": 4,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.4239,
+        "betweenness": 0.0,
+        "depth": 3,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Tap.tick",
+      "name": "tick",
+      "qualifiedName": "vjtag.tap.Tap.tick",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Tap",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 38,
+        "endLine": 58,
+        "startCol": 4,
+        "endCol": 16
+      },
+      "signature": "def tick(self, state, bit, levels)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 21,
+        "complexity": 10,
+        "fanIn": 0,
+        "fanOut": 0,
+        "pagerank": 0.1405,
+        "betweenness": 0.0,
+        "depth": -1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "type:vjtag/tap.py::Chain",
+      "name": "Chain",
+      "qualifiedName": "vjtag.tap.Chain",
+      "kind": "type",
+      "parentId": "file:vjtag/tap.py",
+      "role": "container",
+      "childrenIds": [
+        "fn:vjtag/tap.py::Chain.__init__",
+        "fn:vjtag/tap.py::Chain.tick",
+        "fn:vjtag/tap.py::Chain.reset",
+        "fn:vjtag/tap.py::Chain.scan",
+        "fn:vjtag/tap.py::Chain.select",
+        "fn:vjtag/tap.py::Chain.cells"
+      ],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 61,
+        "endLine": 117,
+        "startCol": 0,
+        "endCol": 74
+      },
+      "signature": "class Chain",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 57,
+        "complexity": 25,
+        "fanIn": 1,
+        "fanOut": 0,
+        "pagerank": 0.184,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Chain.__init__",
+      "name": "__init__",
+      "qualifiedName": "vjtag.tap.Chain.__init__",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Chain",
+      "role": "orchestrator",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 62,
+        "endLine": 70,
+        "startCol": 4,
+        "endCol": 20
+      },
+      "signature": "def __init__(self, models, settle=lambda drives: {})",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 9,
+        "complexity": 3,
+        "fanIn": 1,
+        "fanOut": 3,
+        "pagerank": 0.184,
+        "betweenness": 0.1698,
+        "depth": 1,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Chain.tick",
+      "name": "tick",
+      "qualifiedName": "vjtag.tap.Chain.tick",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Chain",
+      "role": "hub",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 72,
+        "endLine": 83,
+        "startCol": 4,
+        "endCol": 18
+      },
+      "signature": "def tick(self, tms, tdi=0)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": true,
+      "metrics": {
+        "loc": 12,
+        "complexity": 8,
+        "fanIn": 2,
+        "fanOut": 3,
+        "pagerank": 1.0,
+        "betweenness": 0.217,
+        "depth": 2,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Chain.reset",
+      "name": "reset",
+      "qualifiedName": "vjtag.tap.Chain.reset",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Chain",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 85,
+        "endLine": 89,
+        "startCol": 4,
+        "endCol": 44
+      },
+      "signature": "def reset(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 5,
+        "complexity": 2,
+        "fanIn": 1,
+        "fanOut": 1,
+        "pagerank": 0.1927,
+        "betweenness": 0.0142,
+        "depth": 2,
+        "circuitCount": 0
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Chain.scan",
+      "name": "scan",
+      "qualifiedName": "vjtag.tap.Chain.scan",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Chain",
+      "role": "hub",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 91,
+        "endLine": 107,
+        "startCol": 4,
+        "endCol": 21
+      },
+      "signature": "def scan(self, reg, n, value, expected=None, mask=None)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": true,
+      "metrics": {
+        "loc": 17,
+        "complexity": 12,
+        "fanIn": 5,
+        "fanOut": 1,
+        "pagerank": 0.8185,
+        "betweenness": 0.2335,
+        "depth": 1,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Chain.select",
+      "name": "select",
+      "qualifiedName": "vjtag.tap.Chain.select",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Chain",
+      "role": "transform",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 109,
+        "endLine": 114,
+        "startCol": 4,
+        "endCol": 40
+      },
+      "signature": "def select(self, op)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 6,
+        "complexity": 2,
+        "fanIn": 3,
+        "fanOut": 1,
+        "pagerank": 0.3035,
+        "betweenness": 0.0,
+        "depth": 1,
+        "circuitCount": 1
+      }
+    },
+    {
+      "id": "fn:vjtag/tap.py::Chain.cells",
+      "name": "cells",
+      "qualifiedName": "vjtag.tap.Chain.cells",
+      "kind": "callable",
+      "parentId": "type:vjtag/tap.py::Chain",
+      "role": "utility",
+      "childrenIds": [],
+      "filePath": "vjtag/tap.py",
+      "span": {
+        "startLine": 116,
+        "endLine": 117,
+        "startCol": 4,
+        "endCol": 74
+      },
+      "signature": "def cells(self)",
+      "docstring": null,
+      "decorators": [],
+      "tags": [],
+      "communityId": "comm:2",
+      "sccId": null,
+      "isDominator": false,
+      "metrics": {
+        "loc": 2,
+        "complexity": 3,
+        "fanIn": 2,
+        "fanOut": 0,
+        "pagerank": 0.1785,
+        "betweenness": 0.0,
+        "depth": 2,
+        "circuitCount": 1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e:1",
+      "source": "file:bench.py",
+      "target": "file:vel/core.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 8,
+      "label": null
+    },
+    {
+      "id": "e:2",
+      "source": "file:bench.py",
+      "target": "file:vel/report.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 9,
+      "label": null
+    },
+    {
+      "id": "e:3",
+      "source": "file:bench.py",
+      "target": "fn:bench.py::main",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 54,
+      "label": null
+    },
+    {
+      "id": "e:4",
+      "source": "file:bench.py",
+      "target": "fn:vjtag/models.py::Board.resolve",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 11,
+      "label": null
+    },
+    {
+      "id": "e:5",
+      "source": "file:demo.py",
+      "target": "file:bench.py",
+      "kind": "IMPORTS",
+      "weight": 2,
+      "line": 9,
+      "label": null
+    },
+    {
+      "id": "e:6",
+      "source": "file:demo.py",
+      "target": "file:vel/core.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 7,
+      "label": null
+    },
+    {
+      "id": "e:7",
+      "source": "file:demo.py",
+      "target": "file:vel/report.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 8,
+      "label": null
+    },
+    {
+      "id": "e:8",
+      "source": "file:demo.py",
+      "target": "fn:demo.py::cases",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 38,
+      "label": null
+    },
+    {
+      "id": "e:9",
+      "source": "file:demo.py",
+      "target": "fn:vel/report.py::page",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 41,
+      "label": null
+    },
+    {
+      "id": "e:10",
+      "source": "file:test_suite.py",
+      "target": "file:vel/core.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 4,
+      "label": null
+    },
+    {
+      "id": "e:11",
+      "source": "file:test_suite.py",
+      "target": "file:vel/logic.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 5,
+      "label": null
+    },
+    {
+      "id": "e:12",
+      "source": "file:test_suite.py",
+      "target": "file:vjtag/importer.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 6,
+      "label": null
+    },
+    {
+      "id": "e:13",
+      "source": "file:vel/core.py",
+      "target": "file:vel/kicad.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 10,
+      "label": null
+    },
+    {
+      "id": "e:14",
+      "source": "file:vel/core.py",
+      "target": "file:vel/logic.py",
+      "kind": "IMPORTS",
+      "weight": 3,
+      "line": 9,
+      "label": null
+    },
+    {
+      "id": "e:15",
+      "source": "file:vel/core.py",
+      "target": "file:vjtag/importer.py",
+      "kind": "IMPORTS",
+      "weight": 3,
+      "line": 7,
+      "label": null
+    },
+    {
+      "id": "e:16",
+      "source": "file:vel/core.py",
+      "target": "file:vjtag/runner.py",
+      "kind": "IMPORTS",
+      "weight": 2,
+      "line": 8,
+      "label": null
+    },
+    {
+      "id": "e:17",
+      "source": "file:vel/logic.py",
+      "target": "file:vjtag/models.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 5,
+      "label": null
+    },
+    {
+      "id": "e:18",
+      "source": "file:vel/logic.py",
+      "target": "file:vjtag/runner.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 4,
+      "label": null
+    },
+    {
+      "id": "e:19",
+      "source": "file:vjtag/runner.py",
+      "target": "file:vjtag/formats.py",
+      "kind": "IMPORTS",
+      "weight": 2,
+      "line": 3,
+      "label": null
+    },
+    {
+      "id": "e:20",
+      "source": "file:vjtag/runner.py",
+      "target": "file:vjtag/importer.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 4,
+      "label": null
+    },
+    {
+      "id": "e:21",
+      "source": "file:vjtag/runner.py",
+      "target": "file:vjtag/models.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 5,
+      "label": null
+    },
+    {
+      "id": "e:22",
+      "source": "file:vjtag/runner.py",
+      "target": "file:vjtag/tap.py",
+      "kind": "IMPORTS",
+      "weight": 1,
+      "line": 6,
+      "label": null
+    },
+    {
+      "id": "e:23",
+      "source": "file:vjtag/tap.py",
+      "target": "state:vjtag/tap.py::NEXT",
+      "kind": "WRITES",
+      "weight": 2,
+      "line": 11,
+      "label": null
+    },
+    {
+      "id": "e:24",
+      "source": "fn:bench.py::main",
+      "target": "fn:bench.py::find_cli",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 35,
+      "label": null
+    },
+    {
+      "id": "e:25",
+      "source": "fn:bench.py::main",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 35,
+      "label": null
+    },
+    {
+      "id": "e:26",
+      "source": "fn:bench.py::main",
+      "target": "fn:vel/report.py::page",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 40,
+      "label": null
+    },
+    {
+      "id": "e:27",
+      "source": "fn:bench.py::main",
+      "target": "fn:vjtag/models.py::Board.resolve",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 33,
+      "label": null
+    },
+    {
+      "id": "e:28",
+      "source": "fn:bench.py::main",
+      "target": "state:bench.py::ROOT",
+      "kind": "READS",
+      "weight": 2,
+      "line": 29,
+      "label": null
+    },
+    {
+      "id": "e:29",
+      "source": "fn:demo.py::cases",
+      "target": "fn:bench.py::find_cli",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 31,
+      "label": null
+    },
+    {
+      "id": "e:30",
+      "source": "fn:demo.py::cases",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 31,
+      "label": null
+    },
+    {
+      "id": "e:31",
+      "source": "fn:demo.py::cases",
+      "target": "state:bench.py::ROOT",
+      "kind": "READS",
+      "weight": 1,
+      "line": 16,
+      "label": null
+    },
+    {
+      "id": "e:32",
+      "source": "fn:test_suite.py::Tests.setUp",
+      "target": "state:test_suite.py::ROOT",
+      "kind": "READS",
+      "weight": 1,
+      "line": 18,
+      "label": null
+    },
+    {
+      "id": "e:33",
+      "source": "fn:test_suite.py::Tests.test_bom",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 36,
+      "label": null
+    },
+    {
+      "id": "e:34",
+      "source": "fn:test_suite.py::Tests.test_bom",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 36,
+      "label": null
+    },
+    {
+      "id": "e:35",
+      "source": "fn:test_suite.py::Tests.test_copper_break",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 3,
+      "line": 87,
+      "label": null
+    },
+    {
+      "id": "e:36",
+      "source": "fn:test_suite.py::Tests.test_copper_break",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 86,
+      "label": null
+    },
+    {
+      "id": "e:37",
+      "source": "fn:test_suite.py::Tests.test_copper_break",
+      "target": "fn:vjtag/importer.py::load",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 81,
+      "label": null
+    },
+    {
+      "id": "e:38",
+      "source": "fn:test_suite.py::Tests.test_cs",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 57,
+      "label": null
+    },
+    {
+      "id": "e:39",
+      "source": "fn:test_suite.py::Tests.test_cs",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 56,
+      "label": null
+    },
+    {
+      "id": "e:40",
+      "source": "fn:test_suite.py::Tests.test_generic",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 93,
+      "label": null
+    },
+    {
+      "id": "e:41",
+      "source": "fn:test_suite.py::Tests.test_generic",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 92,
+      "label": null
+    },
+    {
+      "id": "e:42",
+      "source": "fn:test_suite.py::Tests.test_generic_without_schematic",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 99,
+      "label": null
+    },
+    {
+      "id": "e:43",
+      "source": "fn:test_suite.py::Tests.test_generic_without_schematic",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 98,
+      "label": null
+    },
+    {
+      "id": "e:44",
+      "source": "fn:test_suite.py::Tests.test_no_cli",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 31,
+      "label": null
+    },
+    {
+      "id": "e:45",
+      "source": "fn:test_suite.py::Tests.test_no_cli",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 31,
+      "label": null
+    },
+    {
+      "id": "e:46",
+      "source": "fn:test_suite.py::Tests.test_orbit",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 76,
+      "label": null
+    },
+    {
+      "id": "e:47",
+      "source": "fn:test_suite.py::Tests.test_orbit",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 75,
+      "label": null
+    },
+    {
+      "id": "e:48",
+      "source": "fn:test_suite.py::Tests.test_orbit",
+      "target": "state:test_suite.py::ROOT",
+      "kind": "READS",
+      "weight": 1,
+      "line": 75,
+      "label": null
+    },
+    {
+      "id": "e:49",
+      "source": "fn:test_suite.py::Tests.test_repeatability",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 27,
+      "label": null
+    },
+    {
+      "id": "e:50",
+      "source": "fn:test_suite.py::Tests.test_repeatability",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 22,
+      "label": null
+    },
+    {
+      "id": "e:51",
+      "source": "fn:test_suite.py::Tests.test_swap",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 53,
+      "label": null
+    },
+    {
+      "id": "e:52",
+      "source": "fn:test_suite.py::Tests.test_swap",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 51,
+      "label": null
+    },
+    {
+      "id": "e:53",
+      "source": "fn:test_suite.py::Tests.test_uart_mismatch",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 67,
+      "label": null
+    },
+    {
+      "id": "e:54",
+      "source": "fn:test_suite.py::Tests.test_uart_mismatch",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 66,
+      "label": null
+    },
+    {
+      "id": "e:55",
+      "source": "fn:test_suite.py::Tests.test_uart_open",
+      "target": "fn:vel/logic.py::serial",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 72,
+      "label": null
+    },
+    {
+      "id": "e:56",
+      "source": "fn:test_suite.py::Tests.test_uart_open",
+      "target": "fn:vjtag/importer.py::load",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 72,
+      "label": null
+    },
+    {
+      "id": "e:57",
+      "source": "fn:test_suite.py::Tests.test_wrong_value_even_if_bom_agrees",
+      "target": "fn:test_suite.py::check",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 43,
+      "label": null
+    },
+    {
+      "id": "e:58",
+      "source": "fn:test_suite.py::Tests.test_wrong_value_even_if_bom_agrees",
+      "target": "fn:vel/core.py::verify",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 42,
+      "label": null
+    },
+    {
+      "id": "e:59",
+      "source": "fn:vel/core.py::parts",
+      "target": "fn:vjtag/importer.py::children",
+      "kind": "CALLS",
+      "weight": 4,
+      "line": 15,
+      "label": null
+    },
+    {
+      "id": "e:60",
+      "source": "fn:vel/core.py::parts",
+      "target": "fn:vjtag/importer.py::parse",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 15,
+      "label": null
+    },
+    {
+      "id": "e:61",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vel/core.py::inventory",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 73,
+      "label": null
+    },
+    {
+      "id": "e:62",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vel/core.py::parts",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 70,
+      "label": null
+    },
+    {
+      "id": "e:63",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vel/kicad.py::inspect",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 86,
+      "label": null
+    },
+    {
+      "id": "e:64",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vel/logic.py::campaign",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 124,
+      "label": null
+    },
+    {
+      "id": "e:65",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vel/logic.py::serial",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 131,
+      "label": null
+    },
+    {
+      "id": "e:66",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vel/logic.py::two_frames",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 117,
+      "label": null
+    },
+    {
+      "id": "e:67",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vjtag/importer.py::load",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 60,
+      "label": null
+    },
+    {
+      "id": "e:68",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vjtag/models.py::Board.resolve",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 51,
+      "label": null
+    },
+    {
+      "id": "e:69",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vjtag/runner.py::read_spec",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 95,
+      "label": null
+    },
+    {
+      "id": "e:70",
+      "source": "fn:vel/core.py::verify",
+      "target": "fn:vjtag/runner.py::run",
+      "kind": "CALLS",
+      "weight": 3,
+      "line": 112,
+      "label": null
+    },
+    {
+      "id": "e:71",
+      "source": "fn:vel/logic.py::campaign",
+      "target": "fn:vel/logic.py::two_frames",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 68,
+      "label": null
+    },
+    {
+      "id": "e:72",
+      "source": "fn:vel/logic.py::campaign",
+      "target": "fn:vjtag/runner.py::run",
+      "kind": "CALLS",
+      "weight": 3,
+      "line": 68,
+      "label": null
+    },
+    {
+      "id": "e:73",
+      "source": "fn:vel/logic.py::serial",
+      "target": "fn:vjtag/models.py::Board.__init__",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 15,
+      "label": null
+    },
+    {
+      "id": "e:74",
+      "source": "fn:vel/logic.py::serial",
+      "target": "fn:vjtag/models.py::Board.resolve",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 31,
+      "label": null
+    },
+    {
+      "id": "e:75",
+      "source": "fn:vel/logic.py::serial",
+      "target": "type:vjtag/models.py::Board",
+      "kind": "INSTANTIATES",
+      "weight": 1,
+      "line": 15,
+      "label": null
+    },
+    {
+      "id": "e:76",
+      "source": "fn:vel/logic.py::two_frames",
+      "target": "fn:vjtag/runner.py::run",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 53,
+      "label": null
+    },
+    {
+      "id": "e:77",
+      "source": "fn:vel/report.py::detail",
+      "target": "fn:vel/report.py::badge",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 23,
+      "label": null
+    },
+    {
+      "id": "e:78",
+      "source": "fn:vel/report.py::page",
+      "target": "fn:vel/report.py::badge",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 32,
+      "label": null
+    },
+    {
+      "id": "e:79",
+      "source": "fn:vel/report.py::page",
+      "target": "fn:vel/report.py::detail",
+      "kind": "CALLS",
+      "weight": 3,
+      "line": 45,
+      "label": null
+    },
+    {
+      "id": "e:80",
+      "source": "fn:vel/report.py::page",
+      "target": "state:vel/report.py::STYLE",
+      "kind": "READS",
+      "weight": 1,
+      "line": 29,
+      "label": null
+    },
+    {
+      "id": "e:81",
+      "source": "fn:vjtag/formats.py::replay",
+      "target": "fn:vjtag/tap.py::Chain.scan",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 55,
+      "label": null
+    },
+    {
+      "id": "e:82",
+      "source": "fn:vjtag/importer.py::load",
+      "target": "fn:vjtag/importer.py::children",
+      "kind": "CALLS",
+      "weight": 6,
+      "line": 52,
+      "label": null
+    },
+    {
+      "id": "e:83",
+      "source": "fn:vjtag/importer.py::load",
+      "target": "fn:vjtag/importer.py::parse",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 45,
+      "label": null
+    },
+    {
+      "id": "e:84",
+      "source": "fn:vjtag/models.py::Board.__init__",
+      "target": "state:vjtag/models.py::PLUGINS",
+      "kind": "READS",
+      "weight": 1,
+      "line": 38,
+      "label": null
+    },
+    {
+      "id": "e:85",
+      "source": "fn:vjtag/models.py::Board.resolve",
+      "target": "fn:vjtag/models.py::W5500.update",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 62,
+      "label": null
+    },
+    {
+      "id": "e:86",
+      "source": "fn:vjtag/models.py::Board.settle",
+      "target": "fn:vjtag/models.py::Board.resolve",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 66,
+      "label": null
+    },
+    {
+      "id": "e:87",
+      "source": "fn:vjtag/models.py::Board.settle",
+      "target": "fn:vjtag/models.py::W5500.update",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 69,
+      "label": null
+    },
+    {
+      "id": "e:88",
+      "source": "fn:vjtag/runner.py::campaign",
+      "target": "fn:vjtag/runner.py::run",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 127,
+      "label": null
+    },
+    {
+      "id": "e:89",
+      "source": "fn:vjtag/runner.py::link_test",
+      "target": "fn:vjtag/models.py::W5500.update",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 45,
+      "label": null
+    },
+    {
+      "id": "e:90",
+      "source": "fn:vjtag/runner.py::link_test",
+      "target": "fn:vjtag/tap.py::Chain.cells",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 25,
+      "label": null
+    },
+    {
+      "id": "e:91",
+      "source": "fn:vjtag/runner.py::link_test",
+      "target": "fn:vjtag/tap.py::Chain.scan",
+      "kind": "CALLS",
+      "weight": 3,
+      "line": 32,
+      "label": null
+    },
+    {
+      "id": "e:92",
+      "source": "fn:vjtag/runner.py::link_test",
+      "target": "fn:vjtag/tap.py::Chain.select",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 31,
+      "label": null
+    },
+    {
+      "id": "e:93",
+      "source": "fn:vjtag/runner.py::read_spec",
+      "target": "fn:vjtag/formats.py::bsdl",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 14,
+      "label": null
+    },
+    {
+      "id": "e:94",
+      "source": "fn:vjtag/runner.py::read_spec",
+      "target": "fn:vjtag/importer.py::load",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 16,
+      "label": null
+    },
+    {
+      "id": "e:95",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "fn:vjtag/formats.py::replay",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 97,
+      "label": null
+    },
+    {
+      "id": "e:96",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "fn:vjtag/models.py::Board.__init__",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 85,
+      "label": null
+    },
+    {
+      "id": "e:97",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "fn:vjtag/models.py::W5500.update",
+      "kind": "CALLS",
+      "weight": 3,
+      "line": 111,
+      "label": null
+    },
+    {
+      "id": "e:98",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "fn:vjtag/runner.py::link_test",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 113,
+      "label": null
+    },
+    {
+      "id": "e:99",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "fn:vjtag/runner.py::version_test",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 111,
+      "label": null
+    },
+    {
+      "id": "e:100",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "fn:vjtag/tap.py::Chain.__init__",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 93,
+      "label": null
+    },
+    {
+      "id": "e:101",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "fn:vjtag/tap.py::Chain.scan",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 103,
+      "label": null
+    },
+    {
+      "id": "e:102",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "fn:vjtag/tap.py::Chain.select",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 107,
+      "label": null
+    },
+    {
+      "id": "e:103",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "type:vjtag/models.py::Board",
+      "kind": "INSTANTIATES",
+      "weight": 1,
+      "line": 85,
+      "label": null
+    },
+    {
+      "id": "e:104",
+      "source": "fn:vjtag/runner.py::run",
+      "target": "type:vjtag/tap.py::Chain",
+      "kind": "INSTANTIATES",
+      "weight": 1,
+      "line": 93,
+      "label": null
+    },
+    {
+      "id": "e:105",
+      "source": "fn:vjtag/runner.py::version_test",
+      "target": "fn:vjtag/tap.py::Chain.cells",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 52,
+      "label": null
+    },
+    {
+      "id": "e:106",
+      "source": "fn:vjtag/runner.py::version_test",
+      "target": "fn:vjtag/tap.py::Chain.scan",
+      "kind": "CALLS",
+      "weight": 7,
+      "line": 62,
+      "label": null
+    },
+    {
+      "id": "e:107",
+      "source": "fn:vjtag/runner.py::version_test",
+      "target": "fn:vjtag/tap.py::Chain.select",
+      "kind": "CALLS",
+      "weight": 2,
+      "line": 61,
+      "label": null
+    },
+    {
+      "id": "e:108",
+      "source": "fn:vjtag/tap.py::Chain.__init__",
+      "target": "fn:vjtag/tap.py::Chain.reset",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 70,
+      "label": null
+    },
+    {
+      "id": "e:109",
+      "source": "fn:vjtag/tap.py::Chain.__init__",
+      "target": "fn:vjtag/tap.py::Tap.__init__",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 63,
+      "label": null
+    },
+    {
+      "id": "e:110",
+      "source": "fn:vjtag/tap.py::Chain.__init__",
+      "target": "type:vjtag/tap.py::Tap",
+      "kind": "INSTANTIATES",
+      "weight": 1,
+      "line": 63,
+      "label": null
+    },
+    {
+      "id": "e:111",
+      "source": "fn:vjtag/tap.py::Chain.reset",
+      "target": "fn:vjtag/tap.py::Chain.tick",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 88,
+      "label": null
+    },
+    {
+      "id": "e:112",
+      "source": "fn:vjtag/tap.py::Chain.scan",
+      "target": "fn:vjtag/tap.py::Chain.tick",
+      "kind": "CALLS",
+      "weight": 4,
+      "line": 98,
+      "label": null
+    },
+    {
+      "id": "e:113",
+      "source": "fn:vjtag/tap.py::Chain.select",
+      "target": "fn:vjtag/tap.py::Chain.scan",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 114,
+      "label": null
+    },
+    {
+      "id": "e:114",
+      "source": "fn:vjtag/tap.py::Chain.tick",
+      "target": "fn:vjtag/models.py::Board.settle",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 81,
+      "label": null
+    },
+    {
+      "id": "e:115",
+      "source": "fn:vjtag/tap.py::Chain.tick",
+      "target": "fn:vjtag/tap.py::Tap.drives",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 81,
+      "label": null
+    },
+    {
+      "id": "e:116",
+      "source": "fn:vjtag/tap.py::Chain.tick",
+      "target": "state:vjtag/tap.py::NEXT",
+      "kind": "READS",
+      "weight": 1,
+      "line": 76,
+      "label": null
+    },
+    {
+      "id": "e:117",
+      "source": "fn:vjtag/tap.py::Tap.__init__",
+      "target": "fn:vjtag/tap.py::Tap.reset",
+      "kind": "CALLS",
+      "weight": 1,
+      "line": 26,
+      "label": null
+    }
+  ],
+  "circuits": [
+    {
+      "id": "circuit:1",
+      "name": "Cases",
+      "entryId": "fn:demo.py::cases",
+      "sinkIds": [
+        "fn:bench.py::find_cli",
+        "state:bench.py::ROOT",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/formats.py::bsdl"
+      ],
+      "nodeIds": [
+        "fn:demo.py::cases",
+        "fn:bench.py::find_cli",
+        "fn:vel/core.py::verify",
+        "state:bench.py::ROOT",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vjtag/importer.py::load",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::run",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign",
+        "fn:vel/logic.py::serial",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/formats.py::bsdl"
+      ],
+      "edgeIds": [
+        "e:29",
+        "e:30",
+        "e:31",
+        "e:68",
+        "e:67",
+        "e:62",
+        "e:61",
+        "e:63",
+        "e:69",
+        "e:70",
+        "e:66",
+        "e:64",
+        "e:65",
+        "e:85",
+        "e:83",
+        "e:82",
+        "e:59",
+        "e:60",
+        "e:93",
+        "e:94",
+        "e:97",
+        "e:76",
+        "e:71",
+        "e:72",
+        "e:74"
+      ],
+      "dominatorIds": [
+        "fn:demo.py::cases",
+        "fn:vel/core.py::verify",
+        "fn:vjtag/runner.py::read_spec"
+      ],
+      "readingOrderIds": [
+        "fn:bench.py::find_cli",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/importer.py::load",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/formats.py::bsdl",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::run",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign",
+        "fn:vel/logic.py::serial",
+        "fn:vel/core.py::verify",
+        "state:bench.py::ROOT",
+        "fn:demo.py::cases"
+      ],
+      "fileIds": [
+        "file:demo.py",
+        "file:bench.py",
+        "file:vel/core.py",
+        "file:vjtag/models.py",
+        "file:vjtag/importer.py",
+        "file:vel/kicad.py",
+        "file:vjtag/runner.py",
+        "file:vel/logic.py",
+        "file:vjtag/formats.py"
+      ],
+      "score": 149.0,
+      "kind": "entry"
+    },
+    {
+      "id": "circuit:2",
+      "name": "Test Copper Break",
+      "entryId": "fn:test_suite.py::Tests.test_copper_break",
+      "sinkIds": [
+        "fn:test_suite.py::check",
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/formats.py::bsdl",
+        "fn:vjtag/formats.py::replay"
+      ],
+      "nodeIds": [
+        "fn:test_suite.py::Tests.test_copper_break",
+        "fn:vjtag/importer.py::load",
+        "fn:vel/core.py::verify",
+        "fn:test_suite.py::check",
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::run",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign",
+        "fn:vel/logic.py::serial",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/formats.py::bsdl",
+        "fn:vjtag/formats.py::replay"
+      ],
+      "edgeIds": [
+        "e:37",
+        "e:36",
+        "e:35",
+        "e:83",
+        "e:82",
+        "e:68",
+        "e:67",
+        "e:62",
+        "e:61",
+        "e:63",
+        "e:69",
+        "e:70",
+        "e:66",
+        "e:64",
+        "e:65",
+        "e:85",
+        "e:59",
+        "e:60",
+        "e:93",
+        "e:94",
+        "e:95",
+        "e:97",
+        "e:76",
+        "e:71",
+        "e:72",
+        "e:74"
+      ],
+      "dominatorIds": [
+        "fn:test_suite.py::Tests.test_copper_break",
+        "fn:vel/core.py::verify",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::run"
+      ],
+      "readingOrderIds": [
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/importer.py::load",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/formats.py::bsdl",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/formats.py::replay",
+        "fn:vjtag/runner.py::run",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign",
+        "fn:vel/logic.py::serial",
+        "fn:vel/core.py::verify",
+        "fn:test_suite.py::check",
+        "fn:test_suite.py::Tests.test_copper_break"
+      ],
+      "fileIds": [
+        "file:test_suite.py",
+        "file:vjtag/importer.py",
+        "file:vel/core.py",
+        "file:vjtag/models.py",
+        "file:vel/kicad.py",
+        "file:vjtag/runner.py",
+        "file:vel/logic.py",
+        "file:vjtag/formats.py"
+      ],
+      "score": 147.5,
+      "kind": "route"
+    },
+    {
+      "id": "circuit:3",
+      "name": "Test Generic Without Schematic",
+      "entryId": "fn:test_suite.py::Tests.test_generic_without_schematic",
+      "sinkIds": [
+        "fn:test_suite.py::check",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/formats.py::bsdl",
+        "fn:vjtag/formats.py::replay"
+      ],
+      "nodeIds": [
+        "fn:test_suite.py::Tests.test_generic_without_schematic",
+        "fn:vel/core.py::verify",
+        "fn:test_suite.py::check",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vjtag/importer.py::load",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::run",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign",
+        "fn:vel/logic.py::serial",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/formats.py::bsdl",
+        "fn:vjtag/formats.py::replay"
+      ],
+      "edgeIds": [
+        "e:43",
+        "e:42",
+        "e:68",
+        "e:67",
+        "e:62",
+        "e:61",
+        "e:63",
+        "e:69",
+        "e:70",
+        "e:66",
+        "e:64",
+        "e:65",
+        "e:85",
+        "e:83",
+        "e:82",
+        "e:59",
+        "e:60",
+        "e:93",
+        "e:94",
+        "e:95",
+        "e:97",
+        "e:76",
+        "e:71",
+        "e:72",
+        "e:74"
+      ],
+      "dominatorIds": [
+        "fn:test_suite.py::Tests.test_generic_without_schematic",
+        "fn:vel/core.py::verify",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::run"
+      ],
+      "readingOrderIds": [
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vjtag/importer.py::parse",
+        "fn:vjtag/importer.py::children",
+        "fn:vjtag/importer.py::load",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/formats.py::bsdl",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/formats.py::replay",
+        "fn:vjtag/runner.py::run",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign",
+        "fn:vel/logic.py::serial",
+        "fn:vel/core.py::verify",
+        "fn:test_suite.py::check",
+        "fn:test_suite.py::Tests.test_generic_without_schematic"
+      ],
+      "fileIds": [
+        "file:test_suite.py",
+        "file:vel/core.py",
+        "file:vjtag/models.py",
+        "file:vjtag/importer.py",
+        "file:vel/kicad.py",
+        "file:vjtag/runner.py",
+        "file:vel/logic.py",
+        "file:vjtag/formats.py"
+      ],
+      "score": 147.5,
+      "kind": "route"
+    },
+    {
+      "id": "circuit:4",
+      "name": "Bench: Main",
+      "entryId": "fn:bench.py::main",
+      "sinkIds": [
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:bench.py::find_cli",
+        "state:bench.py::ROOT",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/importer.py::load",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vel/report.py::badge",
+        "fn:vel/report.py::detail"
+      ],
+      "nodeIds": [
+        "fn:bench.py::main",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:bench.py::find_cli",
+        "fn:vel/core.py::verify",
+        "fn:vel/report.py::page",
+        "state:bench.py::ROOT",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/importer.py::load",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::run",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign",
+        "fn:vel/logic.py::serial",
+        "fn:vel/report.py::badge",
+        "fn:vel/report.py::detail"
+      ],
+      "edgeIds": [
+        "e:27",
+        "e:24",
+        "e:25",
+        "e:26",
+        "e:28",
+        "e:85",
+        "e:68",
+        "e:67",
+        "e:62",
+        "e:61",
+        "e:63",
+        "e:69",
+        "e:70",
+        "e:66",
+        "e:64",
+        "e:65",
+        "e:78",
+        "e:79",
+        "e:94",
+        "e:97",
+        "e:76",
+        "e:71",
+        "e:72",
+        "e:74",
+        "e:77"
+      ],
+      "dominatorIds": [
+        "fn:bench.py::main",
+        "fn:vel/core.py::verify",
+        "fn:vel/report.py::page"
+      ],
+      "readingOrderIds": [
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:bench.py::find_cli",
+        "fn:vjtag/importer.py::load",
+        "fn:vel/core.py::parts",
+        "fn:vel/core.py::inventory",
+        "fn:vel/kicad.py::inspect",
+        "fn:vjtag/runner.py::read_spec",
+        "fn:vjtag/runner.py::run",
+        "fn:vel/logic.py::two_frames",
+        "fn:vel/logic.py::campaign",
+        "fn:vel/logic.py::serial",
+        "fn:vel/core.py::verify",
+        "fn:vel/report.py::badge",
+        "fn:vel/report.py::detail",
+        "fn:vel/report.py::page",
+        "state:bench.py::ROOT",
+        "fn:bench.py::main"
+      ],
+      "fileIds": [
+        "file:bench.py",
+        "file:vjtag/models.py",
+        "file:vel/core.py",
+        "file:vel/report.py",
+        "file:vjtag/importer.py",
+        "file:vel/kicad.py",
+        "file:vjtag/runner.py",
+        "file:vel/logic.py"
+      ],
+      "score": 144.5,
+      "kind": "entry"
+    },
+    {
+      "id": "circuit:5",
+      "name": "Campaign",
+      "entryId": "fn:vjtag/runner.py::campaign",
+      "sinkIds": [
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/tap.py::Chain.cells",
+        "fn:vjtag/tap.py::Tap.drives",
+        "state:vjtag/tap.py::NEXT",
+        "fn:vjtag/models.py::Board.resolve"
+      ],
+      "nodeIds": [
+        "fn:vjtag/runner.py::campaign",
+        "fn:vjtag/runner.py::run",
+        "fn:vjtag/formats.py::replay",
+        "fn:vjtag/tap.py::Chain.scan",
+        "fn:vjtag/tap.py::Chain.select",
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/runner.py::version_test",
+        "fn:vjtag/runner.py::link_test",
+        "fn:vjtag/tap.py::Chain.tick",
+        "fn:vjtag/tap.py::Chain.cells",
+        "fn:vjtag/models.py::Board.settle",
+        "fn:vjtag/tap.py::Tap.drives",
+        "state:vjtag/tap.py::NEXT",
+        "fn:vjtag/models.py::Board.resolve"
+      ],
+      "edgeIds": [
+        "e:88",
+        "e:95",
+        "e:101",
+        "e:102",
+        "e:97",
+        "e:99",
+        "e:98",
+        "e:81",
+        "e:112",
+        "e:113",
+        "e:105",
+        "e:107",
+        "e:106",
+        "e:90",
+        "e:92",
+        "e:91",
+        "e:89",
+        "e:114",
+        "e:115",
+        "e:116",
+        "e:86",
+        "e:87",
+        "e:85"
+      ],
+      "dominatorIds": [
+        "fn:vjtag/runner.py::campaign",
+        "fn:vjtag/runner.py::run",
+        "fn:vjtag/tap.py::Chain.scan",
+        "fn:vjtag/tap.py::Chain.tick",
+        "fn:vjtag/models.py::Board.settle"
+      ],
+      "readingOrderIds": [
+        "fn:vjtag/models.py::W5500.update",
+        "fn:vjtag/models.py::Board.resolve",
+        "fn:vjtag/models.py::Board.settle",
+        "fn:vjtag/tap.py::Tap.drives",
+        "state:vjtag/tap.py::NEXT",
+        "fn:vjtag/tap.py::Chain.tick",
+        "fn:vjtag/tap.py::Chain.scan",
+        "fn:vjtag/formats.py::replay",
+        "fn:vjtag/tap.py::Chain.select",
+        "fn:vjtag/tap.py::Chain.cells",
+        "fn:vjtag/runner.py::version_test",
+        "fn:vjtag/runner.py::link_test",
+        "fn:vjtag/runner.py::run",
+        "fn:vjtag/runner.py::campaign"
+      ],
+      "fileIds": [
+        "file:vjtag/runner.py",
+        "file:vjtag/formats.py",
+        "file:vjtag/tap.py",
+        "file:vjtag/models.py"
+      ],
+      "score": 100.0,
+      "kind": "flow"
+    },
+    {
+      "id": "circuit:6",
+      "name": "Page",
+      "entryId": "fn:vel/report.py::page",
+      "sinkIds": [
+        "fn:vel/report.py::badge",
+        "fn:vel/report.py::detail",
+        "state:vel/report.py::STYLE"
+      ],
+      "nodeIds": [
+        "fn:vel/report.py::page",
+        "fn:vel/report.py::badge",
+        "fn:vel/report.py::detail",
+        "state:vel/report.py::STYLE"
+      ],
+      "edgeIds": [
+        "e:78",
+        "e:79",
+        "e:80",
+        "e:77"
+      ],
+      "dominatorIds": [
+        "fn:vel/report.py::page"
+      ],
+      "readingOrderIds": [
+        "fn:vel/report.py::badge",
+        "fn:vel/report.py::detail",
+        "state:vel/report.py::STYLE",
+        "fn:vel/report.py::page"
+      ],
+      "fileIds": [
+        "file:vel/report.py"
+      ],
+      "score": 59.0,
+      "kind": "entry"
+    }
+  ],
+  "communities": [
+    {
+      "id": "comm:1",
+      "label": "Cluster 1: vel",
+      "nodeIds": [
+        "file:test_suite.py",
+        "file:vel/kicad.py",
+        "file:vel/logic.py",
+        "file:vjtag/importer.py"
+      ]
+    },
+    {
+      "id": "comm:2",
+      "label": "Cluster 2: vjtag",
+      "nodeIds": [
+        "file:vjtag/formats.py",
+        "file:vjtag/models.py",
+        "file:vjtag/tap.py"
+      ]
+    },
+    {
+      "id": "comm:3",
+      "label": "Cluster 3: vel",
+      "nodeIds": [
+        "file:bench.py",
+        "file:vel/report.py"
+      ]
+    },
+    {
+      "id": "comm:4",
+      "label": "Cluster 4: vel",
+      "nodeIds": [
+        "file:vel/__init__.py",
+        "file:vel/core.py"
+      ]
+    },
+    {
+      "id": "comm:5",
+      "label": "Cluster 5: vjtag",
+      "nodeIds": [
+        "file:vjtag/__init__.py",
+        "file:vjtag/runner.py"
+      ]
+    },
+    {
+      "id": "comm:6",
+      "label": "Cluster 6: demo",
+      "nodeIds": [
+        "file:demo.py"
+      ]
+    }
+  ],
+  "sccs": [],
+  "sources": {
+    "bench.py": "\"\"\"Offline VEL command line.\"\"\"\nimport argparse\nimport json\nimport os\nimport shutil\nimport sys\nfrom pathlib import Path\nfrom vel.core import verify\nfrom vel.report import page\n\nROOT=Path(__file__).resolve().parent\n\ndef find_cli():\n    exe=shutil.which('kicad-cli')\n    if exe:\n        return exe\n    if sys.platform=='win32':\n        return next((str(x) for x in sorted((Path(os.environ.get('ProgramFiles','C:/Program Files'))/'KiCad').glob('*/bin/kicad-cli.exe'),reverse=True)),None)\n    return shutil.which('/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli')\n\n\ndef main():\n    p=argparse.ArgumentParser(description='Verify one local VEL board profile')\n    p.add_argument('profile',nargs='?',default='atlas',help='atlas, orbit, a plan directory or a .kicad_pcb file')\n    p.add_argument('--quick',action='store_true',help='omit KiCad, mark its checks UNVERIFIED')\n    p.add_argument('--kicad',help='path to kicad-cli')\n    p.add_argument('--fault',default='',help='one scan-model fault, e.g. low:ETH_CS')\n    p.add_argument('--campaign',action='store_true',help='compare single vs repeated Atlas reads')\n    p.add_argument('--out',type=Path,default=ROOT/'results')\n    args=p.parse_args()\n    if args.campaign and args.fault:\n        p.error('choose one fault or a campaign')\n    folder=ROOT/args.profile if args.profile in ('atlas','orbit') else Path(args.profile).resolve()\n    try:\n        report=verify(folder,args.quick,args.kicad or find_cli(),args.fault,args.campaign)\n        if args.campaign and 'campaign' not in report:\n            print('Campaign skipped. Requires a passing Atlas SPI baseline.',file=sys.stderr)\n        args.out.mkdir(exist_ok=True,parents=True)\n        stem=folder.name+('-fault' if args.fault else '')\n        for ext,source in [('html',page([report])),('json',json.dumps(report,sort_keys=True,indent=2))]:\n            (args.out/(stem+'.'+ext)).write_text(source,encoding='utf8')\n        print(report['name'],report['status'])\n        for x in report['checks']:\n            print(x['layer'],x['status'],x['name'])\n        print(args.out/(stem+'.html'))\n        if args.campaign and 'campaign' not in report and report['status']!='FAIL':\n            return 2\n        return {'PASS':0,'FAIL':1,'UNVERIFIED':2}[report['status']]\n    except (ValueError,KeyError,TypeError,IndexError,OSError) as exc:\n        print('UNVERIFIED • input error. No new report.',str(exc),file=sys.stderr)\n        return 2\n\nif __name__=='__main__':\n    raise SystemExit(main())\n",
+    "demo.py": "\"\"\"Show three separate failures. Never modify source boards.\"\"\"\nimport json\nimport re\nimport shutil\nimport tempfile\nfrom pathlib import Path\nfrom vel.core import verify\nfrom vel.report import page\nfrom bench import find_cli, ROOT\n\n\ndef cases():\n    for defect in ('Wrong part value','Missing MISO copper','UART clock mismatch'):\n        with tempfile.TemporaryDirectory() as tmp:\n            folder=Path(tmp)/'atlas'\n            shutil.copytree(ROOT/'atlas',folder)\n            pcb=folder/'Atlas.kicad_pcb'\n            if defect=='Wrong part value':\n                for path in [pcb,folder/'BOM.csv',folder/'Atlas.kicad_sch']:\n                    path.write_text(path.read_text(encoding='utf8').replace('5k1','6k8'),encoding='utf8')\n            elif defect=='Missing MISO copper':\n                text,n=re.subn(r'\\t\\(segment\\n(?:\\t\\t[^\\n]+\\n)*?\\t\\t\\(net \"MISO\"\\)\\n\\t\\t\\(uuid [^\\n]+\\n\\t\\)\\n','',pcb.read_text(encoding='utf8'),count=1)\n                if not n:\n                    raise ValueError('Demo needs original MISO segment')\n                pcb.write_text(text,encoding='utf8')\n            else:\n                path=folder/'plan.json'\n                cfg=json.loads(path.read_text())\n                cfg['uart']['receiver_baud']=57600\n                path.write_text(json.dumps(cfg))\n            r=verify(folder,cli=find_cli())\n            r['name']='Atlas • '+defect\n            print(defect,r['status'],[x['name'] for x in r['checks'] if x['status']=='FAIL'])\n            yield r\n\n\nif __name__=='__main__':\n    reports=list(cases())\n    output=ROOT/'results'\n    output.mkdir(exist_ok=True)\n    (output/'defects.html').write_text(page(reports),encoding='utf8')\n    (output/'defects.json').write_text(json.dumps(reports,indent=2,sort_keys=True),encoding='utf8')\n",
+    "test_suite.py": "\"\"\"Run with python -m unittest -v. All damage is confined to temp copies.\"\"\"\nimport unittest, tempfile, shutil, json, re\nfrom pathlib import Path\nfrom vel.core import verify\nfrom vel.logic import serial\nfrom vjtag.importer import load\n\nROOT=Path(__file__).parent\ndef check(r,key):\n    return next(x for x in r['checks'] if x['name']==key)\n\n\nclass Tests(unittest.TestCase):\n    def setUp(self):\n        tmp=tempfile.TemporaryDirectory()\n        self.addCleanup(tmp.cleanup)\n        self.a=Path(tmp.name)/'atlas'\n        shutil.copytree(ROOT/'atlas',self.a)\n        self.p=self.a/'Atlas.kicad_pcb'\n\n    def test_repeatability(self):\n        r=verify(self.a,True,stress=True)\n        self.assertEqual(r,verify(self.a,True,stress=True))\n        self.assertEqual(r['status'],'UNVERIFIED')\n        self.assertEqual(r['campaign']['single']['detected'],50)\n        self.assertEqual(r['campaign']['double']['detected'],51)\n        self.assertEqual(check(r,'SPI repeated read')['status'],'PASS')\n        self.assertEqual(check(r,'UART 8N1 both directions')['status'],'PASS')\n\n    def test_no_cli(self):\n        self.assertEqual(check(verify(self.a,cli='vel-missing-kicad'),'Copper')['status'],'UNVERIFIED')\n\n    def test_bom(self):\n        f=self.a/'BOM.csv'\n        f.write_text(f.read_text().replace('U2,1,','U2,2,'))\n        self.assertEqual(check(verify(self.a,True),'BOM matching')['status'],'FAIL')\n\n    def test_wrong_value_even_if_bom_agrees(self):\n        f=self.a/'BOM.csv'\n        for p in [f,self.p]:\n            p.write_text(p.read_text().replace('5k1','6k8'))\n        r=verify(self.a,True)\n        self.assertEqual(check(r,'BOM matching')['status'],'PASS')\n        self.assertEqual(check(r,'Specified component values')['status'],'FAIL')\n\n    def test_swap(self):\n        f=self.p.read_text()\n        for x,y in [('MISO','TEMP'),('MOSI','MISO'),('TEMP','MOSI')]:\n            f=f.replace('(net \"'+x+'\")','(net \"'+y+'\")',1)\n        self.p.write_text(f)\n        r=verify(self.a,True)\n        for k in ('Declared pin assignments','Scan endpoint groups','SPI repeated read'):\n            self.assertEqual(check(r,k)['status'],'FAIL')\n\n    def test_cs(self):\n        r=verify(self.a,True,fault='low:ETH_CS')\n        x=check(r,'SPI repeated read')\n        self.assertEqual(x['evidence']['first'],'0x04')\n        self.assertEqual(x['status'],'FAIL')\n\n    def test_uart_mismatch(self):\n        f=self.a/'plan.json'\n        data=json.loads(f.read_text())\n        data['uart']['receiver_baud']=57600\n        f.write_text(json.dumps(data))\n        r=verify(self.a,True)\n        self.assertEqual(check(r,'Declared pin assignments')['status'],'PASS')\n        self.assertEqual(check(r,'UART 8N1 both directions')['status'],'FAIL')\n\n    def test_uart_open(self):\n        cfg=json.loads((self.a/'plan.json').read_text())['uart']\n        self.assertTrue(serial(load(self.p),cfg,'open:J4.2')[0])\n\n    def test_orbit(self):\n        r=verify(ROOT/'orbit',True,fault='open:J1.1')\n        self.assertEqual(check(r,'EXTEST path patterns')['evidence']['failed'],1)\n        self.assertEqual(check(r,'Application behavior')['status'],'UNVERIFIED')\n\n    @unittest.skipUnless(shutil.which('kicad-cli'),'needs KiCad')\n    def test_copper_break(self):\n        old=load(self.p)\n        text,n=re.subn(r'\\t\\(segment\\n(?:\\t\\t[^\\n]+\\n)*?\\t\\t\\(net \"MISO\"\\)\\n\\t\\t\\(uuid [^\\n]+\\n\\t\\)\\n','',self.p.read_text(),count=1)\n        self.assertEqual(n,1)\n        self.p.write_text(text)\n        self.assertEqual(old,load(self.p))\n        r=verify(self.a)\n        self.assertEqual(check(r,'Copper')['status'],'FAIL',check(r,'Copper'))\n        self.assertEqual(check(r,'SPI repeated read')['status'],'PASS')\n        self.assertEqual(r['status'],'FAIL')\n\n    def test_generic(self):\n        r=verify(self.p,True)\n        self.assertEqual(check(r,'Device behavior')['status'],'UNVERIFIED')\n\n    @unittest.skipUnless(shutil.which('kicad-cli'),'needs KiCad')\n    def test_generic_without_schematic(self):\n        (self.a/'Atlas.kicad_sch').unlink()\n        r=verify(self.p)\n        self.assertEqual(check(r,'Copper')['status'],'PASS')\n        self.assertEqual(check(r,'Parity')['status'],'UNVERIFIED')\n",
+    "vel/__init__.py": "",
+    "vel/core.py": "import csv\nimport hashlib\nimport json\nimport shutil\nimport subprocess\nfrom pathlib import Path\nfrom vjtag.importer import children, load, parse\nfrom vjtag.runner import read_spec, run\nfrom .logic import serial, two_frames, campaign\nfrom .kicad import inspect\n\n\ndef parts(pcb):\n    refs, errors, holes = {}, [], []\n    for fp in children(parse(pcb.read_text(encoding='utf-8-sig')), 'footprint'):\n        props={p[1]:p[2] for p in children(fp,'property')}\n        ref=props.get('Reference','')\n        if not ref or '?' in ref or ref in refs:\n            errors.append('Missing or duplicate reference '+ref)\n        refs[ref]=(props.get('Value',''),fp[1])\n        if not refs[ref][0]:\n            errors.append(ref+' missing value')\n        if fp[1]=='MountingHole:MountingHole_3.2mm_M3' and not any(list(children(p,'net')) for p in children(fp,'pad')):\n            holes.append(ref)\n    if not refs:\n        raise ValueError('no modern KiCad footprints')\n    return refs,errors,holes\n\n\ndef inventory(path,refs,holes):\n    bom, errors = {}, []\n    with path.open(encoding='utf-8-sig',newline='') as f:\n        for row in csv.DictReader(f):\n            group=row['References'].split()\n            if len(group)!=int(row['Qty']):\n                errors.append('Quantity mismatch '+row['References'])\n            for ref in group:\n                if ref in bom:\n                    errors.append('Duplicate BOM '+ref)\n                bom[ref]=(row['Value or part'],row['Footprint'])\n    for ref in sorted((refs.keys()-set(holes))|bom.keys()):\n        if refs.get(ref)!=bom.get(ref):\n            errors.append(f'{ref} PCB {refs.get(ref)} vs BOM {bom.get(ref)}')\n    return errors,len(bom)\n\n\ndef verify(folder, quick=False, cli=None, fault='', stress=False):\n    folder=Path(folder)\n    generic=folder.suffix=='.kicad_pcb'\n    if generic:\n        pcb=folder.resolve()\n        folder=pcb.parent\n        plan=dict(name=pcb.stem,scan=None,limits=['BOM and device requirements','Pin intent and behavioral tests require a board plan'])\n        if fault or stress:\n            raise ValueError('A scan model is required for faults')\n    else:\n        plan=json.loads((folder/'plan.json').read_text(encoding='utf8'))\n        pcb=folder/(plan['board']+'.kicad_pcb')\n    base=pcb\n    pins=load(pcb)\n    rows=[]\n    report=dict(name=plan['name'],fault=fault,checks=rows,limits=plan['limits'],\n                inputs={p.relative_to(folder).as_posix():hashlib.sha256(p.read_bytes()).hexdigest()\n                        for p in sorted(folder.glob('*') if generic else folder.rglob('*')) if p.is_file() and\n                        (p.suffix in ('.kicad_pcb','.kicad_pro','.kicad_sch','.kicad_sym','.kicad_mod','.kicad_dru','.bsdl','.csv') or p.name in ('plan.json',plan['scan'],'fp-lib-table','sym-lib-table'))})\n    def record(layer,name,state,**data):\n        rows.append(dict(layer=layer,name=name,status=state,evidence=data))\n    def test(layer,name,errors,**data):\n        record(layer,name,'FAIL' if errors else 'PASS',errors=errors,**data)\n    refs,errors,holes=parts(pcb)\n    test(1,'Footprint references and values',errors,count=len(refs))\n    if plan.get('bom'):\n        err,n=inventory(folder/plan['bom'],refs,holes)\n        test(1,'BOM matching',err,listed=n,mechanical=sorted(holes))\n    if plan.get('parts'):\n        err=[f'{p} expected {v}, found {refs.get(p)}' for p,v in plan['parts'].items() if refs.get(p,(None,))[0]!=v]\n        test(1,'Specified component values',err,count=len(plan['parts']))\n    if plan.get('nets'):\n        expected=[(p,n) for n,ps in plan['nets'].items() for p in ps.split()]\n        err=[f'{p} expected {n}, found {pins.get(p)}' for p,n in expected if pins.get(p)!=n]\n        test(2,'Declared pin assignments',err,assignments=len(expected))\n    for kind,keys in [('erc',['ERC']),('drc',['DRC','Copper','Parity'])]:\n        try:\n            if quick:\n                raise ValueError('Quick mode omits KiCad')\n            for name,state,details in inspect(base,kind,cli or shutil.which('kicad-cli')):\n                record(1 if name in ('ERC','DRC') else 2,name,state,**details)\n        except (ValueError,OSError,KeyError,subprocess.SubprocessError) as exc:\n            for name in keys:\n                record(1 if name in ('ERC','DRC') else 2,name,'UNVERIFIED',reason=str(exc))\n    physical=next(r for r in rows if r['name']=='Copper')['status']\n    try:\n        if generic:\n            raise ValueError('No declared board profile')\n        ref=read_spec(folder/plan['scan'])\n        missing=sorted(set(ref['pins'])-pins.keys())\n        if missing:\n            record(2,'Scan endpoints','FAIL',missing=missing)\n            raise ValueError('missing scan endpoints')\n        spec=read_spec(folder/plan['scan'],pcb)\n        external=fault if fault and all(x in set(spec['pins'])|set(spec['pins'].values()) for x in fault.split(':')[1:]) else ''\n        if fault and not external:\n            raise ValueError('Use a fault within the scan profile')\n        groups={}\n        for pad,net in ref['pins'].items():\n            groups.setdefault(net,set()).add(pad)\n        err=[n for n,g in groups.items() if len({pins[p] for p in g})!=1]\n        if len(set(spec['pins'].values()))!=len(groups):\n            err.append('Unexpected signal merge or split')\n        test(2,'Scan endpoint groups',err,nets=len(groups))\n        if spec['test']=='links':\n            r=run(spec,external)[0]\n            test(2,'EXTEST path patterns',r['errors'],paths=r['paths'],failed=r['failed_paths'],patterns=r['patterns'],clocks=r['clocks'])\n            record(3,'Application behavior','UNVERIFIED',reason='Passive breakout only')\n        elif spec['test']=='version':\n            first=run(spec,external)[0]\n            repeat=run(spec,external,two_frames(ref))[0]\n            test(2,'Virtual scan header and chain',[x for x in first['errors'] if x.startswith('JTAG') or x in ('IDCODE','BYPASS')],ids=first.get('idcodes',[]))\n            if first.get('skipped'):\n                record(3,'SPI repeated read','UNVERIFIED',reason=first['skipped'])\n            else:\n                test(3,'SPI repeated read',repeat['errors'],first=first['version'],expected='0x04 twice',scans=repeat['scans'],clock_cycles=repeat['clocks'],edges=len(repeat.get('trace',[])))\n            if stress and not fault and first['passed'] and repeat['passed']:\n                report['campaign']=campaign(spec,ref)\n        else:\n            raise ValueError('unknown scan plan')\n    except (ValueError,KeyError,IndexError,OSError) as exc:\n        record(2,'Scan execution','UNVERIFIED',reason=str(exc))\n        record(3,'Device behavior','UNVERIFIED',reason='No valid scan model')\n    if plan.get('uart'):\n        err,trace=serial(pins,plan['uart'])\n        test(3,'UART 8N1 both directions',err,frames=trace)\n    for item in rows:\n        if item['layer']==3 or item['name'].startswith(('EXTEST','Virtual')):\n            item['evidence']['basis']='Logical pins only. KiCad copper status '+physical\n    states={x['status'] for x in rows}\n    report['status']='FAIL' if 'FAIL' in states else 'UNVERIFIED' if 'UNVERIFIED' in states else 'PASS'\n    return report\n",
+    "vel/kicad.py": "\"\"\"Run KiCad on disposable copies. Keep warnings, ignored rules and errors separate.\"\"\"\nimport json\nimport shutil\nimport subprocess\nimport tempfile\nfrom pathlib import Path\n\n\ndef inspect(base, kind, cli):\n    erc = kind=='erc'\n    ext = '.kicad_sch' if erc else '.kicad_pcb'\n    if not cli or not base.with_suffix(ext).exists():\n        raise ValueError('Missing KiCad CLI or '+ext)\n    with tempfile.TemporaryDirectory() as temp:\n        dst = Path(temp)\n        for path in base.parent.iterdir():\n            if path.is_symlink():\n                continue\n            if path.is_file() and (path.suffix in {'.kicad_sch','.kicad_pcb','.kicad_pro','.kicad_sym','.kicad_dru'} or path.name in {'fp-lib-table','sym-lib-table'}):\n                shutil.copyfile(path,dst/path.name)\n            elif path.is_dir() and path.name.endswith('.pretty'):\n                shutil.copytree(path,dst/path.name)\n        target=dst/(base.stem+ext)\n        out=dst/'report.json'\n        parity=base.with_suffix('.kicad_sch').exists()\n        flags=[] if erc else ['--refill-zones']+(['--schematic-parity'] if parity else [])\n        cmd=[cli,'sch' if erc else 'pcb',kind,*flags,'--format','json','--severity-all','-o',str(out),str(target)]\n        p=subprocess.run(cmd,capture_output=True,timeout=120)\n        if p.returncode or not out.exists():\n            raise ValueError('KiCad returned '+str(p.returncode)+' '+p.stderr.decode(errors='replace')[:240].replace(temp,'<temp>'))\n        data=json.loads(out.read_text(encoding='utf8'))\n        ignored=sorted(x['key'] for x in data.get('ignored_checks',[]))\n        if erc:\n            if not data['sheets']:\n                raise ValueError('empty schematic report')\n            groups={'ERC':[v for s in data['sheets'] for v in s['violations']]}\n        else:\n            groups={'DRC':data['violations'],'Copper':data['unconnected_items'],'Parity':data['schematic_parity'] if parity else []}\n        report=[]\n        for name,items in groups.items():\n            if name=='Parity' and not parity:\n                report.append((name,'UNVERIFIED',dict(reason='No matching schematic')))\n                continue\n            failures=sorted(x['type']+' • '+x['description']+' '+', '.join(y['description'] for y in x.get('items',[])) for x in items if x['severity']=='error' or name in ('Copper','Parity'))\n            warnings=sorted(x['type']+' • '+x['description'] for x in items if x['severity']!='error' and name not in ('Copper','Parity'))\n            missing=name=='Copper' and 'unconnected_items' in ignored\n            state='FAIL' if failures else 'UNVERIFIED' if missing or warnings else 'PASS'\n            report.append((name,state,dict(errors=failures,warnings=warnings,version=data['kicad_version'],ignored=ignored if name in ('ERC','DRC') else [])))\n        return report\n",
+    "vel/logic.py": "\"\"\"Board-independent pin stimulus and scan-level checks.\"\"\"\nfrom bisect import bisect_right\nfrom fractions import Fraction\nfrom vjtag.runner import run\nfrom vjtag.models import Board\n\n\ndef serial(pins, target, fault=''):\n    \"\"\"Ideal UART, independently clocked 8N1 sender and receiver, idle high.\"\"\"\n    tx, rx, xt, xr = [target[k] for k in ('tx','rx','peer_tx','peer_rx')]\n    lines = [tx, rx, xt, xr]\n    if len(set(lines)) != 4 or any(p not in pins for p in lines):\n        raise ValueError('UART requires four populated endpoints')\n    spec = dict(pins={p:pins[p] for p in lines}, pulls={p:1 for p in lines})\n    board = Board(spec, fault)\n    payload = target['bytes']\n    if not payload or not all(isinstance(x,int) and 0<=x<=255 for x in payload):\n        raise ValueError('UART payload requires bytes')\n    period = Fraction(10**9,target['sender_baud'])\n    sample = Fraction(10**9,target['receiver_baud'])\n    if min(period,sample)<=0:\n        raise ValueError('Baud rate must be positive')\n    errors, traces = [], []\n    for src,dst,values in [(tx,xr,payload),(xt,rx,[v^255 for v in payload])]:\n        times, levels = [], []\n        for value in values:\n            for bit in [0]+[(value>>i)&1 for i in range(8)]+[1]:\n                times.append(len(times)*period)\n                levels.append(board.resolve({src:bit})[dst])\n        times.append(len(times)*period)\n        levels.append(board.resolve({src:1})[dst])\n        decoded = []\n        ready = 0\n        for i,t in enumerate(times):\n            if t<ready or levels[i] or (i and not levels[i-1]):\n                continue\n            def get(j):\n                return levels[bisect_right(times,t+(2*j+1)*sample/2)-1]\n            if get(0):\n                continue\n            decoded.append(sum(get(j+1)<<j for j in range(8)))\n            if not get(9):\n                errors.append(f'{src} framing error at {int(t)} ns')\n            ready = t+19*sample/2\n        traces.append(dict(source=src,sink=dst,sent=values,received=decoded))\n        if values!=decoded:\n            errors.append(f'{src} → {dst} data mismatch')\n    return errors,traces\n\n\ndef two_frames(ref):\n    \"\"\"Duplicate one Atlas transaction with no intervening IR change or reset.\"\"\"\n    lines = run(ref)[1].splitlines()\n    start = lines.index('SIR 4 TDI (0);')+1\n    end = lines.index('SIR 4 TDI (F);',start)\n    frame = lines[start:end]\n    if len(frame)!=98 or frame[-1]!='SDR 6 TDI (11);':\n        raise ValueError('unsupported SPI frame layout')\n    return '\\n'.join(lines[:end]+frame+lines[end:])+'\\n'\n\n\ndef campaign(spec, ref):\n    nets=sorted(set(spec['pins'].values()))\n    faults=['open:'+p for p in spec['pins']]\n    faults += [k+':'+n for n in nets for k in ('high','low')]\n    faults += ['bridge:'+a+':'+b for a,b in zip(nets,nets[1:])]\n    stats={}\n    for key,seq in [('single',run(ref)[1]),('double',two_frames(ref))]:\n        if not run(spec,svf=seq)[0]['passed']:\n            raise ValueError('need passing baseline')\n        missed=[f for f in faults if run(spec,f,seq)[0]['passed']]\n        stats[key]=dict(detected=len(faults)-len(missed),total=len(faults),missed=missed)\n    return stats\n",
+    "vel/report.py": "import json\nfrom html import escape\n\nSTYLE=\"\"\"\n*{box-sizing:border-box}body{margin:0;background:#eef2f5;color:#152c39;font:16px/1.5 system-ui,sans-serif}\nmain{max-width:880px;padding:24px 16px;margin:auto}header,summary,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}\nheader{color:#14665d;letter-spacing:1px;font:bold 13px monospace;border-bottom:1px solid #bdccd1;padding-bottom:18px}\nh1{font-size:34px;margin:18px 0 0}h2{font-size:19px;margin:24px 0 8px}\nsection{background:white;border:1px solid #ced9e0;border-radius:12px;overflow:hidden}\nsummary,.row{padding:13px 16px;cursor:pointer}summary:before{content:'+';color:#527181}details[open]>summary:before{content:'–'}\nsummary span{flex:1}details+details,.row+.row{border-top:1px solid #e3ebef}\nb{padding:4px 8px;font:600 12px monospace;border-radius:5px;background:#ffe6af;color:#774900}\n.PASS{background:#cdf5e5;color:#075642}.FAIL{background:#ffdcd6;color:#972c1c}\npre{padding:16px;margin:0;background:#142b38;color:#e4fbf8;overflow-wrap:anywhere;white-space:pre-wrap;font:13px/1.5 monospace}\np,li{color:#435f6c}footer{margin-top:20px;font-size:14px}a{color:#075e60}article+article{border-top:2px solid #91abae;margin-top:40px}\n@media(max-width:530px){main{padding:12px}summary{font-size:14px;padding:12px 9px;gap:6px}b{font-size:11px}}\n\"\"\"\ndef badge(s):\n    return f'<b class=\"{s}\">{s}</b>'\n\n\ndef detail(title,obj,state=None):\n    flag=badge(state) if state else ''\n    data=escape(json.dumps(obj,indent=2,sort_keys=True,ensure_ascii=False))\n    return f'<details><summary><span>{escape(title)}</span>{flag}</summary><pre>{data}</pre></details>'\n\n\ndef page(reports):\n    html=['<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>VEL • Bench results</title><style>'+STYLE+'</style><main><header>CORELLIALAB / VEL <span>OFFLINE • 0.1</span></header>']\n    for r in reports:\n        name=escape(r['name']+(' / '+r['fault'] if r['fault'] else ''))\n        html.append('<article><h1>'+name+'</h1><p>'+badge(r['status'])+' &nbsp; Configured tests only. Expand a row for evidence.</p>')\n        if any(x['name']=='Copper' and x['status']!='PASS' for x in r['checks']):\n            html.append('<p><strong>Copper continuity is unresolved.</strong> Simulated results assume the named connections exist.</p>')\n        for layer,title in enumerate(['Design basics','Connectivity','Functional behavior'],1):\n            html.append(f'<h2>0{layer} &nbsp; {title}</h2><section>')\n            for x in r['checks']:\n                if x['layer']==layer:\n                    html.append(detail(x['name'],x['evidence'],x['status']))\n            html.append('</section>')\n        if 'campaign' in r:\n            html.append('<h2>Injected faults detected</h2><section>')\n            for label,key in [('Single read','single'),('Two consecutive reads','double')]:\n                x=r['campaign'][key]\n                html.append(detail(f\"{label} • {x['detected']} / {x['total']}\",x))\n            html.append('</section><p>Modeled faults only. Missed cases remain visible in each row.</p>')\n        html.append('<h2>Outside this test plan</h2><ul>'+''.join('<li>'+escape(x)+'</li>' for x in r['limits'])+'</ul><section>'+detail('Input hashes • SHA-256',r['inputs'])+'</section></article>')\n    return ''.join(html)+'<footer>Simulation only. These reports do not establish manufacturing readiness. Virtual scans use synthetic cells.</footer></main></html>'\n",
+    "vjtag/__init__.py": "",
+    "vjtag/formats.py": "\"\"\"Strict subsets used by the examples. No VHDL execution.\"\"\"\nimport re\n\n\ndef bsdl(source, ports):\n    source = re.sub(r'--[^\\n]*', '', source.upper())\n\n    def attr(key):\n        match = re.search(r'ATTRIBUTE\\s+'+key+r'\\s+OF\\s+\\w+\\s*:\\s*ENTITY\\s+IS\\s+([^;]+);', source)\n        if not match:\n            raise ValueError('missing '+key)\n        return re.sub(r'[\"&\\s]', '', match[1])\n\n    ops = {}\n    for entry in attr('INSTRUCTION_OPCODE').split(','):\n        match = re.fullmatch(r'(\\w+)\\(([01]+)\\)', entry)\n        if not match or len(match[2]) != int(attr('INSTRUCTION_LENGTH')):\n            raise ValueError('require one binary opcode per instruction')\n        ops[match[1]] = int(match[2], 2)\n    if 'PRELOAD' in ops and ops['PRELOAD'] != ops.get('SAMPLE'):\n        raise ValueError('separate PRELOAD not supported')\n    cells = [None] * int(attr('BOUNDARY_LENGTH'))\n    for entry in re.split(r'(?<=\\)),(?=\\d)', attr('BOUNDARY_REGISTER')):\n        match = re.fullmatch(r'(\\d+)\\(\\w+,([\\w*]+),(INPUT|OUTPUT2|INTERNAL),[X01]\\)', entry)\n        if not match:\n            raise ValueError('unsupported boundary entry '+entry)\n        i = int(match[1])\n        if i >= len(cells) or cells[i]:\n            raise ValueError('invalid cell index')\n        kind = dict(INPUT='in', OUTPUT2='out', INTERNAL='internal')[match[3]]\n        cells[i] = [kind, ports[match[2]] if kind != 'internal' else None]\n    ident = attr('IDCODE_REGISTER')\n    if None in cells or not re.fullmatch('[01]{32}', ident):\n        raise ValueError('require complete cells and binary IDCODE')\n    return dict(cells=cells, ir=int(attr('INSTRUCTION_LENGTH')), ops=ops, id=hex(int(ident, 2)))\n\n\ndef replay(chain, source):\n    source = re.sub(r'(!|//)[^\\n]*', '', source.upper()).strip()\n    if not source.endswith(';'):\n        raise ValueError('missing SVF terminator')\n    failures = []\n    for i, cmd in enumerate(source[:-1].split(';'), 1):\n        cmd = ' '.join(cmd.split())\n        if cmd == 'STATE RESET IDLE':\n            chain.reset()\n            continue\n        match = re.fullmatch(r'S(IR|DR) (\\d+) TDI \\(([0-9A-F]+)\\)(?: TDO \\(([0-9A-F]+)\\)(?: MASK \\(([0-9A-F]+)\\))?)?', cmd)\n        if not match:\n            raise ValueError('unsupported SVF command '+cmd)\n        reg, width, data, want, mask = match.groups()\n        n = int(width)\n        expected = int(want, 16) if want else None\n        m = int(mask, 16) if mask else None\n        got = chain.scan(reg, n, int(data, 16), expected, m)\n        if expected is not None and (got ^ expected) & (m if m is not None else -1):\n            failures.append(dict(command=i, expected=hex(expected), actual=hex(got), mask=mask))\n    return failures\n",
+    "vjtag/importer.py": "\"\"\"Logical pad connectivity only. Coordinates, traces and zones are ignored.\"\"\"\nimport json\nimport re\nfrom pathlib import Path\nfrom xml.etree import ElementTree\n\n\ndef parse(source):\n    stack = [[]]\n    for token in re.findall(r'\"(?:\\\\.|[^\"\\\\])*\"|[()]|[^\\s()\"]+', source):\n        if token == '(':\n            stack.append([])\n        elif token == ')':\n            if len(stack) < 2:\n                raise ValueError('unmatched closing parenthesis')\n            group = stack.pop()\n            stack[-1].append(group)\n        else:\n            stack[-1].append(json.loads(token) if token.startswith('\"') else token)\n    if len(stack) != 1 or len(stack[0]) != 1:\n        raise ValueError('expected one complete S-expression')\n    return stack[0][0]\n\n\ndef children(group, key):\n    return (v for v in group if isinstance(v, list) and v and v[0] == key)\n\n\ndef load(path):\n    source = Path(path).read_text(encoding='utf-8-sig')\n    pins = {}\n\n    def add(ref, pin, net):\n        if not ref or not pin or not net:\n            return\n        name = f'{ref}.{pin}'\n        if pins.setdefault(name, net) != net:\n            raise ValueError(f'conflicting assignments for {name}')\n\n    if source.lstrip().startswith('<'):\n        for net in ElementTree.fromstring(source).findall('./nets/net'):\n            for node in net.findall('node'):\n                add(node.get('ref'), node.get('pin'), net.get('name'))\n    else:\n        root = parse(source)\n        if root[0] != 'kicad_pcb':\n            raise ValueError('expected KiCad PCB or XML netlist')\n        names = {n[1]: n[2] for n in children(root, 'net') if len(n) == 3}\n        for fp in [*children(root, 'footprint'), *children(root, 'module')]:\n            ref = next((p[2] for k in ('property', 'fp_text') for p in children(fp, k)\n                        if p[1].lower() == 'reference'), None)\n            for pad in children(fp, 'pad'):\n                for net in children(pad, 'net'):\n                    add(ref, pad[1], net[-1] if len(net) == 3 else names.get(net[1], net[1]))\n    if not pins:\n        raise ValueError('no connected pads found')\n    return pins\n",
+    "vjtag/models.py": "\"\"\"Peripherals receive pin levels, never expected test results.\"\"\"\n\n\nclass W5500:\n    def __init__(self, pins):\n        self.pins = pins\n        self.prev = 0\n        self.bits = []\n        self.trace = []\n\n    def update(self, levels):\n        p = self.pins\n        cs, clk, data, reset = [levels[p[k]] for k in ('cs','clk','mosi','reset')]\n        if cs or not reset:\n            self.bits.clear()\n        i = len(self.bits)\n        # Only a common-block VDM read of VERSIONR has a defined response.\n        header = sum(b << (23-j) for j, b in enumerate(self.bits[:24]))\n        reply = 4 if header == 0x003900 else 0\n        out = (reply >> (31-i)) & 1 if 24 <= i < 32 else 0\n        if not cs and reset and clk and not self.prev:\n            self.bits.append(data)\n            self.trace.append([i, data, out])\n        self.prev = clk\n        drives = {p['int']: 1}\n        if not cs and reset:\n            drives[p['miso']] = out\n        return drives\n\n\nPLUGINS = {'w5500': W5500}\n\n\nclass Board:\n    def __init__(self, spec, fault=''):\n        self.pins = spec['pins'].copy()\n        self.pulls = spec.get('pulls', {})\n        self.parts = [PLUGINS[m['type']](m['pins']) for m in spec.get('parts', [])]\n        self.stuck = {}\n        self.conflicts = set()\n        if fault:\n            kind, *args = fault.split(':')\n            if kind == 'open' and len(args) == 1 and args[0] in self.pins:\n                self.pins[args[0]] = None\n            elif kind == 'bridge' and len(args) == 2 and args[0] != args[1] and all(\n                    n in self.pins.values() for n in args):\n                self.pins = {p: args[0] if n == args[1] else n for p,n in self.pins.items()}\n            elif kind in ('low','high') and len(args) == 1 and args[0] in self.pins.values():\n                self.stuck[args[0]] = int(kind == 'high')\n            else:\n                raise ValueError(f'invalid fault {fault}')\n\n    def resolve(self, drives):\n        nets = {}\n        for pin, bit in drives.items():\n            net = self.pins[pin]\n            if net is None:\n                continue\n            if nets.setdefault(net, bit) != bit:\n                self.conflicts.add(net)\n                nets[net] = 0\n        nets.update(self.stuck)\n        return {p: nets.get(n, self.pulls.get(p, 0)) for p,n in self.pins.items()}\n\n    def settle(self, drives):\n        levels = self.resolve(drives)\n        outputs = drives.copy()\n        for part in self.parts:\n            outputs.update(part.update(levels))\n        return self.resolve(outputs) if self.parts else levels\n",
+    "vjtag/runner.py": "import json\nfrom pathlib import Path\nfrom .formats import bsdl, replay\nfrom .importer import load\nfrom .models import Board\nfrom .tap import Chain\n\n\ndef read_spec(path, pcb=None):\n    path = Path(path)\n    spec = json.loads(path.read_text(encoding='utf8'))\n    for i, model in enumerate(spec['chain']):\n        if 'bsdl' in model:\n            spec['chain'][i] = bsdl((path.parent/model['bsdl']).read_text(), model['ports'])\n    if pcb:\n        actual = load(pcb)\n        missing = set(spec['pins']) - actual.keys()\n        if missing:\n            raise ValueError('missing pads '+', '.join(sorted(missing)))\n        spec['pins'] = {p: actual[p] for p in spec['pins']}\n    return spec\n\n\ndef link_test(chain, paths, errors):\n    cells = chain.cells()\n    n = len(cells)\n    outs = [cells.index(['out', a]) for a,b in paths]\n    ins = [cells.index(['in', b]) for a,b in paths]\n    if not paths or len(set(ins)) != len(paths) or len(set(outs)) != len(paths):\n        raise ValueError('require distinct point-to-point paths')\n    chain.select('SAMPLE')\n    chain.scan('DR', n, 0)\n    chain.select('EXTEST')\n    mask = sum(1 << j for j in ins)\n    bad = set()\n    count = 0\n    # Unique binary address per wire plus complement detects swaps and stuck lines.\n    for shift in range(max(1, (len(paths)-1).bit_length())):\n        for invert in (0, 1):\n            active = [i for i in range(len(paths)) if ((i >> shift) & 1) ^ invert]\n            drive = sum(1 << outs[i] for i in active)\n            expected = sum(1 << ins[i] for i in active)\n            chain.scan('DR', n, drive)\n            diff = chain.scan('DR', n, drive, expected, mask) ^ expected\n            bad.update(i for i,j in enumerate(ins) if diff & (1 << j))\n            count += 1\n    errors.extend(' → '.join(paths[i]) for i in sorted(bad))\n    return dict(paths=len(paths), failed_paths=len(bad), patterns=count)\n\n\ndef version_test(chain, host, errors):\n    cells = chain.cells()\n    n = len(cells)\n\n    def bit(name, kind='out'):\n        return 1 << cells.index([kind, host[name]])\n\n    cs, clk, mosi, reset = map(bit, ['CS','CLK','MOSI','RESET_N'])\n    miso, irq = bit('MISO','in'), bit('INT_N','in')\n    idle = cs | reset\n    chain.select('SAMPLE')\n    chain.scan('DR', n, idle)\n    chain.select('EXTEST')\n    if not chain.scan('DR', n, reset, irq, irq) & irq:\n        errors.append('INT_N idle low')\n    value = 0\n    for i in range(32):\n        low = reset | (mosi if (0x00390000 >> (31-i)) & 1 else 0)\n        chain.scan('DR', n, low)\n        chain.scan('DR', n, low | clk)\n        # Capture the preceding high phase before committing the falling edge.\n        if i >= 24:\n            expected = miso if (4 >> (31-i)) & 1 else 0\n            sample = chain.scan('DR', n, low, expected, miso)\n            value = (value << 1) | int(bool(sample & miso))\n        else:\n            chain.scan('DR', n, low)\n    chain.scan('DR', n, idle)\n    if value != 4:\n        errors.append(f'VERSIONR expected 0x04, captured 0x{value:02X}')\n    return dict(version=f'0x{value:02X}', expected='0x04')\n\n\ndef run(spec, fault='', svf=None):\n    board = Board(spec, fault)\n    errors = []\n    for a,b in spec.get('links', []):\n        net = board.pins[a]\n        if net is None or net != board.pins[b] or net in board.stuck or list(board.pins.values()).count(net) != 2:\n            errors.append(f'JTAG path {a} → {b}')\n    report = dict(name=spec['name'], fault=fault, errors=errors, scope='virtual digital model',\n                  pads=len(board.pins), nets=len(set(spec['pins'].values())))\n    chain = Chain(spec['chain'], board.settle)\n    if errors:\n        report['skipped'] = 'JTAG connectivity failed'\n    elif svf is not None:\n        errors.extend(replay(chain, svf))\n    else:\n        n = len(chain.taps)\n        ident = 0\n        for tap in chain.taps:\n            ident = (ident << 32) | tap.ident\n        got = chain.scan('DR', 32*n, 0, ident)\n        report['idcodes'] = [f'0x{(got >> (32*i)) & 0xffffffff:08X}' for i in range(n)]\n        if got != ident:\n            errors.append('IDCODE')\n        chain.select('BYPASS')\n        if chain.scan('DR', n+1, 1, 1 << n) != 1 << n:\n            errors.append('BYPASS')\n        if spec['test'] == 'version':\n            report.update(version_test(chain, spec['host'], errors))\n        elif spec['test'] == 'links':\n            report.update(link_test(chain, spec['paths'], errors))\n        else:\n            raise ValueError('unknown test plan')\n        chain.select('BYPASS')\n    for part in board.parts:\n        if hasattr(part, 'trace'):\n            report['trace'] = part.trace\n    errors.extend('contention '+net for net in sorted(board.conflicts))\n    report.update(passed=not errors, clocks=chain.clocks, scans=sum(\n        s.startswith(('SIR','SDR')) for s in chain.log))\n    return report, '\\n'.join(chain.log)+'\\n'\n\n\ndef campaign(spec):\n    baseline = run(spec)[0]\n    if not baseline['passed']:\n        raise ValueError('baseline must pass before fault injection')\n    faults = ['open:'+p for p in spec['pins']]\n    nets = sorted(set(spec['pins'].values()))\n    faults += [mode+':'+n for n in nets for mode in ('low','high')]\n    faults += ['bridge:'+a+':'+b for a,b in zip(nets,nets[1:])]\n    missed = []\n    for fault in faults:\n        if run(spec, fault)[0]['passed']:\n            missed.append(fault)\n    return dict(name=spec['name'], injected=len(faults), detected=len(faults)-len(missed),\n                undetected=missed, scope='one open per pad, stuck 0/1 per net, adjacent sorted net pairs only')\n",
+    "vjtag/tap.py": "\"\"\"One tick advances one TCK. Shift out bit zero first.\"\"\"\nNEXT = {\n    'RESET': ('IDLE', 'RESET'), 'IDLE': ('IDLE', 'SELECT_DR'),\n    'SELECT_DR': ('CAPTURE_DR', 'SELECT_IR'), 'SELECT_IR': ('CAPTURE_IR', 'RESET'),\n}\nfor reg in ('IR', 'DR'):\n    for state, low, high in [('CAPTURE','SHIFT','EXIT1'), ('SHIFT','SHIFT','EXIT1'),\n                             ('EXIT1','PAUSE','UPDATE'), ('PAUSE','PAUSE','EXIT2'),\n                             ('EXIT2','SHIFT','UPDATE')]:\n        NEXT[state+'_'+reg] = (low+'_'+reg, high+'_'+reg)\n    NEXT['UPDATE_'+reg] = ('IDLE', 'SELECT_DR')\n\n\nclass Tap:\n    def __init__(self, model):\n        self.cells = model['cells']\n        self.width = model['ir']\n        self.ops = model['ops']\n        self.ident = int(model['id'], 0)\n        if not (2 <= self.width <= 32 and 0 < self.ident < 2**32 and self.ident & 1\n                and self.ops['BYPASS'] == (1 << self.width)-1\n                and len({self.ops[x] for x in ('BYPASS','IDCODE','SAMPLE','EXTEST')}) == 4\n                and all(0 <= v < 1 << self.width for v in self.ops.values())\n                and self.cells and all(c[0] in ('in','out','internal') for c in self.cells)):\n            raise ValueError('invalid scan model')\n        self.reset()\n\n    def reset(self):\n        self.instruction = self.ops['IDCODE']\n        self.latch = self.shift = 0\n\n    def drives(self):\n        if self.instruction == self.ops['EXTEST']:\n            for i, (kind, pin) in enumerate(self.cells):\n                if kind == 'out':\n                    yield pin, (self.latch >> i) & 1\n\n    def tick(self, state, bit, levels):\n        if state == 'CAPTURE_IR':\n            self.shift, self.size = 1, self.width\n        elif state == 'UPDATE_IR':\n            self.instruction = self.shift\n        elif state == 'CAPTURE_DR':\n            if self.instruction == self.ops['IDCODE']:\n                self.shift, self.size = self.ident, 32\n            elif self.instruction in (self.ops['EXTEST'], self.ops['SAMPLE']):\n                self.size = len(self.cells)\n                self.shift = sum(levels.get(pin, 0) << i for i, (kind, pin)\n                                 in enumerate(self.cells) if kind != 'internal')\n            else:\n                self.shift, self.size = 0, 1\n        elif state == 'UPDATE_DR' and self.instruction in (self.ops['EXTEST'], self.ops['SAMPLE']):\n            self.latch = self.shift\n        elif state in ('SHIFT_IR','SHIFT_DR'):\n            out = self.shift & 1\n            self.shift = (self.shift >> 1) | (bit << (self.size-1))\n            return out\n        return 0\n\n\nclass Chain:\n    def __init__(self, models, settle=lambda drives: {}):\n        self.taps = [Tap(m) for m in models]  # TDI nearest first\n        if not self.taps:\n            raise ValueError('missing TAP')\n        self.settle = settle\n        self.state = 'RESET'\n        self.clocks = 0\n        self.log = []\n        self.reset()\n\n    def tick(self, tms, tdi=0):\n        for tap in self.taps:\n            tdi = tap.tick(self.state, tdi, self.levels)\n        old = self.state\n        self.state = NEXT[old][tms]\n        if self.state == 'RESET':\n            for tap in self.taps:\n                tap.reset()\n        if old.startswith('UPDATE') or self.state == 'RESET':\n            self.levels = self.settle(dict(pair for t in self.taps for pair in t.drives()))\n        self.clocks += 1\n        return tdi\n\n    def reset(self):\n        self.levels = {}\n        for bit in (1,1,1,1,1,0):\n            self.tick(bit)\n        self.log.append('STATE RESET IDLE;')\n\n    def scan(self, reg, n, value, expected=None, mask=None):\n        if self.state != 'IDLE' or reg not in ('IR','DR') or not 1 <= n <= 65536:\n            raise ValueError('invalid scan state, type or length')\n        for v in (value, expected, mask):\n            if v is not None and not 0 <= v < 1 << n:\n                raise ValueError('vector exceeds declared width')\n        for bit in ([1,1,0,0] if reg == 'IR' else [1,0,0]):\n            self.tick(bit)\n        result = sum(self.tick(int(i == n-1), (value >> i) & 1) << i for i in range(n))\n        self.tick(1)\n        self.tick(0)\n        line = f'S{reg} {n} TDI ({value:X})'\n        if expected is not None:\n            mask = (1 << n)-1 if mask is None else mask\n            line += f' TDO ({expected:X}) MASK ({mask:X})'\n        self.log.append(line+';')\n        return result\n\n    def select(self, op):\n        value = n = 0\n        for tap in self.taps:\n            value = (value << tap.width) | tap.ops[op]\n            n += tap.width\n        return self.scan('IR', n, value)\n\n    def cells(self):\n        return [cell for tap in reversed(self.taps) for cell in tap.cells]\n"
+  }
+}

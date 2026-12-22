@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bench demos · CorelliaLab</title><link rel="stylesheet" href="../site.css"></head><body><nav><a class="brand" href="../"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M2 17H8L13 5L19 27L24 15H30"/><circle cx="3" cy="17" r="2"/><circle cx="29" cy="15" r="2"/></svg>VEL <small>CorelliaLab</small></a><a href="../demos/" aria-current="page">Demos</a><a href="../xray/">X-Ray</a><a href="../methods/">Methods</a><a href="https://github.com/CorelliaLab/vel">GitHub ↗</a></nav><main>
+<small>Experiment viewer / Atlas + Orbit</small><h1>Break one thing at a time.</h1>
+<p>Compare recorded runs of the offline suite. Open a check for the raw evidence. The UART sandbox below runs live in your browser.</p>
+<div id="cases" class="links"></div><div id="result" aria-live="polite">Loading saved evidence…</div>
+<section class="panel" id="sandbox"><small>Live model / UART 8N1</small><h2>Can you recover the original byte?</h2>
+<p>The transmitter sends one start bit, eight data bits and one stop bit at 115,200 baud. The dots show when the receiver samples each data bit.</p>
+<div class="links"><label>Byte <select id="value"><option>0x55</option><option>0xA6</option><option>0x00</option><option>0xFF</option></select></label>
+<label>Receiver <select id="baud"><option>115200</option><option>110000</option><option>96000</option><option>57600</option><option>230400</option></select></label><button id="fix">Match clocks</button></div>
+<div id="scope"></div><p class="muted">Single isolated byte with an idle-high line. The saved Python test above uses a continuous six-byte stream in each direction.</p></section>
+<div class="links"><a href="https://corellialab.github.io/virtual_jtag/">Try the live JTAG fault injector ↗</a><a href="../methods/">Read the experimental method →</a></div>
+<footer>VEL 0.1 &nbsp; / &nbsp; Digital models and KiCad results &nbsp; · &nbsp; <a href="https://github.com/CorelliaLab/vel#start-here">Run the suite offline ↗</a></footer></main><script src="demo.js"></script></body></html>

@@ -2,6 +2,12 @@
 
 Local verification of design basics, PCB connectivity and selected behaviors. Python 3.10+ standard library. KiCad CLI 10 with symbol and footprint libraries for full checks. Tested on Linux with KiCad 10.0.8. Uses no AI, telemetry, external APIs or remote services. Use trusted project files and local library paths.
 
+## Explore VEL
+
+[Project site](https://corellialab.github.io/vel/) · [Demos](https://corellialab.github.io/vel/demos/) · [Code X-Ray](https://corellialab.github.io/vel/xray/) · [Methods](https://corellialab.github.io/vel/methods/)
+
+The demo viewer compares saved KiCad and Python runs. The UART sandbox executes a separate one-byte experiment in the browser. The methods note documents which conclusions are supported. No video is required.
+
 ## Start here
 
 Open baseline/atlas.html and baseline/defects.html directly for saved results. On Windows, install Python with the launcher and double-click run.cmd for a fresh Atlas run. On all platforms open a terminal in the extracted VEL folder. Use python3 or py -3 if necessary.
@@ -45,3 +51,19 @@ KiCad uses project settings, including ignored checks. See each ERC and DRC row.
 ## Examples and provenance
 
 Atlas and Orbit144 are copies of the user's existing projects. The vjtag engine and fixtures derive from CorelliaLab/virtual_jtag commit 28d749a. The examples are included for offline regression testing. No uploaded checklist PDF is redistributed. The suite implements selected checks, not the entire checklist collection.
+
+## Updating the site
+
+Publish from main, /docs. Preview from the repository root with `python -m http.server 8000 --directory docs --bind 127.0.0.1`. Browse http://127.0.0.1:8000/. The demo and X-Ray pages fetch local JSON over HTTP.
+
+The code map uses [CorelliaLab X-Ray](https://github.com/CorelliaLab/xray/tree/cb14845c176035b303d3122eb7e79cd6eb5b20b0) with a VEL-specific viewer. The map is a static approximation. Links are grouped by neighbor and show a representative relationship. Circuits provide reading orders. Descriptions are maintained in docs/xray/map.js.
+
+To regenerate, check out X-Ray alongside this repository and put its python/src folder on PYTHONPATH. From a clean VEL checkout run the following commands in a POSIX shell. Review results before publishing. Orbit exits 2 for unverified application behavior.
+
+```sh
+PYTHONPATH=../xray/python/src python -m xray.cli scan . --name VEL --out docs/xray/vel.xray.json
+python bench.py atlas --campaign
+python bench.py orbit
+python demo.py
+cp results/atlas.json results/orbit.json results/defects.json docs/demos/
+```
