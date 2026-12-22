@@ -1,0 +1,34 @@
+References,Qty,Value or part,Footprint,Specification
+U1,1,STM32F469VIT6,Package_QFP:LQFP-100_14x14mm_P0.5mm,STMicroelectronics 2 MB flash LQFP100
+U2,1,W5500,Package_QFP:LQFP-48_7x7mm_P0.5mm,WIZnet hardwired TCP/IP controller LQFP48
+U3,1,LDL1117S33R,Package_TO_SOT_SMD:SOT-223-3_TabPin2,STMicroelectronics 3.3 V SOT-223 tab is output
+U4,1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,STMicroelectronics SOT23-6 USB ESD
+J1,1,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT USB Type C 16-contact hybrid
+J2,1,J1B1211CCD,Atlas:RJ45_Cetus_J1B1211CCD_Horizontal,Cetus integrated magnetics. Verify exact pinout before any substitution.
+J3,1,ARM JTAG 20,Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical,2x10 shrouded vertical IDC header 2.54 mm with central notch
+J4,1,USART3,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,1x4 male vertical 2.54 mm
+Y1,1,8MHz,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,Abracon ASE 8.000 MHz 3.3 V CMOS enable high 25 ppm
+Y2,1,25MHz,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,Abracon ASE 25.000 MHz 3.3 V CMOS enable high 25 ppm
+SW1 SW2,2,PTS647 SK38,Button_Switch_SMD:SW_SPST_PTS647_Sx38,C&K PTS647 series 4.5 mm square 3.8 mm tall normally open
+D1,1,Green,LED_SMD:LED_0603_1608Metric,Low current indicator 0603
+D2,1,Blue,LED_SMD:LED_0603_1608Metric,Low current indicator 0603
+FB1,1,600R@100MHz,Inductor_SMD:L_0805_2012Metric,0805 ferrite 600 ohm at 100 MHz rated at least 500 mA
+C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C15 C19 C25 C26 C27 C28 C29 C30 C34 C36,20,100n,Capacitor_SMD:C_0603_1608Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+C11 C12,2,2u2,Capacitor_SMD:C_0805_2012Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+C13,1,1u,Capacitor_SMD:C_0603_1608Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+C14 C17 C32,3,4u7,Capacitor_SMD:C_0805_2012Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+C16,1,2u2,Capacitor_SMD:C_0603_1608Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+C18 C31 C35,3,10u,Capacitor_SMD:C_0805_2012Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+R1 R2,2,5k1,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"
+R3,1,4k7,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"
+R4 R5 R6 R7 R8 R9 R10 R13 R14 R15 R16 R17,12,10k,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"
+R11,1,1k,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"
+R12,1,680,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"
+R18,1,12k4,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"
+R19 R20 R22 R23,4,49R9,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"
+R21,1,10R,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"
+C20,1,22n,Capacitor_SMD:C_0603_1608Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+C21 C22,2,6n8,Capacitor_SMD:C_0603_1608Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+C23 C33,2,10n,Capacitor_SMD:C_0603_1608Metric,"X7R or X5R, 10 V or higher. Check effective capacitance under bias."
+C24,1,1n 2kV,Capacitor_SMD:C_1206_3216Metric,High voltage ceramic 1 nF 2 kV for shield coupling
+R24 R25,2,330,Resistor_SMD:R_0603_1608Metric,"1% thick film, at least 0.063 W"

@@ -1,0 +1,384 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VEL • Bench results</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f5;color:#152c39;font:16px/1.5 system-ui,sans-serif}
+main{max-width:880px;padding:24px 16px;margin:auto}header,summary,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{color:#14665d;letter-spacing:1px;font:bold 13px monospace;border-bottom:1px solid #bdccd1;padding-bottom:18px}
+h1{font-size:34px;margin:18px 0 0}h2{font-size:19px;margin:24px 0 8px}
+section{background:white;border:1px solid #ced9e0;border-radius:12px;overflow:hidden}
+summary,.row{padding:13px 16px;cursor:pointer}summary:before{content:'+';color:#527181}details[open]>summary:before{content:'–'}
+summary span{flex:1}details+details,.row+.row{border-top:1px solid #e3ebef}
+b{padding:4px 8px;font:600 12px monospace;border-radius:5px;background:#ffe6af;color:#774900}
+.PASS{background:#cdf5e5;color:#075642}.FAIL{background:#ffdcd6;color:#972c1c}
+pre{padding:16px;margin:0;background:#142b38;color:#e4fbf8;overflow-wrap:anywhere;white-space:pre-wrap;font:13px/1.5 monospace}
+p,li{color:#435f6c}footer{margin-top:20px;font-size:14px}a{color:#075e60}article+article{border-top:2px solid #91abae;margin-top:40px}
+@media(max-width:530px){main{padding:12px}summary{font-size:14px;padding:12px 9px;gap:6px}b{font-size:11px}}
+</style><main><header>CORELLIALAB / VEL <span>OFFLINE • 0.1</span></header><article><h1>Atlas • Wrong part value</h1><p><b class="FAIL">FAIL</b> &nbsp; Configured tests only. Expand a row for evidence.</p><h2>01 &nbsp; Design basics</h2><section><details><summary><span>Footprint references and values</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;count&quot;: 80,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>BOM matching</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;listed&quot;: 76,
+  &quot;mechanical&quot;: [
+    &quot;H1&quot;,
+    &quot;H2&quot;,
+    &quot;H3&quot;,
+    &quot;H4&quot;
+  ]
+}</pre></details><details><summary><span>Specified component values</span><b class="FAIL">FAIL</b></summary><pre>{
+  &quot;count&quot;: 12,
+  &quot;errors&quot;: [
+    &quot;R1 expected 5k1, found (&#x27;6k8&#x27;, &#x27;Resistor_SMD:R_0603_1608Metric&#x27;)&quot;,
+    &quot;R2 expected 5k1, found (&#x27;6k8&#x27;, &#x27;Resistor_SMD:R_0603_1608Metric&#x27;)&quot;
+  ]
+}</pre></details><details><summary><span>ERC</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [
+    &quot;footprint_filter&quot;,
+    &quot;four_way_junction&quot;,
+    &quot;simulation_model_issue&quot;,
+    &quot;single_global_label&quot;
+  ],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>DRC</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [
+    &quot;footprint_filters_mismatch&quot;,
+    &quot;footprint_type_mismatch&quot;,
+    &quot;missing_courtyard&quot;,
+    &quot;track_not_centered_on_via&quot;,
+    &quot;tuning_profile_track_geometries&quot;
+  ],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details></section><h2>02 &nbsp; Connectivity</h2><section><details><summary><span>Declared pin assignments</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;assignments&quot;: 72,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>Copper</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>Parity</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>Scan endpoint groups</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;nets&quot;: 11
+}</pre></details><details><summary><span>Virtual scan header and chain</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status PASS&quot;,
+  &quot;errors&quot;: [],
+  &quot;ids&quot;: [
+    &quot;0x12345679&quot;
+  ]
+}</pre></details></section><h2>03 &nbsp; Functional behavior</h2><section><details><summary><span>SPI repeated read</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status PASS&quot;,
+  &quot;clock_cycles&quot;: 2263,
+  &quot;edges&quot;: 64,
+  &quot;errors&quot;: [],
+  &quot;expected&quot;: &quot;0x04 twice&quot;,
+  &quot;first&quot;: &quot;0x04&quot;,
+  &quot;scans&quot;: 203
+}</pre></details><details><summary><span>UART 8N1 both directions</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status PASS&quot;,
+  &quot;errors&quot;: [],
+  &quot;frames&quot;: [
+    {
+      &quot;received&quot;: [
+        85,
+        170,
+        0,
+        255,
+        129,
+        126
+      ],
+      &quot;sent&quot;: [
+        85,
+        170,
+        0,
+        255,
+        129,
+        126
+      ],
+      &quot;sink&quot;: &quot;J4.2&quot;,
+      &quot;source&quot;: &quot;U1.50&quot;
+    },
+    {
+      &quot;received&quot;: [
+        170,
+        85,
+        255,
+        0,
+        126,
+        129
+      ],
+      &quot;sent&quot;: [
+        170,
+        85,
+        255,
+        0,
+        126,
+        129
+      ],
+      &quot;sink&quot;: &quot;U1.51&quot;,
+      &quot;source&quot;: &quot;J4.3&quot;
+    }
+  ]
+}</pre></details></section><h2>Outside this test plan</h2><ul><li>Power sequencing and logic voltage margins</li><li>Physical JTAG cells and real firmware</li><li>Ethernet and USB data transfer</li><li>Signal integrity and regulatory compliance</li></ul><section><details><summary><span>Input hashes • SHA-256</span></summary><pre>{
+  &quot;Atlas.kicad_pcb&quot;: &quot;0901d45be10d23643c549e83f792f1be33c8ca87fa534d4f92465c976a5f87a3&quot;,
+  &quot;Atlas.kicad_pro&quot;: &quot;a6d57f32ad0162707b9108c2353ed6b8613bc8585ffc706fcb1fd7583dbf2f89&quot;,
+  &quot;Atlas.kicad_sch&quot;: &quot;be512b0f9f3c856724c988fff61c5aedcde0ccb91f631661df3defe001f163e6&quot;,
+  &quot;Atlas.pretty/RJ45_Cetus_J1B1211CCD_Horizontal.kicad_mod&quot;: &quot;137be618ca13c8318b06a0c04d7c7b93f4089dae661d4702fd1b1e6decac1fe7&quot;,
+  &quot;BOM.csv&quot;: &quot;1611d552b8f4ad917d2bc61ed83b842d8fd2932485a7aeaffeaa3b7668c4d224&quot;,
+  &quot;atlas.bsdl&quot;: &quot;8ea128ea3080465069c15cd114f62c5880f277cc04e2e22c45c253e9cb8b1c92&quot;,
+  &quot;atlas.json&quot;: &quot;2c544a01c927084850bbabb85cf2f70a572e17559a714995bda3c6761ad59011&quot;,
+  &quot;fp-lib-table&quot;: &quot;a3403699248252db3557dc949fe9e2d9260e037a0accccb4e78d0b3c8dfb633d&quot;,
+  &quot;plan.json&quot;: &quot;b13707331e212b613992f4520a5626cbd166056db4f72f038bc6bbbe84f6e5da&quot;,
+  &quot;sym-lib-table&quot;: &quot;ec8a30d6d061778b77bd07ad77ca9b7fd7907fb22b2fae968bce6dad560c69c7&quot;
+}</pre></details></section></article><article><h1>Atlas • Missing MISO copper</h1><p><b class="FAIL">FAIL</b> &nbsp; Configured tests only. Expand a row for evidence.</p><p><strong>Copper continuity is unresolved.</strong> Simulated results assume the named connections exist.</p><h2>01 &nbsp; Design basics</h2><section><details><summary><span>Footprint references and values</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;count&quot;: 80,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>BOM matching</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;listed&quot;: 76,
+  &quot;mechanical&quot;: [
+    &quot;H1&quot;,
+    &quot;H2&quot;,
+    &quot;H3&quot;,
+    &quot;H4&quot;
+  ]
+}</pre></details><details><summary><span>Specified component values</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;count&quot;: 12,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>ERC</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [
+    &quot;footprint_filter&quot;,
+    &quot;four_way_junction&quot;,
+    &quot;simulation_model_issue&quot;,
+    &quot;single_global_label&quot;
+  ],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>DRC</span><b class="UNVERIFIED">UNVERIFIED</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [
+    &quot;footprint_filters_mismatch&quot;,
+    &quot;footprint_type_mismatch&quot;,
+    &quot;missing_courtyard&quot;,
+    &quot;track_not_centered_on_via&quot;,
+    &quot;tuning_profile_track_geometries&quot;
+  ],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: [
+    &quot;track_dangling • Track has unconnected end&quot;,
+    &quot;track_dangling • Track has unconnected end&quot;
+  ]
+}</pre></details></section><h2>02 &nbsp; Connectivity</h2><section><details><summary><span>Declared pin assignments</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;assignments&quot;: 72,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>Copper</span><b class="FAIL">FAIL</b></summary><pre>{
+  &quot;errors&quot;: [
+    &quot;unconnected_items • Missing connection between items Track [MISO] on F.Cu, length 3.5000 mm, Track [MISO] on F.Cu, length 3.3000 mm&quot;
+  ],
+  &quot;ignored&quot;: [],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>Parity</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>Scan endpoint groups</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;nets&quot;: 11
+}</pre></details><details><summary><span>Virtual scan header and chain</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status FAIL&quot;,
+  &quot;errors&quot;: [],
+  &quot;ids&quot;: [
+    &quot;0x12345679&quot;
+  ]
+}</pre></details></section><h2>03 &nbsp; Functional behavior</h2><section><details><summary><span>SPI repeated read</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status FAIL&quot;,
+  &quot;clock_cycles&quot;: 2263,
+  &quot;edges&quot;: 64,
+  &quot;errors&quot;: [],
+  &quot;expected&quot;: &quot;0x04 twice&quot;,
+  &quot;first&quot;: &quot;0x04&quot;,
+  &quot;scans&quot;: 203
+}</pre></details><details><summary><span>UART 8N1 both directions</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status FAIL&quot;,
+  &quot;errors&quot;: [],
+  &quot;frames&quot;: [
+    {
+      &quot;received&quot;: [
+        85,
+        170,
+        0,
+        255,
+        129,
+        126
+      ],
+      &quot;sent&quot;: [
+        85,
+        170,
+        0,
+        255,
+        129,
+        126
+      ],
+      &quot;sink&quot;: &quot;J4.2&quot;,
+      &quot;source&quot;: &quot;U1.50&quot;
+    },
+    {
+      &quot;received&quot;: [
+        170,
+        85,
+        255,
+        0,
+        126,
+        129
+      ],
+      &quot;sent&quot;: [
+        170,
+        85,
+        255,
+        0,
+        126,
+        129
+      ],
+      &quot;sink&quot;: &quot;U1.51&quot;,
+      &quot;source&quot;: &quot;J4.3&quot;
+    }
+  ]
+}</pre></details></section><h2>Outside this test plan</h2><ul><li>Power sequencing and logic voltage margins</li><li>Physical JTAG cells and real firmware</li><li>Ethernet and USB data transfer</li><li>Signal integrity and regulatory compliance</li></ul><section><details><summary><span>Input hashes • SHA-256</span></summary><pre>{
+  &quot;Atlas.kicad_pcb&quot;: &quot;599c61ddd12560bb8c0071744e0c4276fe7c32891b0ddb637041c1f9015471b8&quot;,
+  &quot;Atlas.kicad_pro&quot;: &quot;a6d57f32ad0162707b9108c2353ed6b8613bc8585ffc706fcb1fd7583dbf2f89&quot;,
+  &quot;Atlas.kicad_sch&quot;: &quot;b8ed95c6c258f8c504339158d6be95ecc0cb28ad63718bf35ea1e48173e167fc&quot;,
+  &quot;Atlas.pretty/RJ45_Cetus_J1B1211CCD_Horizontal.kicad_mod&quot;: &quot;137be618ca13c8318b06a0c04d7c7b93f4089dae661d4702fd1b1e6decac1fe7&quot;,
+  &quot;BOM.csv&quot;: &quot;ed950f5b824d8ffbd82664cc32228842e66b13656f8c1f356ccabf07c048121e&quot;,
+  &quot;atlas.bsdl&quot;: &quot;8ea128ea3080465069c15cd114f62c5880f277cc04e2e22c45c253e9cb8b1c92&quot;,
+  &quot;atlas.json&quot;: &quot;2c544a01c927084850bbabb85cf2f70a572e17559a714995bda3c6761ad59011&quot;,
+  &quot;fp-lib-table&quot;: &quot;a3403699248252db3557dc949fe9e2d9260e037a0accccb4e78d0b3c8dfb633d&quot;,
+  &quot;plan.json&quot;: &quot;b13707331e212b613992f4520a5626cbd166056db4f72f038bc6bbbe84f6e5da&quot;,
+  &quot;sym-lib-table&quot;: &quot;ec8a30d6d061778b77bd07ad77ca9b7fd7907fb22b2fae968bce6dad560c69c7&quot;
+}</pre></details></section></article><article><h1>Atlas • UART clock mismatch</h1><p><b class="FAIL">FAIL</b> &nbsp; Configured tests only. Expand a row for evidence.</p><h2>01 &nbsp; Design basics</h2><section><details><summary><span>Footprint references and values</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;count&quot;: 80,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>BOM matching</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;listed&quot;: 76,
+  &quot;mechanical&quot;: [
+    &quot;H1&quot;,
+    &quot;H2&quot;,
+    &quot;H3&quot;,
+    &quot;H4&quot;
+  ]
+}</pre></details><details><summary><span>Specified component values</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;count&quot;: 12,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>ERC</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [
+    &quot;footprint_filter&quot;,
+    &quot;four_way_junction&quot;,
+    &quot;simulation_model_issue&quot;,
+    &quot;single_global_label&quot;
+  ],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>DRC</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [
+    &quot;footprint_filters_mismatch&quot;,
+    &quot;footprint_type_mismatch&quot;,
+    &quot;missing_courtyard&quot;,
+    &quot;track_not_centered_on_via&quot;,
+    &quot;tuning_profile_track_geometries&quot;
+  ],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details></section><h2>02 &nbsp; Connectivity</h2><section><details><summary><span>Declared pin assignments</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;assignments&quot;: 72,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>Copper</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>Parity</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>Scan endpoint groups</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;nets&quot;: 11
+}</pre></details><details><summary><span>Virtual scan header and chain</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status PASS&quot;,
+  &quot;errors&quot;: [],
+  &quot;ids&quot;: [
+    &quot;0x12345679&quot;
+  ]
+}</pre></details></section><h2>03 &nbsp; Functional behavior</h2><section><details><summary><span>SPI repeated read</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status PASS&quot;,
+  &quot;clock_cycles&quot;: 2263,
+  &quot;edges&quot;: 64,
+  &quot;errors&quot;: [],
+  &quot;expected&quot;: &quot;0x04 twice&quot;,
+  &quot;first&quot;: &quot;0x04&quot;,
+  &quot;scans&quot;: 203
+}</pre></details><details><summary><span>UART 8N1 both directions</span><b class="FAIL">FAIL</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status PASS&quot;,
+  &quot;errors&quot;: [
+    &quot;U1.50 → J4.2 data mismatch&quot;,
+    &quot;J4.3 → U1.51 data mismatch&quot;
+  ],
+  &quot;frames&quot;: [
+    {
+      &quot;received&quot;: [
+        8,
+        244
+      ],
+      &quot;sent&quot;: [
+        85,
+        170,
+        0,
+        255,
+        129,
+        126
+      ],
+      &quot;sink&quot;: &quot;J4.2&quot;,
+      &quot;source&quot;: &quot;U1.50&quot;
+    },
+    {
+      &quot;received&quot;: [
+        248,
+        232,
+        252
+      ],
+      &quot;sent&quot;: [
+        170,
+        85,
+        255,
+        0,
+        126,
+        129
+      ],
+      &quot;sink&quot;: &quot;U1.51&quot;,
+      &quot;source&quot;: &quot;J4.3&quot;
+    }
+  ]
+}</pre></details></section><h2>Outside this test plan</h2><ul><li>Power sequencing and logic voltage margins</li><li>Physical JTAG cells and real firmware</li><li>Ethernet and USB data transfer</li><li>Signal integrity and regulatory compliance</li></ul><section><details><summary><span>Input hashes • SHA-256</span></summary><pre>{
+  &quot;Atlas.kicad_pcb&quot;: &quot;9f1b4a3f2052f5c8d5cb76cf6b650f3c09041fc02cc08f36e891653fb64f2b3b&quot;,
+  &quot;Atlas.kicad_pro&quot;: &quot;a6d57f32ad0162707b9108c2353ed6b8613bc8585ffc706fcb1fd7583dbf2f89&quot;,
+  &quot;Atlas.kicad_sch&quot;: &quot;b8ed95c6c258f8c504339158d6be95ecc0cb28ad63718bf35ea1e48173e167fc&quot;,
+  &quot;Atlas.pretty/RJ45_Cetus_J1B1211CCD_Horizontal.kicad_mod&quot;: &quot;137be618ca13c8318b06a0c04d7c7b93f4089dae661d4702fd1b1e6decac1fe7&quot;,
+  &quot;BOM.csv&quot;: &quot;ed950f5b824d8ffbd82664cc32228842e66b13656f8c1f356ccabf07c048121e&quot;,
+  &quot;atlas.bsdl&quot;: &quot;8ea128ea3080465069c15cd114f62c5880f277cc04e2e22c45c253e9cb8b1c92&quot;,
+  &quot;atlas.json&quot;: &quot;2c544a01c927084850bbabb85cf2f70a572e17559a714995bda3c6761ad59011&quot;,
+  &quot;fp-lib-table&quot;: &quot;a3403699248252db3557dc949fe9e2d9260e037a0accccb4e78d0b3c8dfb633d&quot;,
+  &quot;plan.json&quot;: &quot;d31381cea676a4eed1bead4b74d7f6ff821bc2a7ee6559c558e0e49d881ff135&quot;,
+  &quot;sym-lib-table&quot;: &quot;ec8a30d6d061778b77bd07ad77ca9b7fd7907fb22b2fae968bce6dad560c69c7&quot;
+}</pre></details></section></article><footer>Simulation only. These reports do not establish manufacturing readiness. Virtual scans use synthetic cells.</footer></main></html>

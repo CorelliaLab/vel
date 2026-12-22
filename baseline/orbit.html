@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VEL • Bench results</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f5;color:#152c39;font:16px/1.5 system-ui,sans-serif}
+main{max-width:880px;padding:24px 16px;margin:auto}header,summary,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{color:#14665d;letter-spacing:1px;font:bold 13px monospace;border-bottom:1px solid #bdccd1;padding-bottom:18px}
+h1{font-size:34px;margin:18px 0 0}h2{font-size:19px;margin:24px 0 8px}
+section{background:white;border:1px solid #ced9e0;border-radius:12px;overflow:hidden}
+summary,.row{padding:13px 16px;cursor:pointer}summary:before{content:'+';color:#527181}details[open]>summary:before{content:'–'}
+summary span{flex:1}details+details,.row+.row{border-top:1px solid #e3ebef}
+b{padding:4px 8px;font:600 12px monospace;border-radius:5px;background:#ffe6af;color:#774900}
+.PASS{background:#cdf5e5;color:#075642}.FAIL{background:#ffdcd6;color:#972c1c}
+pre{padding:16px;margin:0;background:#142b38;color:#e4fbf8;overflow-wrap:anywhere;white-space:pre-wrap;font:13px/1.5 monospace}
+p,li{color:#435f6c}footer{margin-top:20px;font-size:14px}a{color:#075e60}article+article{border-top:2px solid #91abae;margin-top:40px}
+@media(max-width:530px){main{padding:12px}summary{font-size:14px;padding:12px 9px;gap:6px}b{font-size:11px}}
+</style><main><header>CORELLIALAB / VEL <span>OFFLINE • 0.1</span></header><article><h1>Orbit 144</h1><p><b class="UNVERIFIED">UNVERIFIED</b> &nbsp; Configured tests only. Expand a row for evidence.</p><h2>01 &nbsp; Design basics</h2><section><details><summary><span>Footprint references and values</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;count&quot;: 5,
+  &quot;errors&quot;: []
+}</pre></details><details><summary><span>ERC</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [
+    &quot;footprint_filter&quot;,
+    &quot;four_way_junction&quot;,
+    &quot;simulation_model_issue&quot;,
+    &quot;single_global_label&quot;
+  ],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>DRC</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [
+    &quot;footprint_filters_mismatch&quot;,
+    &quot;footprint_type_mismatch&quot;,
+    &quot;missing_courtyard&quot;,
+    &quot;track_not_centered_on_via&quot;,
+    &quot;tuning_profile_track_geometries&quot;
+  ],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details></section><h2>02 &nbsp; Connectivity</h2><section><details><summary><span>Copper</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>Parity</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;ignored&quot;: [],
+  &quot;version&quot;: &quot;10.0.8&quot;,
+  &quot;warnings&quot;: []
+}</pre></details><details><summary><span>Scan endpoint groups</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;errors&quot;: [],
+  &quot;nets&quot;: 144
+}</pre></details><details><summary><span>EXTEST path patterns</span><b class="PASS">PASS</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status PASS&quot;,
+  &quot;clocks&quot;: 9808,
+  &quot;errors&quot;: [],
+  &quot;failed&quot;: 0,
+  &quot;paths&quot;: 144,
+  &quot;patterns&quot;: 16
+}</pre></details></section><h2>03 &nbsp; Functional behavior</h2><section><details><summary><span>Application behavior</span><b class="UNVERIFIED">UNVERIFIED</b></summary><pre>{
+  &quot;basis&quot;: &quot;Logical pins only. KiCad copper status PASS&quot;,
+  &quot;reason&quot;: &quot;Passive breakout only&quot;
+}</pre></details></section><h2>Outside this test plan</h2><ul><li>BOM and assembly verification</li><li>Installed FPGA behavior</li><li>Signal integrity and timing</li></ul><section><details><summary><span>Input hashes • SHA-256</span></summary><pre>{
+  &quot;Orbit.kicad_sym&quot;: &quot;1bef815b7c49ca35528fbbba4d04f1ec01e96c5d07273287edb534c814a71e9d&quot;,
+  &quot;Orbit144.kicad_pcb&quot;: &quot;f654ac3bf5519a7adabb12a15821f0678e5b7609c4fa2e8ee4659afa67cf18ee&quot;,
+  &quot;Orbit144.kicad_pro&quot;: &quot;6f83446e1d058d821a277e5347a1f52bae254a2e501f336dd10cad4d5251f1ef&quot;,
+  &quot;Orbit144.kicad_sch&quot;: &quot;d3dc233d0e33fbaf03962521c8c48b46ec4c4d8bad27b2ce6e625011190f4840&quot;,
+  &quot;fp-lib-table&quot;: &quot;c7596c63205e650e51cf9d421c81a64cc2d960bd69a7e2b89f422c7581660a4a&quot;,
+  &quot;orbit144.json&quot;: &quot;8e68791085fdce3b79a0100b13c41c2c9ba6939af87ba4d25af61c9d7ef91216&quot;,
+  &quot;plan.json&quot;: &quot;e746556f36b6c52ce9984d3a6578b516d7b9a8c37c7fc1c16b40c519b54fec84&quot;,
+  &quot;sym-lib-table&quot;: &quot;51f7f5d189c67c8daa9a20b975617403f035bc4c52cb39e5abd3548fcf02c25e&quot;
+}</pre></details></section></article><footer>Simulation only. These reports do not establish manufacturing readiness. Virtual scans use synthetic cells.</footer></main></html>

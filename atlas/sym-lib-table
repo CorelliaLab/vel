@@ -1,0 +1,12 @@
+(sym_lib_table
+	(lib (name "Connector") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym") (options "") (descr "Connector symbols (Examples: Terminal Block, D-SUB, DIN, USB...)"))
+	(lib (name "Connector_Generic") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym") (options "") (descr "Generic connector symbols"))
+	(lib (name "Device") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym") (options "") (descr "Generic symbols for common devices"))
+	(lib (name "Interface_Ethernet") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Interface_Ethernet.kicad_sym") (options "") (descr "Ethernet interface symbols"))
+	(lib (name "MCU_ST_STM32F4") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/MCU_ST_STM32F4.kicad_sym") (options "") (descr "ST STM32F4 microcontrollers"))
+	(lib (name "Oscillator") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Oscillator.kicad_sym") (options "") (descr "Oscillator symbols"))
+	(lib (name "power") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/power.kicad_sym") (options "") (descr "Power symbols, special power flags"))
+	(lib (name "Power_Protection") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Power_Protection.kicad_sym") (options "") (descr "Power protection devices"))
+	(lib (name "Regulator_Linear") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Regulator_Linear.kicad_sym") (options "") (descr "Linear regulators"))
+	(lib (name "Switch") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym") (options "") (descr "Switch symbols"))
+)

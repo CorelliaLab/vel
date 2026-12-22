@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "evidence": {
+        "count": 5,
+        "errors": []
+      },
+      "layer": 1,
+      "name": "Footprint references and values",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "errors": [],
+        "ignored": [
+          "footprint_filter",
+          "four_way_junction",
+          "simulation_model_issue",
+          "single_global_label"
+        ],
+        "version": "10.0.8",
+        "warnings": []
+      },
+      "layer": 1,
+      "name": "ERC",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "errors": [],
+        "ignored": [
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch",
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries"
+        ],
+        "version": "10.0.8",
+        "warnings": []
+      },
+      "layer": 1,
+      "name": "DRC",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "errors": [],
+        "ignored": [],
+        "version": "10.0.8",
+        "warnings": []
+      },
+      "layer": 2,
+      "name": "Copper",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "errors": [],
+        "ignored": [],
+        "version": "10.0.8",
+        "warnings": []
+      },
+      "layer": 2,
+      "name": "Parity",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "errors": [],
+        "nets": 144
+      },
+      "layer": 2,
+      "name": "Scan endpoint groups",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "basis": "Logical pins only. KiCad copper status PASS",
+        "clocks": 9808,
+        "errors": [],
+        "failed": 0,
+        "paths": 144,
+        "patterns": 16
+      },
+      "layer": 2,
+      "name": "EXTEST path patterns",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "basis": "Logical pins only. KiCad copper status PASS",
+        "reason": "Passive breakout only"
+      },
+      "layer": 3,
+      "name": "Application behavior",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "fault": "",
+  "inputs": {
+    "Orbit.kicad_sym": "1bef815b7c49ca35528fbbba4d04f1ec01e96c5d07273287edb534c814a71e9d",
+    "Orbit144.kicad_pcb": "f654ac3bf5519a7adabb12a15821f0678e5b7609c4fa2e8ee4659afa67cf18ee",
+    "Orbit144.kicad_pro": "6f83446e1d058d821a277e5347a1f52bae254a2e501f336dd10cad4d5251f1ef",
+    "Orbit144.kicad_sch": "d3dc233d0e33fbaf03962521c8c48b46ec4c4d8bad27b2ce6e625011190f4840",
+    "fp-lib-table": "c7596c63205e650e51cf9d421c81a64cc2d960bd69a7e2b89f422c7581660a4a",
+    "orbit144.json": "8e68791085fdce3b79a0100b13c41c2c9ba6939af87ba4d25af61c9d7ef91216",
+    "plan.json": "e746556f36b6c52ce9984d3a6578b516d7b9a8c37c7fc1c16b40c519b54fec84",
+    "sym-lib-table": "51f7f5d189c67c8daa9a20b975617403f035bc4c52cb39e5abd3548fcf02c25e"
+  },
+  "limits": [
+    "BOM and assembly verification",
+    "Installed FPGA behavior",
+    "Signal integrity and timing"
+  ],
+  "name": "Orbit 144",
+  "status": "UNVERIFIED"
+}
