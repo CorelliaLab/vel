@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xray-map version="1.0" id="vel" name="VEL" domain="software" language="python" extractor="python-ast-v1">
+  <stats files="14" nodes="79" edges="117" circuits="6" loc="945">Deterministic Python AST X-Ray of VEL</stats>
+  <sitemap>
+    <node id="ws:VEL" name="VEL" kind="workspace" role="root" loc="945" fanIn="0" fanOut="0" pagerank="0.000" betweenness="0.000">
+      <node id="pkg:vel" name="vel" kind="package" role="entrypoint" loc="308" fanIn="0" fanOut="1" pagerank="0.540" betweenness="0.000" depth="0">
+        <node id="file:vel/__init__.py" name="__init__.py" kind="file" role="container" loc="0" fanIn="0" fanOut="0" pagerank="0.192" betweenness="0.000" path="vel/__init__.py" span="1-1" community="comm:4"/>
+        <node id="file:vel/core.py" name="core.py" kind="file" role="hub" loc="138" fanIn="3" fanOut="5" pagerank="0.421" betweenness="1.000" depth="1" path="vel/core.py" span="1-138" community="comm:4">
+          <node id="fn:vel/core.py::parts" name="parts" kind="callable" role="transform" loc="15" fanIn="1" fanOut="2" pagerank="0.188" betweenness="0.031" depth="2" path="vel/core.py" span="13-27" community="comm:4">
+            <signature>def parts(pcb)</signature>
+          </node>
+          <node id="fn:vel/core.py::inventory" name="inventory" kind="callable" role="sink" loc="15" fanIn="1" fanOut="0" pagerank="0.188" betweenness="0.000" depth="2" path="vel/core.py" span="30-44" community="comm:4">
+            <signature>def inventory(path, refs, holes)</signature>
+          </node>
+          <node id="fn:vel/core.py::verify" name="verify" kind="callable" role="hub" loc="92" fanIn="13" fanOut="10" pagerank="0.728" betweenness="1.000" depth="1" path="vel/core.py" span="47-138" dominator="true" community="comm:4">
+            <signature>def verify(folder, quick=False, cli=None, fault='', stress=False)</signature>
+          </node>
+        </node>
+        <node id="file:vel/kicad.py" name="kicad.py" kind="file" role="utility" loc="49" fanIn="1" fanOut="0" pagerank="0.220" betweenness="0.000" depth="2" path="vel/kicad.py" span="1-49" community="comm:1">
+          <summary>Run KiCad on disposable copies. Keep warnings, ignored rules and errors separate.</summary>
+          <node id="fn:vel/kicad.py::inspect" name="inspect" kind="callable" role="utility" loc="41" fanIn="1" fanOut="0" pagerank="0.188" betweenness="0.000" depth="2" path="vel/kicad.py" span="9-49" community="comm:1">
+            <signature>def inspect(base, kind, cli)</signature>
+          </node>
+        </node>
+        <node id="file:vel/logic.py" name="logic.py" kind="file" role="container" loc="73" fanIn="2" fanOut="2" pagerank="0.295" betweenness="0.129" depth="1" path="vel/logic.py" span="1-73" community="comm:1">
+          <summary>Board-independent pin stimulus and scan-level checks.</summary>
+          <node id="fn:vel/logic.py::serial" name="serial" kind="callable" role="orchestrator" loc="41" fanIn="2" fanOut="3" pagerank="0.248" betweenness="0.061" depth="1" path="vel/logic.py" span="8-48" community="comm:1">
+            <signature>def serial(pins, target, fault='')</signature>
+            <summary>Ideal UART, independently clocked 8N1 sender and receiver, idle high.</summary>
+          </node>
+          <node id="fn:vel/logic.py::two_frames" name="two_frames" kind="callable" role="transform" loc="9" fanIn="2" fanOut="1" pagerank="0.228" betweenness="0.000" depth="2" path="vel/logic.py" span="51-59" community="comm:1">
+            <signature>def two_frames(ref)</signature>
+            <summary>Duplicate one Atlas transaction with no intervening IR change or reset.</summary>
+          </node>
+          <node id="fn:vel/logic.py::campaign" name="campaign" kind="callable" role="transform" loc="12" fanIn="1" fanOut="2" pagerank="0.188" betweenness="0.000" depth="2" path="vel/logic.py" span="62-73" community="comm:1">
+            <signature>def campaign(spec, ref)</signature>
+          </node>
+        </node>
+        <node id="file:vel/report.py" name="report.py" kind="file" role="utility" loc="48" fanIn="2" fanOut="0" pagerank="0.310" betweenness="0.000" depth="0" path="vel/report.py" span="1-48" community="comm:3">
+          <node id="state:vel/report.py::STYLE" name="STYLE" kind="state" role="data" loc="14" fanIn="1" fanOut="0" pagerank="0.168" betweenness="0.000" depth="1" path="vel/report.py" span="4-17" community="comm:3">
+            <signature>STYLE = &quot;\n*{box-sizing:border-box}body{margin:0;background:#eef2f5;color:#152c39;font:16px/1.5 syst</signature>
+          </node>
+          <node id="fn:vel/report.py::badge" name="badge" kind="callable" role="utility" loc="2" fanIn="2" fanOut="0" pagerank="0.357" betweenness="0.000" depth="1" path="vel/report.py" span="18-19" community="comm:3">
+            <signature>def badge(s)</signature>
+          </node>
+          <node id="fn:vel/report.py::detail" name="detail" kind="callable" role="sink" loc="4" fanIn="1" fanOut="1" pagerank="0.222" betweenness="0.000" depth="1" path="vel/report.py" span="22-25" community="comm:3">
+            <signature>def detail(title, obj, state=None)</signature>
+          </node>
+          <node id="fn:vel/report.py::page" name="page" kind="callable" role="entrypoint" loc="21" fanIn="1" fanOut="3" pagerank="0.160" betweenness="0.007" depth="0" path="vel/report.py" span="28-48" dominator="true" community="comm:3">
+            <signature>def page(reports)</signature>
+          </node>
+        </node>
+      </node>
+      <node id="pkg:vjtag" name="vjtag" kind="package" role="hub" loc="441" fanIn="1" fanOut="0" pagerank="1.000" betweenness="0.000" depth="0">
+        <node id="file:vjtag/__init__.py" name="__init__.py" kind="file" role="container" loc="0" fanIn="0" fanOut="0" pagerank="0.192" betweenness="0.000" path="vjtag/__init__.py" span="1-1" community="comm:5"/>
+        <node id="file:vjtag/formats.py" name="formats.py" kind="file" role="container" loc="58" fanIn="1" fanOut="1" pagerank="0.231" betweenness="0.000" depth="1" path="vjtag/formats.py" span="1-58" community="comm:2">
+          <summary>Strict subsets used by the examples. No VHDL execution.</summary>
+          <node id="fn:vjtag/formats.py::bsdl" name="bsdl" kind="callable" role="utility" loc="31" fanIn="1" fanOut="0" pagerank="0.241" betweenness="0.000" depth="3" path="vjtag/formats.py" span="5-35" community="comm:2">
+            <signature>def bsdl(source, ports)</signature>
+          </node>
+          <node id="fn:vjtag/formats.py::replay" name="replay" kind="callable" role="transform" loc="21" fanIn="1" fanOut="1" pagerank="0.184" betweenness="0.000" depth="1" path="vjtag/formats.py" span="38-58" community="comm:2">
+            <signature>def replay(chain, source)</signature>
+          </node>
+        </node>
+        <node id="file:vjtag/importer.py" name="importer.py" kind="file" role="utility" loc="57" fanIn="3" fanOut="0" pagerank="0.375" betweenness="0.000" depth="1" path="vjtag/importer.py" span="1-57" community="comm:1">
+          <summary>Logical pad connectivity only. Coordinates, traces and zones are ignored.</summary>
+          <node id="fn:vjtag/importer.py::parse" name="parse" kind="callable" role="utility" loc="15" fanIn="2" fanOut="0" pagerank="0.220" betweenness="0.000" depth="2" path="vjtag/importer.py" span="8-22" community="comm:1">
+            <signature>def parse(source)</signature>
+          </node>
+          <node id="fn:vjtag/importer.py::children" name="children" kind="callable" role="utility" loc="2" fanIn="2" fanOut="0" pagerank="0.551" betweenness="0.000" depth="2" path="vjtag/importer.py" span="25-26" community="comm:1">
+            <signature>def children(group, key)</signature>
+          </node>
+          <node id="fn:vjtag/importer.py::load" name="load" kind="callable" role="transform" loc="29" fanIn="4" fanOut="2" pagerank="0.388" betweenness="0.045" depth="1" path="vjtag/importer.py" span="29-57" community="comm:1">
+            <signature>def load(path)</signature>
+          </node>
+        </node>
+        <node id="file:vjtag/models.py" name="models.py" kind="file" role="hub" loc="70" fanIn="5" fanOut="0" pagerank="1.000" betweenness="0.000" depth="1" path="vjtag/models.py" span="1-70" community="comm:2">
+          <summary>Peripherals receive pin levels, never expected test results.</summary>
+          <node id="type:vjtag/models.py::W5500" name="W5500" kind="type" role="container" loc="25" fanIn="0" fanOut="0" pagerank="0.141" betweenness="0.000" path="vjtag/models.py" span="4-28" community="comm:2">
+            <signature>class W5500</signature>
+            <node id="fn:vjtag/models.py::W5500.__init__" name="__init__" kind="callable" role="transform" loc="5" fanIn="0" fanOut="0" pagerank="0.141" betweenness="0.000" path="vjtag/models.py" span="5-9" community="comm:2">
+              <signature>def __init__(self, pins)</signature>
+            </node>
+            <node id="fn:vjtag/models.py::W5500.update" name="update" kind="callable" role="utility" loc="18" fanIn="4" fanOut="0" pagerank="0.893" betweenness="0.000" depth="1" path="vjtag/models.py" span="11-28" community="comm:2">
+              <signature>def update(self, levels)</signature>
+            </node>
+          </node>
+          <node id="state:vjtag/models.py::PLUGINS" name="PLUGINS" kind="state" role="data" loc="1" fanIn="1" fanOut="0" pagerank="0.342" betweenness="0.000" depth="2" path="vjtag/models.py" span="31-31" community="comm:2">
+            <signature>PLUGINS = {'w5500': W5500}</signature>
+          </node>
+          <node id="type:vjtag/models.py::Board" name="Board" kind="type" role="data" loc="37" fanIn="2" fanOut="0" pagerank="0.237" betweenness="0.000" depth="1" path="vjtag/models.py" span="34-70" community="comm:2">
+            <signature>class Board</signature>
+            <node id="fn:vjtag/models.py::Board.__init__" name="__init__" kind="callable" role="transform" loc="17" fanIn="2" fanOut="1" pagerank="0.237" betweenness="0.047" depth="1" path="vjtag/models.py" span="35-51" community="comm:2">
+              <signature>def __init__(self, spec, fault='')</signature>
+            </node>
+            <node id="fn:vjtag/models.py::Board.resolve" name="resolve" kind="callable" role="sink" loc="11" fanIn="4" fanOut="1" pagerank="0.493" betweenness="0.022" depth="1" path="vjtag/models.py" span="53-63" community="comm:2">
+              <signature>def resolve(self, drives)</signature>
+            </node>
+            <node id="fn:vjtag/models.py::Board.settle" name="settle" kind="callable" role="transform" loc="6" fanIn="1" fanOut="2" pagerank="0.424" betweenness="0.045" depth="3" path="vjtag/models.py" span="65-70" dominator="true" community="comm:2">
+              <signature>def settle(self, drives)</signature>
+            </node>
+          </node>
+        </node>
+        <node id="file:vjtag/runner.py" name="runner.py" kind="file" role="entrypoint" loc="139" fanIn="2" fanOut="4" pagerank="0.417" betweenness="0.710" depth="0" path="vjtag/runner.py" span="1-139" community="comm:5">
+          <node id="fn:vjtag/runner.py::read_spec" name="read_spec" kind="callable" role="transform" loc="13" fanIn="1" fanOut="2" pagerank="0.236" betweenness="0.033" depth="2" path="vjtag/runner.py" span="9-21" dominator="true" community="comm:5">
+            <signature>def read_spec(path, pcb=None)</signature>
+          </node>
+          <node id="fn:vjtag/runner.py::link_test" name="link_test" kind="callable" role="orchestrator" loc="25" fanIn="1" fanOut="4" pagerank="0.184" betweenness="0.021" depth="1" path="vjtag/runner.py" span="24-48" community="comm:5">
+            <signature>def link_test(chain, paths, errors)</signature>
+          </node>
+          <node id="fn:vjtag/runner.py::version_test" name="version_test" kind="callable" role="orchestrator" loc="31" fanIn="1" fanOut="3" pagerank="0.184" betweenness="0.021" depth="1" path="vjtag/runner.py" span="51-81" community="comm:5">
+            <signature>def version_test(chain, host, errors)</signature>
+          </node>
+          <node id="fn:vjtag/runner.py::run" name="run" kind="callable" role="entrypoint" loc="40" fanIn="4" fanOut="10" pagerank="0.717" betweenness="0.742" depth="0" path="vjtag/runner.py" span="84-123" dominator="true" community="comm:5">
+            <signature>def run(spec, fault='', svf=None)</signature>
+          </node>
+          <node id="fn:vjtag/runner.py::campaign" name="campaign" kind="callable" role="transform" loc="14" fanIn="0" fanOut="1" pagerank="0.141" betweenness="0.000" depth="0" path="vjtag/runner.py" span="126-139" community="comm:5">
+            <signature>def campaign(spec)</signature>
+          </node>
+        </node>
+        <node id="file:vjtag/tap.py" name="tap.py" kind="file" role="container" loc="117" fanIn="2" fanOut="1" pagerank="0.615" betweenness="0.065" depth="1" path="vjtag/tap.py" span="1-117" community="comm:2">
+          <summary>One tick advances one TCK. Shift out bit zero first.</summary>
+          <node id="state:vjtag/tap.py::NEXT" name="NEXT" kind="state" role="data" loc="4" fanIn="1" fanOut="0" pagerank="0.424" betweenness="0.000" depth="3" path="vjtag/tap.py" span="2-5" community="comm:2">
+            <signature>NEXT = {'RESET': ('IDLE', 'RESET'), 'IDLE': ('IDLE', 'SELECT_DR'), 'SELECT_DR': ('CAPTURE_DR', 'SELE</signature>
+          </node>
+          <node id="type:vjtag/tap.py::Tap" name="Tap" kind="type" role="container" loc="45" fanIn="1" fanOut="0" pagerank="0.193" betweenness="0.000" depth="2" path="vjtag/tap.py" span="14-58" community="comm:2">
+            <signature>class Tap</signature>
+            <node id="fn:vjtag/tap.py::Tap.__init__" name="__init__" kind="callable" role="transform" loc="12" fanIn="1" fanOut="1" pagerank="0.193" betweenness="0.045" depth="2" path="vjtag/tap.py" span="15-26" community="comm:2">
+              <signature>def __init__(self, model)</signature>
+            </node>
+            <node id="fn:vjtag/tap.py::Tap.reset" name="reset" kind="callable" role="utility" loc="3" fanIn="1" fanOut="0" pagerank="0.304" betweenness="0.000" depth="3" path="vjtag/tap.py" span="28-30" community="comm:2">
+              <signature>def reset(self)</signature>
+            </node>
+            <node id="fn:vjtag/tap.py::Tap.drives" name="drives" kind="callable" role="utility" loc="5" fanIn="1" fanOut="0" pagerank="0.424" betweenness="0.000" depth="3" path="vjtag/tap.py" span="32-36" community="comm:2">
+              <signature>def drives(self)</signature>
+            </node>
+            <node id="fn:vjtag/tap.py::Tap.tick" name="tick" kind="callable" role="transform" loc="21" fanIn="0" fanOut="0" pagerank="0.141" betweenness="0.000" path="vjtag/tap.py" span="38-58" community="comm:2">
+              <signature>def tick(self, state, bit, levels)</signature>
+            </node>
+          </node>
+          <node id="type:vjtag/tap.py::Chain" name="Chain" kind="type" role="container" loc="57" fanIn="1" fanOut="0" pagerank="0.184" betweenness="0.000" depth="1" path="vjtag/tap.py" span="61-117" community="comm:2">
+            <signature>class Chain</signature>
+            <node id="fn:vjtag/tap.py::Chain.__init__" name="__init__" kind="callable" role="orchestrator" loc="9" fanIn="1" fanOut="3" pagerank="0.184" betweenness="0.170" depth="1" path="vjtag/tap.py" span="62-70" community="comm:2">
+              <signature>def __init__(self, models, settle=lambda drives: {})</signature>
+            </node>
+            <node id="fn:vjtag/tap.py::Chain.tick" name="tick" kind="callable" role="hub" loc="12" fanIn="2" fanOut="3" pagerank="1.000" betweenness="0.217" depth="2" path="vjtag/tap.py" span="72-83" dominator="true" community="comm:2">
+              <signature>def tick(self, tms, tdi=0)</signature>
+            </node>
+            <node id="fn:vjtag/tap.py::Chain.reset" name="reset" kind="callable" role="transform" loc="5" fanIn="1" fanOut="1" pagerank="0.193" betweenness="0.014" depth="2" path="vjtag/tap.py" span="85-89" community="comm:2">
+              <signature>def reset(self)</signature>
+            </node>
+            <node id="fn:vjtag/tap.py::Chain.scan" name="scan" kind="callable" role="hub" loc="17" fanIn="5" fanOut="1" pagerank="0.819" betweenness="0.234" depth="1" path="vjtag/tap.py" span="91-107" dominator="true" community="comm:2">
+              <signature>def scan(self, reg, n, value, expected=None, mask=None)</signature>
+            </node>
+            <node id="fn:vjtag/tap.py::Chain.select" name="select" kind="callable" role="transform" loc="6" fanIn="3" fanOut="1" pagerank="0.303" betweenness="0.000" depth="1" path="vjtag/tap.py" span="109-114" community="comm:2">
+              <signature>def select(self, op)</signature>
+            </node>
+            <node id="fn:vjtag/tap.py::Chain.cells" name="cells" kind="callable" role="utility" loc="2" fanIn="2" fanOut="0" pagerank="0.178" betweenness="0.000" depth="2" path="vjtag/tap.py" span="116-117" community="comm:2">
+              <signature>def cells(self)</signature>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node id="file:bench.py" name="bench.py" kind="file" role="entrypoint" loc="54" fanIn="1" fanOut="3" pagerank="0.273" betweenness="0.032" depth="0" path="bench.py" span="1-54" community="comm:3">
+        <summary>Offline VEL command line.</summary>
+        <node id="state:bench.py::ROOT" name="ROOT" kind="state" role="data" loc="1" fanIn="2" fanOut="0" pagerank="0.220" betweenness="0.000" depth="1" path="bench.py" span="11-11" community="comm:3">
+          <signature>ROOT = Path(__file__).resolve().parent</signature>
+        </node>
+        <node id="fn:bench.py::find_cli" name="find_cli" kind="callable" role="utility" loc="7" fanIn="2" fanOut="0" pagerank="0.200" betweenness="0.000" depth="1" path="bench.py" span="13-19" community="comm:3">
+          <signature>def find_cli()</signature>
+        </node>
+        <node id="fn:bench.py::main" name="main" kind="callable" role="entrypoint" loc="30" fanIn="0" fanOut="5" pagerank="0.141" betweenness="0.000" depth="0" path="bench.py" span="22-51" community="comm:3">
+          <signature>def main()</signature>
+        </node>
+      </node>
+      <node id="file:demo.py" name="demo.py" kind="file" role="entrypoint" loc="42" fanIn="0" fanOut="3" pagerank="0.192" betweenness="0.000" depth="0" path="demo.py" span="1-42" community="comm:6">
+        <summary>Show three separate failures. Never modify source boards.</summary>
+        <node id="fn:demo.py::cases" name="cases" kind="callable" role="entrypoint" loc="23" fanIn="0" fanOut="3" pagerank="0.141" betweenness="0.000" depth="0" path="demo.py" span="12-34" community="comm:6">
+          <signature>def cases()</signature>
+        </node>
+      </node>
+      <node id="file:test_suite.py" name="test_suite.py" kind="file" role="entrypoint" loc="100" fanIn="0" fanOut="3" pagerank="0.192" betweenness="0.000" depth="0" path="test_suite.py" span="1-100" community="comm:1">
+        <summary>Run with python -m unittest -v. All damage is confined to temp copies.</summary>
+        <node id="state:test_suite.py::ROOT" name="ROOT" kind="state" role="data" loc="1" fanIn="2" fanOut="0" pagerank="0.290" betweenness="0.000" depth="1" path="test_suite.py" span="8-8" community="comm:1">
+          <signature>ROOT = Path(__file__).parent</signature>
+        </node>
+        <node id="fn:test_suite.py::check" name="check" kind="callable" role="utility" loc="2" fanIn="11" fanOut="0" pagerank="0.857" betweenness="0.000" depth="1" path="test_suite.py" span="9-10" community="comm:1">
+          <signature>def check(r, key)</signature>
+        </node>
+        <node id="type:test_suite.py::Tests" name="Tests" kind="type" role="container" loc="88" fanIn="0" fanOut="0" pagerank="0.141" betweenness="0.000" path="test_suite.py" span="13-100" community="comm:1">
+          <signature>class Tests(unittest.TestCase)</signature>
+          <node id="fn:test_suite.py::Tests.setUp" name="setUp" kind="callable" role="transform" loc="6" fanIn="0" fanOut="1" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="14-19" community="comm:1">
+            <signature>def setUp(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_repeatability" name="test_repeatability" kind="callable" role="entrypoint" loc="8" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="21-28" community="comm:1">
+            <signature>def test_repeatability(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_no_cli" name="test_no_cli" kind="callable" role="entrypoint" loc="2" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="30-31" community="comm:1">
+            <signature>def test_no_cli(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_bom" name="test_bom" kind="callable" role="entrypoint" loc="4" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="33-36" community="comm:1">
+            <signature>def test_bom(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_wrong_value_even_if_bom_agrees" name="test_wrong_value_even_if_bom_agrees" kind="callable" role="entrypoint" loc="7" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="38-44" community="comm:1">
+            <signature>def test_wrong_value_even_if_bom_agrees(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_swap" name="test_swap" kind="callable" role="entrypoint" loc="8" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="46-53" community="comm:1">
+            <signature>def test_swap(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_cs" name="test_cs" kind="callable" role="entrypoint" loc="5" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="55-59" community="comm:1">
+            <signature>def test_cs(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_uart_mismatch" name="test_uart_mismatch" kind="callable" role="entrypoint" loc="8" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="61-68" community="comm:1">
+            <signature>def test_uart_mismatch(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_uart_open" name="test_uart_open" kind="callable" role="entrypoint" loc="3" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="70-72" community="comm:1">
+            <signature>def test_uart_open(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_orbit" name="test_orbit" kind="callable" role="entrypoint" loc="4" fanIn="0" fanOut="3" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="74-77" community="comm:1">
+            <signature>def test_orbit(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_copper_break" name="test_copper_break" kind="callable" role="entrypoint" loc="10" fanIn="0" fanOut="3" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="80-89" community="comm:1">
+            <signature>def test_copper_break(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_generic" name="test_generic" kind="callable" role="entrypoint" loc="3" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="91-93" community="comm:1">
+            <signature>def test_generic(self)</signature>
+          </node>
+          <node id="fn:test_suite.py::Tests.test_generic_without_schematic" name="test_generic_without_schematic" kind="callable" role="entrypoint" loc="5" fanIn="0" fanOut="2" pagerank="0.141" betweenness="0.000" depth="0" path="test_suite.py" span="96-100" community="comm:1">
+            <signature>def test_generic_without_schematic(self)</signature>
+          </node>
+        </node>
+      </node>
+    </node>
+  </sitemap>
+  <joints>
+    <joint id="e:1" src="file:bench.py" dst="file:vel/core.py" kind="IMPORTS" weight="1" line="8"/>
+    <joint id="e:2" src="file:bench.py" dst="file:vel/report.py" kind="IMPORTS" weight="1" line="9"/>
+    <joint id="e:3" src="file:bench.py" dst="fn:bench.py::main" kind="CALLS" weight="1" line="54"/>
+    <joint id="e:4" src="file:bench.py" dst="fn:vjtag/models.py::Board.resolve" kind="CALLS" weight="1" line="11"/>
+    <joint id="e:5" src="file:demo.py" dst="file:bench.py" kind="IMPORTS" weight="2" line="9"/>
+    <joint id="e:6" src="file:demo.py" dst="file:vel/core.py" kind="IMPORTS" weight="1" line="7"/>
+    <joint id="e:7" src="file:demo.py" dst="file:vel/report.py" kind="IMPORTS" weight="1" line="8"/>
+    <joint id="e:8" src="file:demo.py" dst="fn:demo.py::cases" kind="CALLS" weight="1" line="38"/>
+    <joint id="e:9" src="file:demo.py" dst="fn:vel/report.py::page" kind="CALLS" weight="1" line="41"/>
+    <joint id="e:10" src="file:test_suite.py" dst="file:vel/core.py" kind="IMPORTS" weight="1" line="4"/>
+    <joint id="e:11" src="file:test_suite.py" dst="file:vel/logic.py" kind="IMPORTS" weight="1" line="5"/>
+    <joint id="e:12" src="file:test_suite.py" dst="file:vjtag/importer.py" kind="IMPORTS" weight="1" line="6"/>
+    <joint id="e:13" src="file:vel/core.py" dst="file:vel/kicad.py" kind="IMPORTS" weight="1" line="10"/>
+    <joint id="e:14" src="file:vel/core.py" dst="file:vel/logic.py" kind="IMPORTS" weight="3" line="9"/>
+    <joint id="e:15" src="file:vel/core.py" dst="file:vjtag/importer.py" kind="IMPORTS" weight="3" line="7"/>
+    <joint id="e:16" src="file:vel/core.py" dst="file:vjtag/runner.py" kind="IMPORTS" weight="2" line="8"/>
+    <joint id="e:17" src="file:vel/logic.py" dst="file:vjtag/models.py" kind="IMPORTS" weight="1" line="5"/>
+    <joint id="e:18" src="file:vel/logic.py" dst="file:vjtag/runner.py" kind="IMPORTS" weight="1" line="4"/>
+    <joint id="e:19" src="file:vjtag/runner.py" dst="file:vjtag/formats.py" kind="IMPORTS" weight="2" line="3"/>
+    <joint id="e:20" src="file:vjtag/runner.py" dst="file:vjtag/importer.py" kind="IMPORTS" weight="1" line="4"/>
+    <joint id="e:21" src="file:vjtag/runner.py" dst="file:vjtag/models.py" kind="IMPORTS" weight="1" line="5"/>
+    <joint id="e:22" src="file:vjtag/runner.py" dst="file:vjtag/tap.py" kind="IMPORTS" weight="1" line="6"/>
+    <joint id="e:23" src="file:vjtag/tap.py" dst="state:vjtag/tap.py::NEXT" kind="WRITES" weight="2" line="11"/>
+    <joint id="e:24" src="fn:bench.py::main" dst="fn:bench.py::find_cli" kind="CALLS" weight="1" line="35"/>
+    <joint id="e:25" src="fn:bench.py::main" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="35"/>
+    <joint id="e:26" src="fn:bench.py::main" dst="fn:vel/report.py::page" kind="CALLS" weight="1" line="40"/>
+    <joint id="e:27" src="fn:bench.py::main" dst="fn:vjtag/models.py::Board.resolve" kind="CALLS" weight="1" line="33"/>
+    <joint id="e:28" src="fn:bench.py::main" dst="state:bench.py::ROOT" kind="READS" weight="2" line="29"/>
+    <joint id="e:29" src="fn:demo.py::cases" dst="fn:bench.py::find_cli" kind="CALLS" weight="1" line="31"/>
+    <joint id="e:30" src="fn:demo.py::cases" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="31"/>
+    <joint id="e:31" src="fn:demo.py::cases" dst="state:bench.py::ROOT" kind="READS" weight="1" line="16"/>
+    <joint id="e:32" src="fn:test_suite.py::Tests.setUp" dst="state:test_suite.py::ROOT" kind="READS" weight="1" line="18"/>
+    <joint id="e:33" src="fn:test_suite.py::Tests.test_bom" dst="fn:test_suite.py::check" kind="CALLS" weight="1" line="36"/>
+    <joint id="e:34" src="fn:test_suite.py::Tests.test_bom" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="36"/>
+    <joint id="e:35" src="fn:test_suite.py::Tests.test_copper_break" dst="fn:test_suite.py::check" kind="CALLS" weight="3" line="87"/>
+    <joint id="e:36" src="fn:test_suite.py::Tests.test_copper_break" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="86"/>
+    <joint id="e:37" src="fn:test_suite.py::Tests.test_copper_break" dst="fn:vjtag/importer.py::load" kind="CALLS" weight="2" line="81"/>
+    <joint id="e:38" src="fn:test_suite.py::Tests.test_cs" dst="fn:test_suite.py::check" kind="CALLS" weight="1" line="57"/>
+    <joint id="e:39" src="fn:test_suite.py::Tests.test_cs" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="56"/>
+    <joint id="e:40" src="fn:test_suite.py::Tests.test_generic" dst="fn:test_suite.py::check" kind="CALLS" weight="1" line="93"/>
+    <joint id="e:41" src="fn:test_suite.py::Tests.test_generic" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="92"/>
+    <joint id="e:42" src="fn:test_suite.py::Tests.test_generic_without_schematic" dst="fn:test_suite.py::check" kind="CALLS" weight="2" line="99"/>
+    <joint id="e:43" src="fn:test_suite.py::Tests.test_generic_without_schematic" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="98"/>
+    <joint id="e:44" src="fn:test_suite.py::Tests.test_no_cli" dst="fn:test_suite.py::check" kind="CALLS" weight="1" line="31"/>
+    <joint id="e:45" src="fn:test_suite.py::Tests.test_no_cli" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="31"/>
+    <joint id="e:46" src="fn:test_suite.py::Tests.test_orbit" dst="fn:test_suite.py::check" kind="CALLS" weight="2" line="76"/>
+    <joint id="e:47" src="fn:test_suite.py::Tests.test_orbit" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="75"/>
+    <joint id="e:48" src="fn:test_suite.py::Tests.test_orbit" dst="state:test_suite.py::ROOT" kind="READS" weight="1" line="75"/>
+    <joint id="e:49" src="fn:test_suite.py::Tests.test_repeatability" dst="fn:test_suite.py::check" kind="CALLS" weight="2" line="27"/>
+    <joint id="e:50" src="fn:test_suite.py::Tests.test_repeatability" dst="fn:vel/core.py::verify" kind="CALLS" weight="2" line="22"/>
+    <joint id="e:51" src="fn:test_suite.py::Tests.test_swap" dst="fn:test_suite.py::check" kind="CALLS" weight="1" line="53"/>
+    <joint id="e:52" src="fn:test_suite.py::Tests.test_swap" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="51"/>
+    <joint id="e:53" src="fn:test_suite.py::Tests.test_uart_mismatch" dst="fn:test_suite.py::check" kind="CALLS" weight="2" line="67"/>
+    <joint id="e:54" src="fn:test_suite.py::Tests.test_uart_mismatch" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="66"/>
+    <joint id="e:55" src="fn:test_suite.py::Tests.test_uart_open" dst="fn:vel/logic.py::serial" kind="CALLS" weight="1" line="72"/>
+    <joint id="e:56" src="fn:test_suite.py::Tests.test_uart_open" dst="fn:vjtag/importer.py::load" kind="CALLS" weight="1" line="72"/>
+    <joint id="e:57" src="fn:test_suite.py::Tests.test_wrong_value_even_if_bom_agrees" dst="fn:test_suite.py::check" kind="CALLS" weight="2" line="43"/>
+    <joint id="e:58" src="fn:test_suite.py::Tests.test_wrong_value_even_if_bom_agrees" dst="fn:vel/core.py::verify" kind="CALLS" weight="1" line="42"/>
+    <joint id="e:59" src="fn:vel/core.py::parts" dst="fn:vjtag/importer.py::children" kind="CALLS" weight="4" line="15"/>
+    <joint id="e:60" src="fn:vel/core.py::parts" dst="fn:vjtag/importer.py::parse" kind="CALLS" weight="1" line="15"/>
+    <joint id="e:61" src="fn:vel/core.py::verify" dst="fn:vel/core.py::inventory" kind="CALLS" weight="1" line="73"/>
+    <joint id="e:62" src="fn:vel/core.py::verify" dst="fn:vel/core.py::parts" kind="CALLS" weight="1" line="70"/>
+    <joint id="e:63" src="fn:vel/core.py::verify" dst="fn:vel/kicad.py::inspect" kind="CALLS" weight="1" line="86"/>
+    <joint id="e:64" src="fn:vel/core.py::verify" dst="fn:vel/logic.py::campaign" kind="CALLS" weight="1" line="124"/>
+    <joint id="e:65" src="fn:vel/core.py::verify" dst="fn:vel/logic.py::serial" kind="CALLS" weight="1" line="131"/>
+    <joint id="e:66" src="fn:vel/core.py::verify" dst="fn:vel/logic.py::two_frames" kind="CALLS" weight="1" line="117"/>
+    <joint id="e:67" src="fn:vel/core.py::verify" dst="fn:vjtag/importer.py::load" kind="CALLS" weight="1" line="60"/>
+    <joint id="e:68" src="fn:vel/core.py::verify" dst="fn:vjtag/models.py::Board.resolve" kind="CALLS" weight="1" line="51"/>
+    <joint id="e:69" src="fn:vel/core.py::verify" dst="fn:vjtag/runner.py::read_spec" kind="CALLS" weight="2" line="95"/>
+    <joint id="e:70" src="fn:vel/core.py::verify" dst="fn:vjtag/runner.py::run" kind="CALLS" weight="3" line="112"/>
+    <joint id="e:71" src="fn:vel/logic.py::campaign" dst="fn:vel/logic.py::two_frames" kind="CALLS" weight="1" line="68"/>
+    <joint id="e:72" src="fn:vel/logic.py::campaign" dst="fn:vjtag/runner.py::run" kind="CALLS" weight="3" line="68"/>
+    <joint id="e:73" src="fn:vel/logic.py::serial" dst="fn:vjtag/models.py::Board.__init__" kind="CALLS" weight="1" line="15"/>
+    <joint id="e:74" src="fn:vel/logic.py::serial" dst="fn:vjtag/models.py::Board.resolve" kind="CALLS" weight="2" line="31"/>
+    <joint id="e:75" src="fn:vel/logic.py::serial" dst="type:vjtag/models.py::Board" kind="INSTANTIATES" weight="1" line="15"/>
+    <joint id="e:76" src="fn:vel/logic.py::two_frames" dst="fn:vjtag/runner.py::run" kind="CALLS" weight="1" line="53"/>
+    <joint id="e:77" src="fn:vel/report.py::detail" dst="fn:vel/report.py::badge" kind="CALLS" weight="1" line="23"/>
+    <joint id="e:78" src="fn:vel/report.py::page" dst="fn:vel/report.py::badge" kind="CALLS" weight="1" line="32"/>
+    <joint id="e:79" src="fn:vel/report.py::page" dst="fn:vel/report.py::detail" kind="CALLS" weight="3" line="45"/>
+    <joint id="e:80" src="fn:vel/report.py::page" dst="state:vel/report.py::STYLE" kind="READS" weight="1" line="29"/>
+    <joint id="e:81" src="fn:vjtag/formats.py::replay" dst="fn:vjtag/tap.py::Chain.scan" kind="CALLS" weight="1" line="55"/>
+    <joint id="e:82" src="fn:vjtag/importer.py::load" dst="fn:vjtag/importer.py::children" kind="CALLS" weight="6" line="52"/>
+    <joint id="e:83" src="fn:vjtag/importer.py::load" dst="fn:vjtag/importer.py::parse" kind="CALLS" weight="1" line="45"/>
+    <joint id="e:84" src="fn:vjtag/models.py::Board.__init__" dst="state:vjtag/models.py::PLUGINS" kind="READS" weight="1" line="38"/>
+    <joint id="e:85" src="fn:vjtag/models.py::Board.resolve" dst="fn:vjtag/models.py::W5500.update" kind="CALLS" weight="1" line="62"/>
+    <joint id="e:86" src="fn:vjtag/models.py::Board.settle" dst="fn:vjtag/models.py::Board.resolve" kind="CALLS" weight="2" line="66"/>
+    <joint id="e:87" src="fn:vjtag/models.py::Board.settle" dst="fn:vjtag/models.py::W5500.update" kind="CALLS" weight="2" line="69"/>
+    <joint id="e:88" src="fn:vjtag/runner.py::campaign" dst="fn:vjtag/runner.py::run" kind="CALLS" weight="2" line="127"/>
+    <joint id="e:89" src="fn:vjtag/runner.py::link_test" dst="fn:vjtag/models.py::W5500.update" kind="CALLS" weight="1" line="45"/>
+    <joint id="e:90" src="fn:vjtag/runner.py::link_test" dst="fn:vjtag/tap.py::Chain.cells" kind="CALLS" weight="1" line="25"/>
+    <joint id="e:91" src="fn:vjtag/runner.py::link_test" dst="fn:vjtag/tap.py::Chain.scan" kind="CALLS" weight="3" line="32"/>
+    <joint id="e:92" src="fn:vjtag/runner.py::link_test" dst="fn:vjtag/tap.py::Chain.select" kind="CALLS" weight="2" line="31"/>
+    <joint id="e:93" src="fn:vjtag/runner.py::read_spec" dst="fn:vjtag/formats.py::bsdl" kind="CALLS" weight="1" line="14"/>
+    <joint id="e:94" src="fn:vjtag/runner.py::read_spec" dst="fn:vjtag/importer.py::load" kind="CALLS" weight="1" line="16"/>
+    <joint id="e:95" src="fn:vjtag/runner.py::run" dst="fn:vjtag/formats.py::replay" kind="CALLS" weight="1" line="97"/>
+    <joint id="e:96" src="fn:vjtag/runner.py::run" dst="fn:vjtag/models.py::Board.__init__" kind="CALLS" weight="1" line="85"/>
+    <joint id="e:97" src="fn:vjtag/runner.py::run" dst="fn:vjtag/models.py::W5500.update" kind="CALLS" weight="3" line="111"/>
+    <joint id="e:98" src="fn:vjtag/runner.py::run" dst="fn:vjtag/runner.py::link_test" kind="CALLS" weight="1" line="113"/>
+    <joint id="e:99" src="fn:vjtag/runner.py::run" dst="fn:vjtag/runner.py::version_test" kind="CALLS" weight="1" line="111"/>
+    <joint id="e:100" src="fn:vjtag/runner.py::run" dst="fn:vjtag/tap.py::Chain.__init__" kind="CALLS" weight="1" line="93"/>
+    <joint id="e:101" src="fn:vjtag/runner.py::run" dst="fn:vjtag/tap.py::Chain.scan" kind="CALLS" weight="2" line="103"/>
+    <joint id="e:102" src="fn:vjtag/runner.py::run" dst="fn:vjtag/tap.py::Chain.select" kind="CALLS" weight="2" line="107"/>
+    <joint id="e:103" src="fn:vjtag/runner.py::run" dst="type:vjtag/models.py::Board" kind="INSTANTIATES" weight="1" line="85"/>
+    <joint id="e:104" src="fn:vjtag/runner.py::run" dst="type:vjtag/tap.py::Chain" kind="INSTANTIATES" weight="1" line="93"/>
+    <joint id="e:105" src="fn:vjtag/runner.py::version_test" dst="fn:vjtag/tap.py::Chain.cells" kind="CALLS" weight="1" line="52"/>
+    <joint id="e:106" src="fn:vjtag/runner.py::version_test" dst="fn:vjtag/tap.py::Chain.scan" kind="CALLS" weight="7" line="62"/>
+    <joint id="e:107" src="fn:vjtag/runner.py::version_test" dst="fn:vjtag/tap.py::Chain.select" kind="CALLS" weight="2" line="61"/>
+    <joint id="e:108" src="fn:vjtag/tap.py::Chain.__init__" dst="fn:vjtag/tap.py::Chain.reset" kind="CALLS" weight="1" line="70"/>
+    <joint id="e:109" src="fn:vjtag/tap.py::Chain.__init__" dst="fn:vjtag/tap.py::Tap.__init__" kind="CALLS" weight="1" line="63"/>
+    <joint id="e:110" src="fn:vjtag/tap.py::Chain.__init__" dst="type:vjtag/tap.py::Tap" kind="INSTANTIATES" weight="1" line="63"/>
+    <joint id="e:111" src="fn:vjtag/tap.py::Chain.reset" dst="fn:vjtag/tap.py::Chain.tick" kind="CALLS" weight="1" line="88"/>
+    <joint id="e:112" src="fn:vjtag/tap.py::Chain.scan" dst="fn:vjtag/tap.py::Chain.tick" kind="CALLS" weight="4" line="98"/>
+    <joint id="e:113" src="fn:vjtag/tap.py::Chain.select" dst="fn:vjtag/tap.py::Chain.scan" kind="CALLS" weight="1" line="114"/>
+    <joint id="e:114" src="fn:vjtag/tap.py::Chain.tick" dst="fn:vjtag/models.py::Board.settle" kind="CALLS" weight="1" line="81"/>
+    <joint id="e:115" src="fn:vjtag/tap.py::Chain.tick" dst="fn:vjtag/tap.py::Tap.drives" kind="CALLS" weight="1" line="81"/>
+    <joint id="e:116" src="fn:vjtag/tap.py::Chain.tick" dst="state:vjtag/tap.py::NEXT" kind="READS" weight="1" line="76"/>
+    <joint id="e:117" src="fn:vjtag/tap.py::Tap.__init__" dst="fn:vjtag/tap.py::Tap.reset" kind="CALLS" weight="1" line="26"/>
+  </joints>
+  <circuits>
+    <circuit id="circuit:1" name="Cases" kind="entry" entry="fn:demo.py::cases" score="149.0">
+      <actuation-sequence>
+        <step order="1" node="fn:demo.py::cases" dominator="true" sink="false"/>
+        <step order="2" node="fn:bench.py::find_cli" dominator="false" sink="true"/>
+        <step order="3" node="fn:vel/core.py::verify" dominator="true" sink="false"/>
+        <step order="4" node="state:bench.py::ROOT" dominator="false" sink="true"/>
+        <step order="5" node="fn:vjtag/models.py::Board.resolve" dominator="false" sink="true"/>
+        <step order="6" node="fn:vjtag/importer.py::load" dominator="false" sink="false"/>
+        <step order="7" node="fn:vel/core.py::parts" dominator="false" sink="false"/>
+        <step order="8" node="fn:vel/core.py::inventory" dominator="false" sink="true"/>
+        <step order="9" node="fn:vel/kicad.py::inspect" dominator="false" sink="true"/>
+        <step order="10" node="fn:vjtag/runner.py::read_spec" dominator="true" sink="false"/>
+        <step order="11" node="fn:vjtag/runner.py::run" dominator="false" sink="false"/>
+        <step order="12" node="fn:vel/logic.py::two_frames" dominator="false" sink="false"/>
+        <step order="13" node="fn:vel/logic.py::campaign" dominator="false" sink="false"/>
+        <step order="14" node="fn:vel/logic.py::serial" dominator="false" sink="false"/>
+        <step order="15" node="fn:vjtag/models.py::W5500.update" dominator="false" sink="true"/>
+        <step order="16" node="fn:vjtag/importer.py::parse" dominator="false" sink="true"/>
+        <step order="17" node="fn:vjtag/importer.py::children" dominator="false" sink="true"/>
+        <step order="18" node="fn:vjtag/formats.py::bsdl" dominator="false" sink="true"/>
+      </actuation-sequence>
+      <walk-back-reading-order>
+        <milestone order="1" node="fn:bench.py::find_cli"/>
+        <milestone order="2" node="fn:vjtag/models.py::W5500.update"/>
+        <milestone order="3" node="fn:vjtag/models.py::Board.resolve"/>
+        <milestone order="4" node="fn:vjtag/importer.py::parse"/>
+        <milestone order="5" node="fn:vjtag/importer.py::children"/>
+        <milestone order="6" node="fn:vjtag/importer.py::load"/>
+        <milestone order="7" node="fn:vel/core.py::parts"/>
+        <milestone order="8" node="fn:vel/core.py::inventory"/>
+        <milestone order="9" node="fn:vel/kicad.py::inspect"/>
+        <milestone order="10" node="fn:vjtag/formats.py::bsdl"/>
+        <milestone order="11" node="fn:vjtag/runner.py::read_spec"/>
+        <milestone order="12" node="fn:vjtag/runner.py::run"/>
+        <milestone order="13" node="fn:vel/logic.py::two_frames"/>
+        <milestone order="14" node="fn:vel/logic.py::campaign"/>
+        <milestone order="15" node="fn:vel/logic.py::serial"/>
+        <milestone order="16" node="fn:vel/core.py::verify"/>
+        <milestone order="17" node="state:bench.py::ROOT"/>
+        <milestone order="18" node="fn:demo.py::cases"/>
+      </walk-back-reading-order>
+    </circuit>
+    <circuit id="circuit:2" name="Test Copper Break" kind="route" entry="fn:test_suite.py::Tests.test_copper_break" score="147.5">
+      <actuation-sequence>
+        <step order="1" node="fn:test_suite.py::Tests.test_copper_break" dominator="true" sink="false"/>
+        <step order="2" node="fn:vjtag/importer.py::load" dominator="false" sink="false"/>
+        <step order="3" node="fn:vel/core.py::verify" dominator="true" sink="false"/>
+        <step order="4" node="fn:test_suite.py::check" dominator="false" sink="true"/>
+        <step order="5" node="fn:vjtag/importer.py::parse" dominator="false" sink="true"/>
+        <step order="6" node="fn:vjtag/importer.py::children" dominator="false" sink="true"/>
+        <step order="7" node="fn:vjtag/models.py::Board.resolve" dominator="false" sink="true"/>
+        <step order="8" node="fn:vel/core.py::parts" dominator="false" sink="false"/>
+        <step order="9" node="fn:vel/core.py::inventory" dominator="false" sink="true"/>
+        <step order="10" node="fn:vel/kicad.py::inspect" dominator="false" sink="true"/>
+        <step order="11" node="fn:vjtag/runner.py::read_spec" dominator="true" sink="false"/>
+        <step order="12" node="fn:vjtag/runner.py::run" dominator="true" sink="false"/>
+        <step order="13" node="fn:vel/logic.py::two_frames" dominator="false" sink="false"/>
+        <step order="14" node="fn:vel/logic.py::campaign" dominator="false" sink="false"/>
+        <step order="15" node="fn:vel/logic.py::serial" dominator="false" sink="false"/>
+        <step order="16" node="fn:vjtag/models.py::W5500.update" dominator="false" sink="true"/>
+        <step order="17" node="fn:vjtag/formats.py::bsdl" dominator="false" sink="true"/>
+        <step order="18" node="fn:vjtag/formats.py::replay" dominator="false" sink="true"/>
+      </actuation-sequence>
+      <walk-back-reading-order>
+        <milestone order="1" node="fn:vjtag/importer.py::parse"/>
+        <milestone order="2" node="fn:vjtag/importer.py::children"/>
+        <milestone order="3" node="fn:vjtag/importer.py::load"/>
+        <milestone order="4" node="fn:vjtag/models.py::W5500.update"/>
+        <milestone order="5" node="fn:vjtag/models.py::Board.resolve"/>
+        <milestone order="6" node="fn:vel/core.py::parts"/>
+        <milestone order="7" node="fn:vel/core.py::inventory"/>
+        <milestone order="8" node="fn:vel/kicad.py::inspect"/>
+        <milestone order="9" node="fn:vjtag/formats.py::bsdl"/>
+        <milestone order="10" node="fn:vjtag/runner.py::read_spec"/>
+        <milestone order="11" node="fn:vjtag/formats.py::replay"/>
+        <milestone order="12" node="fn:vjtag/runner.py::run"/>
+        <milestone order="13" node="fn:vel/logic.py::two_frames"/>
+        <milestone order="14" node="fn:vel/logic.py::campaign"/>
+        <milestone order="15" node="fn:vel/logic.py::serial"/>
+        <milestone order="16" node="fn:vel/core.py::verify"/>
+        <milestone order="17" node="fn:test_suite.py::check"/>
+        <milestone order="18" node="fn:test_suite.py::Tests.test_copper_break"/>
+      </walk-back-reading-order>
+    </circuit>
+    <circuit id="circuit:3" name="Test Generic Without Schematic" kind="route" entry="fn:test_suite.py::Tests.test_generic_without_schematic" score="147.5">
+      <actuation-sequence>
+        <step order="1" node="fn:test_suite.py::Tests.test_generic_without_schematic" dominator="true" sink="false"/>
+        <step order="2" node="fn:vel/core.py::verify" dominator="true" sink="false"/>
+        <step order="3" node="fn:test_suite.py::check" dominator="false" sink="true"/>
+        <step order="4" node="fn:vjtag/models.py::Board.resolve" dominator="false" sink="true"/>
+        <step order="5" node="fn:vjtag/importer.py::load" dominator="false" sink="false"/>
+        <step order="6" node="fn:vel/core.py::parts" dominator="false" sink="false"/>
+        <step order="7" node="fn:vel/core.py::inventory" dominator="false" sink="true"/>
+        <step order="8" node="fn:vel/kicad.py::inspect" dominator="false" sink="true"/>
+        <step order="9" node="fn:vjtag/runner.py::read_spec" dominator="true" sink="false"/>
+        <step order="10" node="fn:vjtag/runner.py::run" dominator="true" sink="false"/>
+        <step order="11" node="fn:vel/logic.py::two_frames" dominator="false" sink="false"/>
+        <step order="12" node="fn:vel/logic.py::campaign" dominator="false" sink="false"/>
+        <step order="13" node="fn:vel/logic.py::serial" dominator="false" sink="false"/>
+        <step order="14" node="fn:vjtag/models.py::W5500.update" dominator="false" sink="true"/>
+        <step order="15" node="fn:vjtag/importer.py::parse" dominator="false" sink="true"/>
+        <step order="16" node="fn:vjtag/importer.py::children" dominator="false" sink="true"/>
+        <step order="17" node="fn:vjtag/formats.py::bsdl" dominator="false" sink="true"/>
+        <step order="18" node="fn:vjtag/formats.py::replay" dominator="false" sink="true"/>
+      </actuation-sequence>
+      <walk-back-reading-order>
+        <milestone order="1" node="fn:vjtag/models.py::W5500.update"/>
+        <milestone order="2" node="fn:vjtag/models.py::Board.resolve"/>
+        <milestone order="3" node="fn:vjtag/importer.py::parse"/>
+        <milestone order="4" node="fn:vjtag/importer.py::children"/>
+        <milestone order="5" node="fn:vjtag/importer.py::load"/>
+        <milestone order="6" node="fn:vel/core.py::parts"/>
+        <milestone order="7" node="fn:vel/core.py::inventory"/>
+        <milestone order="8" node="fn:vel/kicad.py::inspect"/>
+        <milestone order="9" node="fn:vjtag/formats.py::bsdl"/>
+        <milestone order="10" node="fn:vjtag/runner.py::read_spec"/>
+        <milestone order="11" node="fn:vjtag/formats.py::replay"/>
+        <milestone order="12" node="fn:vjtag/runner.py::run"/>
+        <milestone order="13" node="fn:vel/logic.py::two_frames"/>
+        <milestone order="14" node="fn:vel/logic.py::campaign"/>
+        <milestone order="15" node="fn:vel/logic.py::serial"/>
+        <milestone order="16" node="fn:vel/core.py::verify"/>
+        <milestone order="17" node="fn:test_suite.py::check"/>
+        <milestone order="18" node="fn:test_suite.py::Tests.test_generic_without_schematic"/>
+      </walk-back-reading-order>
+    </circuit>
+    <circuit id="circuit:4" name="Bench: Main" kind="entry" entry="fn:bench.py::main" score="144.5">
+      <actuation-sequence>
+        <step order="1" node="fn:bench.py::main" dominator="true" sink="false"/>
+        <step order="2" node="fn:vjtag/models.py::Board.resolve" dominator="false" sink="true"/>
+        <step order="3" node="fn:bench.py::find_cli" dominator="false" sink="true"/>
+        <step order="4" node="fn:vel/core.py::verify" dominator="true" sink="false"/>
+        <step order="5" node="fn:vel/report.py::page" dominator="true" sink="false"/>
+        <step order="6" node="state:bench.py::ROOT" dominator="false" sink="true"/>
+        <step order="7" node="fn:vjtag/models.py::W5500.update" dominator="false" sink="true"/>
+        <step order="8" node="fn:vjtag/importer.py::load" dominator="false" sink="true"/>
+        <step order="9" node="fn:vel/core.py::parts" dominator="false" sink="true"/>
+        <step order="10" node="fn:vel/core.py::inventory" dominator="false" sink="true"/>
+        <step order="11" node="fn:vel/kicad.py::inspect" dominator="false" sink="true"/>
+        <step order="12" node="fn:vjtag/runner.py::read_spec" dominator="false" sink="false"/>
+        <step order="13" node="fn:vjtag/runner.py::run" dominator="false" sink="false"/>
+        <step order="14" node="fn:vel/logic.py::two_frames" dominator="false" sink="false"/>
+        <step order="15" node="fn:vel/logic.py::campaign" dominator="false" sink="false"/>
+        <step order="16" node="fn:vel/logic.py::serial" dominator="false" sink="false"/>
+        <step order="17" node="fn:vel/report.py::badge" dominator="false" sink="true"/>
+        <step order="18" node="fn:vel/report.py::detail" dominator="false" sink="true"/>
+      </actuation-sequence>
+      <walk-back-reading-order>
+        <milestone order="1" node="fn:vjtag/models.py::W5500.update"/>
+        <milestone order="2" node="fn:vjtag/models.py::Board.resolve"/>
+        <milestone order="3" node="fn:bench.py::find_cli"/>
+        <milestone order="4" node="fn:vjtag/importer.py::load"/>
+        <milestone order="5" node="fn:vel/core.py::parts"/>
+        <milestone order="6" node="fn:vel/core.py::inventory"/>
+        <milestone order="7" node="fn:vel/kicad.py::inspect"/>
+        <milestone order="8" node="fn:vjtag/runner.py::read_spec"/>
+        <milestone order="9" node="fn:vjtag/runner.py::run"/>
+        <milestone order="10" node="fn:vel/logic.py::two_frames"/>
+        <milestone order="11" node="fn:vel/logic.py::campaign"/>
+        <milestone order="12" node="fn:vel/logic.py::serial"/>
+        <milestone order="13" node="fn:vel/core.py::verify"/>
+        <milestone order="14" node="fn:vel/report.py::badge"/>
+        <milestone order="15" node="fn:vel/report.py::detail"/>
+        <milestone order="16" node="fn:vel/report.py::page"/>
+        <milestone order="17" node="state:bench.py::ROOT"/>
+        <milestone order="18" node="fn:bench.py::main"/>
+      </walk-back-reading-order>
+    </circuit>
+    <circuit id="circuit:5" name="Campaign" kind="flow" entry="fn:vjtag/runner.py::campaign" score="100.0">
+      <actuation-sequence>
+        <step order="1" node="fn:vjtag/runner.py::campaign" dominator="true" sink="false"/>
+        <step order="2" node="fn:vjtag/runner.py::run" dominator="true" sink="false"/>
+        <step order="3" node="fn:vjtag/formats.py::replay" dominator="false" sink="false"/>
+        <step order="4" node="fn:vjtag/tap.py::Chain.scan" dominator="true" sink="false"/>
+        <step order="5" node="fn:vjtag/tap.py::Chain.select" dominator="false" sink="false"/>
+        <step order="6" node="fn:vjtag/models.py::W5500.update" dominator="false" sink="true"/>
+        <step order="7" node="fn:vjtag/runner.py::version_test" dominator="false" sink="false"/>
+        <step order="8" node="fn:vjtag/runner.py::link_test" dominator="false" sink="false"/>
+        <step order="9" node="fn:vjtag/tap.py::Chain.tick" dominator="true" sink="false"/>
+        <step order="10" node="fn:vjtag/tap.py::Chain.cells" dominator="false" sink="true"/>
+        <step order="11" node="fn:vjtag/models.py::Board.settle" dominator="true" sink="false"/>
+        <step order="12" node="fn:vjtag/tap.py::Tap.drives" dominator="false" sink="true"/>
+        <step order="13" node="state:vjtag/tap.py::NEXT" dominator="false" sink="true"/>
+        <step order="14" node="fn:vjtag/models.py::Board.resolve" dominator="false" sink="true"/>
+      </actuation-sequence>
+      <walk-back-reading-order>
+        <milestone order="1" node="fn:vjtag/models.py::W5500.update"/>
+        <milestone order="2" node="fn:vjtag/models.py::Board.resolve"/>
+        <milestone order="3" node="fn:vjtag/models.py::Board.settle"/>
+        <milestone order="4" node="fn:vjtag/tap.py::Tap.drives"/>
+        <milestone order="5" node="state:vjtag/tap.py::NEXT"/>
+        <milestone order="6" node="fn:vjtag/tap.py::Chain.tick"/>
+        <milestone order="7" node="fn:vjtag/tap.py::Chain.scan"/>
+        <milestone order="8" node="fn:vjtag/formats.py::replay"/>
+        <milestone order="9" node="fn:vjtag/tap.py::Chain.select"/>
+        <milestone order="10" node="fn:vjtag/tap.py::Chain.cells"/>
+        <milestone order="11" node="fn:vjtag/runner.py::version_test"/>
+        <milestone order="12" node="fn:vjtag/runner.py::link_test"/>
+        <milestone order="13" node="fn:vjtag/runner.py::run"/>
+        <milestone order="14" node="fn:vjtag/runner.py::campaign"/>
+      </walk-back-reading-order>
+    </circuit>
+    <circuit id="circuit:6" name="Page" kind="entry" entry="fn:vel/report.py::page" score="59.0">
+      <actuation-sequence>
+        <step order="1" node="fn:vel/report.py::page" dominator="true" sink="false"/>
+        <step order="2" node="fn:vel/report.py::badge" dominator="false" sink="true"/>
+        <step order="3" node="fn:vel/report.py::detail" dominator="false" sink="true"/>
+        <step order="4" node="state:vel/report.py::STYLE" dominator="false" sink="true"/>
+      </actuation-sequence>
+      <walk-back-reading-order>
+        <milestone order="1" node="fn:vel/report.py::badge"/>
+        <milestone order="2" node="fn:vel/report.py::detail"/>
+        <milestone order="3" node="state:vel/report.py::STYLE"/>
+        <milestone order="4" node="fn:vel/report.py::page"/>
+      </walk-back-reading-order>
+    </circuit>
+  </circuits>
+</xray-map>
